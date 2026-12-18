@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="工程库数据概览：12 个工程，A 档 0 个，B 档 9 个，C 档 3 个，已发布 10 个 Release 成品包，数据更新于 2026-12-19">
+  <title>Steam 游戏汉化工程库 · 数据概览</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11243a"/>
+      <stop offset="0.52" stop-color="#0c1829"/>
+      <stop offset="1" stop-color="#08111e"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4a8fbd" stop-opacity="0.75"/>
+      <stop offset="0.5" stop-color="#1f3a55"/>
+      <stop offset="1" stop-color="#1a3048"/>
+    </linearGradient>
+    <linearGradient id="barA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2fae65"/>
+      <stop offset="1" stop-color="#4ade80"/>
+    </linearGradient>
+    <linearGradient id="barB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2a6f97"/>
+      <stop offset="1" stop-color="#66c0f4"/>
+    </linearGradient>
+    <linearGradient id="barC" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b97a3c"/>
+      <stop offset="1" stop-color="#e6a860"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#66c0f4" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#66c0f4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="warm" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#e6a860" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#e6a860" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#9fc9ea" opacity="0.10"/>
+    </pattern>
+    <clipPath id="barClip"><rect x="500" y="192" width="644" height="14" rx="7"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="1198" height="298" rx="22" fill="url(#bg)" stroke="url(#frame)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="298" rx="22" fill="url(#dots)"/>
+  <circle cx="1090" cy="18" r="190" fill="url(#glow)" opacity="0.6"/>
+  <circle cx="70" cy="290" r="150" fill="url(#warm)" opacity="0.55"/>
+  <g font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC',sans-serif">
+    <rect x="56" y="36" width="168" height="28" rx="14" fill="#10263b" stroke="#235070"/>
+    <circle cx="73" cy="50" r="3.5" fill="#66c0f4"/>
+    <text x="84" y="54.5" font-size="12.5" font-weight="600" letter-spacing="0.8" fill="#9dd9fb">STEAM 汉化工程库</text>
+    <text x="56" y="116" font-size="42" font-weight="700" letter-spacing="-0.5" fill="#f2f8ff">工程库概览</text>
+    <text x="56" y="151" font-size="17" fill="#a9bfd6">译表、脚本和踩坑记录，都摊在这儿。</text>
+    <text x="56" y="180" font-size="13" fill="#6f8aa6">数据来自 index.json · 更新于 2026-12-19</text>
+    <rect x="56" y="205" width="244" height="36" rx="18" fill="#0c1828" stroke="#2a4058"/>
+    <circle cx="76" cy="223" r="4.5" fill="none" stroke="#6c86a3" stroke-width="1.5"/>
+    <text x="89" y="228" font-size="13.5" fill="#b9cbe0">A 档 · 完整可复现：0 个</text>
+    <line x1="472" y1="38" x2="472" y2="262" stroke="#1c334b" stroke-width="1"/>
+    <text x="500" y="96" font-size="52" font-weight="700" letter-spacing="-1" fill="#f1f7ff">12</text>
+    <text x="500" y="127" font-size="15" fill="#9cb3cb">个汉化工程</text>
+    <rect x="500" y="145" width="26" height="3" rx="1.5" fill="#f1f7ff" opacity="0.75"/>
+    <text x="662" y="96" font-size="52" font-weight="700" letter-spacing="-1" fill="#66c0f4">9</text>
+    <text x="662" y="127" font-size="15" fill="#9cb3cb">B 档 · 部分可复现</text>
+    <rect x="662" y="145" width="26" height="3" rx="1.5" fill="#66c0f4" opacity="0.75"/>
+    <text x="824" y="96" font-size="52" font-weight="700" letter-spacing="-1" fill="#e6a860">3</text>
+    <text x="824" y="127" font-size="15" fill="#9cb3cb">C 档 · 仅存档</text>
+    <rect x="824" y="145" width="26" height="3" rx="1.5" fill="#e6a860" opacity="0.75"/>
+    <text x="986" y="96" font-size="52" font-weight="700" letter-spacing="-1" fill="#4ade80">10</text>
+    <text x="986" y="127" font-size="15" fill="#9cb3cb">个 Release 成品包</text>
+    <rect x="986" y="145" width="26" height="3" rx="1.5" fill="#4ade80" opacity="0.75"/>
+    <rect x="500" y="192" width="644" height="14" rx="7" fill="#16283d"/>
+    <g clip-path="url(#barClip)">
+      <rect x="500" y="192" width="480" height="14" fill="url(#barB)"/>
+      <rect x="984" y="192" width="160" height="14" fill="url(#barC)"/>
+    </g>
+    <circle cx="504" cy="232" r="4" fill="#617b97"/>
+    <text x="514" y="237" font-size="14.5" fill="#9cb3cb">A 档 · 0 个</text>
+    <circle cx="642" cy="232" r="4" fill="#66c0f4"/>
+    <text x="652" y="237" font-size="14.5" fill="#bfe6fb">B 档 · 9 个</text>
+    <circle cx="784" cy="232" r="4" fill="#e6a860"/>
+    <text x="794" y="237" font-size="14.5" fill="#f0c591">C 档 · 3 个</text>
+    <text x="1144" y="237" font-size="13.5" text-anchor="end" fill="#6f8aa6">合计 12 个工程</text>
+    <text x="500" y="269" font-size="12.5" fill="#5f7a96">A 档暂未达到 · B 档需自备部分依赖 · C 档只作存档</text>
+  </g>
+</svg>

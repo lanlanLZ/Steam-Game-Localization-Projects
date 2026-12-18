@@ -1,61 +1,35 @@
 # Knights of Pen and Paper +1 简体中文补丁工程（KOPP1）
 
-> Steam 正版资源移植旧译 + DLC 补译（工具与自有部分存档）。本项目由本地工程目录整理而来，属于 **C · 仅存档** 档。
-
-## 项目档案
+《Knights of Pen and Paper +1》（Steam AppID 231740）的简体中文补丁工程，Unity 5.6.5p3 加 NGUI 位图字体。2013 年的旧补丁是按 Unity 4.1.2 整包替换的，没有 Steam 原生层，一用就会在战斗结算时出现 NRE 卡死。这个方案保留 Steam 5.6.5p3 的正版本体，只移植文本和字形：动 2 个资源文件加 1 个日期 DLL。整个工程有 4,395 条译文（3DM 旧译 3,639 条，自译 DLC 756 条）、2,174 个字形，图集是单张 2048×4096。
 
 | 项 | 内容 |
 |---|---|
-| 游戏原名 | Knights of Pen and Paper +1 |
-| Steam AppID | 231740 |
 | 引擎 / 运行时 | Unity 5.6.5p3 + NGUI 位图字体 |
-| 汉化 / 修改方式 | 移植旧版中文文本与 NGUI 单图集字形；替换资源文件与日期 IL |
-| 工程版本 | v2.0 |
-| 可复现档位 | **C · 仅存档**（定义见 [可复现分级标准](../../docs/可复现分级标准.md)） |
-| 状态 | 已发布 |
-| 成品包 | 暂不提供（原因见下） |
-| 最后更新 | 2026-12-19 |
+| 修改方式 | 移植旧版中文文本与 NGUI 单图集字形；替换资源文件与日期 IL |
+| 当前版本 | v2.0 |
+| 可复现档位 | **C · 仅存档**（[分级标准](../../docs/可复现分级标准.md)） |
+| 成品包 | 暂不提供，原因见下 |
 
-## 内容与范围
+## 收录了什么
 
-《Knights of Pen and Paper +1》（Steam AppID 231740，Unity 5.6.5p3 + NGUI 位图字体）的简体中文补丁工程。核心问题是 2013 年旧版补丁为 Unity 4.1.2 整包替换、缺少 Steam 原生层导致战斗结算 NRE 卡死；本方案保留 Steam 5.6.5p3 正版本体，只移植文本与字形（2 个资源文件 + 1 个日期 DLL）。原工程记录规模：4,395 条译文（3DM 旧译 3,639 + 自译 DLC 756）、2,174 字形、单图集 2048×4096。
+- `translations/dlc_zh.json`：自译的 DLC《闹鬼之秋》756 条补译，也是这个工程里我唯一能确认有权公开的译文。
+- `tools/`：原 `02_构建脚本/` 的 152 个 `.py` 和 9 个 `.ps1`（含 `build_newfont19.py`、`辅助/patch_day_all.ps1`、`历史版本/` 里的探索脚本），加上 `07_探针/` 的 6 个 `.cs` 探针和 `patch_probe.py`，合计 168 个文本文件；`.dll`、`.exe` 这些二进制已经去掉。
+- `docs/原始工程说明.md` 和 `docs/诊断与修复报告.md`（原 `01_报告/`）。
 
-本仓库收录：
+没有收：`03_构建输入/zh_final/`（第三方旧译 XML）、`dlc_keys.json`（含原版键数据）、`04_构建产物/`、`06_备份/`、`05_反编译/`、`08_素材/`、`07_探针/` 的 DLL、成品 zip，以及任何游戏原版资源。这也是它只能定为 C 档的原因。
 
-- `translations/dlc_zh.json`：作者自译的 DLC《闹鬼之秋》756 条补译（可公开的自有译文部分）。
-- `tools/`：原 `02_构建脚本/` 的 152 个 `.py` + 9 个 `.ps1`（含 `build_newfont19.py`、`辅助/patch_day_all.ps1`、`历史版本/` 探索脚本），以及 `07_探针/` 的 6 个 `.cs` 探针与 `patch_probe.py`（合计 168 个文本文件；`.dll`、`.exe` 等二进制已排除）。
-- `docs/原始工程说明.md` 与 `docs/诊断与修复报告.md`（原 `01_报告/`）。
+## 为什么是 C 档，还能不能重建
 
-**不收录**：`03_构建输入/zh_final/`（第三方旧译 XML）、`dlc_keys.json`（含原版键数据）、`04_构建产物/`、`06_备份/`、`05_反编译/`、`08_素材/`、`07_探针/` 的 DLL、成品 zip、任何游戏原版资源。因此本项目定为 **C 档（仅存档）**。
-
-## 重建线索（为何仅为 C 档）
-
-- 原 README 的最终构建入口 `build_newfont19.py` 读取 `backup_orig/resources.assets` + `.resS`、`zh_final/` 冻结 XML、`dlc_zh.json`、`SourceHanSansSC-Regular.ttf`、`coin_glyph.png`，依赖 UnityPy 1.25.2 + Pillow/numpy；日期 DLL 由 `patch_day_all.ps1` 处理。
-- `zh_final/` 与正版游戏原资源、字体、图集二进制都没有随仓库提供，所以**不能**按仓库重建出原补丁；本库只把可公开的脚本、DLC 补译与报告存下来，供学习/审查。
-- 原 README 给出的最终哈希（仅作历史验证口径，对应资产不在本库）：`resources.assets` `1c99955f…a342fb`、`resources.assets.resS` `fc2a64d7…502825`、`Assembly-CSharp.dll` `f8867879…3dfb98`。
+- 原 README 的最终构建入口是 `build_newfont19.py`，它读取 `backup_orig/resources.assets` 和 `.resS`、`zh_final/` 里冻结的 XML、`dlc_zh.json`、`SourceHanSansSC-Regular.ttf`、`coin_glyph.png`，依赖 UnityPy 1.25.2 和 Pillow/numpy；日期 DLL 交给 `patch_day_all.ps1` 处理。
+- `zh_final/`、正版游戏的原资源、字体和图集二进制都不在仓库里，按现在公开的内容重建不了原补丁。这里留下的只是能公开的脚本、DLC 补译和报告，用来学习或审查。
+- 原 README 记过最终哈希（只作历史口径，对应的文件不在仓库里）：`resources.assets` `1c99955f…a342fb`、`resources.assets.resS` `fc2a64d7…502825`、`Assembly-CSharp.dll` `f8867879…3dfb98`。
 
 ## 验证与边界
 
-- 已交付（2026-11-20）本地包 `KOPP1_CN_Patch_Steam_v2.zip`（4,198,419 B，不在 GitHub Release 重新分发）；原工程记录替换件为 `knightspp_Data/resources.assets`（3,758,696 B）、`resources.assets.resS`（88,227,840 B）与 `Managed/Assembly-CSharp.dll`（654,848 B）。
-- 技术结论（详见原 README 与诊断报告）：旧包整包替换会造成成就接口空引用导致战斗卡死；新方案保留正版本体；位图字体必须并进原 `Interface` 图集/材质；`.resS` 流式资源按 16 B 对齐追加；3DM 旧译每汉字间空格需剥离；日期 4 处 `ldstr` 改为 `" 天"`；DLC 内容并入主线、旧存档需新开档才能看到 DLC。
-- 授权范围：本库只能确认 `dlc_zh.json` 与自写代码为作者自有；旧译部分不属本库授权，禁止把本库内容误当作旧译的再许可依据。
+- 本地已交付（2026-11-20）`KOPP1_CN_Patch_Steam_v2.zip`（4,198,419 字节，不在 GitHub Release 重新分发）。原工程记录的替换件是 `knightspp_Data/resources.assets`（3,758,696 字节）、`resources.assets.resS`（88,227,840 字节）和 `Managed/Assembly-CSharp.dll`（654,848 字节）。
+- 原工程得出的结论：旧包整包替换会让成就接口空引用，战斗跟着卡死；新方案保留正版本体；位图字体必须并进原来的 `Interface` 图集和材质；`.resS` 这种流式资源要按 16 字节对齐追加；3DM 旧译每个汉字之间都夹着空格，得剥掉；日期处 4 个 `ldstr` 改成 `" 天"`；DLC 内容并进主线后，旧存档要新开档才能看到。
+- 授权边界：能确认属于我的是 `dlc_zh.json` 和自写代码。旧译部分不在本仓库的授权范围内，这里的许可不能当作 3DM 旧译的再许可依据。
 
-## 目录约定
+## 目录与许可
 
-- `project.json`：机器可读的项目元数据（版本、档位、Release tag 等）。
-- `translations/`：本项目可公开的译文、译表或游戏内脚本/资源文本；每份文件的具体来源与授权范围见 `NOTICE.md`。
-- `tools/`：整理进仓库的构建、分析、安装或验证脚本。路径常量已脱敏，运行前请搜索 `__` 占位符并按本机环境替换。
-- `docs/原始工程说明.md`：迁移前项目 README 的存档（含当时的交付记录、构建命令、坑与已知限制）；其他 `docs/` 为专题报告。
-
-## 整理与复现说明
-
-- 这只是**工程源整理**，不会随仓库分发游戏本体、原版备份、反编译产物（另有说明除外）、第三方运行时二进制或字体文件。
-- 所有占位符与原始命令仅作参考；不同项目对正版游戏文件、原版素材、字体或第三方工具的依赖不同，是否能够完整重建请看上面的「可复现档位」「验证与边界」。
-- 档位定义统一见 [可复现分级标准](../../docs/可复现分级标准.md)；谢绝把 B/C 档宣传为“一键从零构建”。
-- 详细复现步骤以原工程 README（`docs/原始工程说明.md`）为准，本页的步骤只是索引。
-
-## 许可与版权
-
-- `tools/` 下的自写源代码：[MIT](../../LICENSE)。
-- `translations/` 下的自有译文/译表与文档中的自有译文片段，除另有说明外：[CC BY-NC-SA 4.0](../../LICENSE-Translations.md)。
-- 游戏原文、官方译文、角色/地名、商标、字体与素材归各自权利人；本仓库的许可**不覆盖**这些内容与第三方组件。详见 [NOTICE.md](NOTICE.md) 与根目录 [版权与许可范围](../../NOTICE.md)。
+`project.json` 是元数据，`translations/` 只有自译 DLC，`tools/` 是自写脚本和探针源码，`docs/` 是原工程说明与诊断报告。脚本用 [MIT](../../LICENSE)，自有译文用 [CC BY-NC-SA 4.0](../../LICENSE-Translations.md)；3DM 旧译、官方素材和第三方内容不在内，见 [NOTICE.md](NOTICE.md)。

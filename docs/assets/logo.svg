@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="Steam 游戏汉化工程库">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#173653"/>
+      <stop offset="0.55" stop-color="#0c1b2d"/>
+      <stop offset="1" stop-color="#08111d"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8fd8ff"/>
+      <stop offset="1" stop-color="#2a6f97"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#e2f5ff"/>
+      <stop offset="1" stop-color="#7bd3ff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.8" cy="0.12" r="0.85">
+      <stop offset="0" stop-color="#66c0f4" stop-opacity="0.55"/>
+      <stop offset="0.6" stop-color="#66c0f4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="warm" cx="0.12" cy="0.95" r="0.75">
+      <stop offset="0" stop-color="#e6a860" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#e6a860" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="tile">
+      <rect x="4" y="4" width="112" height="112" rx="28"/>
+    </clipPath>
+  </defs>
+  <rect x="4" y="4" width="112" height="112" rx="28" fill="url(#bg)"/>
+  <g clip-path="url(#tile)">
+    <rect x="4" y="4" width="112" height="112" fill="url(#glow)"/>
+    <rect x="4" y="4" width="112" height="112" fill="url(#warm)"/>
+    <path d="M4 82 C 30 106, 88 112, 116 76 L 116 116 L 4 116 Z" fill="#060f1a" opacity="0.55"/>
+    <path d="M21 31 L12 60 L21 89" fill="none" stroke="#66c0f4" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M99 31 L108 60 L99 89" fill="none" stroke="#66c0f4" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="60" y="81" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Noto Sans SC',sans-serif" font-size="60" font-weight="700" fill="url(#ink)">译</text>
+    <rect x="46" y="93" width="28" height="4" rx="2" fill="#66c0f4"/>
+    <circle cx="95" cy="23" r="5.5" fill="#e6a860"/>
+  </g>
+  <rect x="4.75" y="4.75" width="110.5" height="110.5" rx="27.25" fill="none" stroke="url(#frame)" stroke-width="1.5" opacity="0.9"/>
+</svg>

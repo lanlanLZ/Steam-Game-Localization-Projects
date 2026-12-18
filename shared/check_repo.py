@@ -22,8 +22,13 @@ from build_index import (  # noqa: E402
     BEGIN, END, INDEX, README, load_projects, index_payload, render_markdown,
     replace_readme_section,
 )
+from build_site import render as render_site_outputs  # noqa: E402
 
-REQUIRED_ROOT = ["README.md", "LICENSE", "LICENSE-Translations.md", "NOTICE.md", "index.json", ".gitignore"]
+REQUIRED_ROOT = [
+    "README.md", "LICENSE", "LICENSE-Translations.md", "NOTICE.md", "index.json", ".gitignore",
+    "index.html", "docs/assets/overview.svg", "docs/assets/logo.svg",
+    "docs/assets/site.css", "docs/assets/site.js", "templates/site/index.html",
+]
 REQUIRED_PROJECT_FILES = ["project.json", "README.md", "NOTICE.md"]
 FORBIDDEN_EXTS = {
     ".exe", ".dll", ".sys", ".pdb", ".so", ".dylib", ".zip", ".7z", ".rar", ".tar", ".gz",
@@ -35,6 +40,7 @@ MAX_BYTES = 5 * 1024 * 1024
 TEXT_SUFFIXES = {
     ".md", ".py", ".json", ".txt", ".tsv", ".csv", ".ini", ".cfg", ".bat", ".cmd", ".yml", ".yaml",
     ".gitignore", ".gitattributes", ".lua", ".rpy", ".xml", ".cs", ".c", ".h", ".ps1", ".mod", ".package", ".example",
+    ".html", ".css", ".js", ".svg",
 }
 LOCAL_PATH_RE = re.compile(r"(?<![A-Za-z0-9_])(?!X:[\\/])[A-Za-z]:[\\/][A-Za-z0-9_.\u4e00-\u9fff -]", re.IGNORECASE)
 SECRET_RE = re.compile(
@@ -166,6 +172,14 @@ def main() -> int:
                 errors.append("README.md 项目一览不是最新，请运行 python shared/build_index.py")
         except ValueError as e:
             errors.append(str(e))
+        try:
+            for rel, expected in render_site_outputs(index_payload(projects)).items():
+                site_file = ROOT / rel
+                current = site_file.read_text(encoding="utf-8") if site_file.is_file() else None
+                if current != expected:
+                    errors.append(f"{rel} 不是最新，请运行 python shared/build_index.py")
+        except (ValueError, OSError) as e:
+            errors.append(f"展示页/统计横幅生成检查失败: {e}")
 
     print("=" * 56)
     print(" Steam-Game-Localization-Projects 仓库体检")

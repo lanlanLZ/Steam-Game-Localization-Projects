@@ -1,11 +1,32 @@
-# Steam 游戏汉化工程库
+<p align="center">
+  <img src="docs/assets/logo-256.png" width="104" height="104" alt="Steam 游戏汉化工程库图标">
+</p>
 
-这里公开我（[lanlanLZ](https://github.com/lanlanLZ)）做 Steam 游戏简体中文汉化时留下的**工程源**：译表、脚本、技术文档和校验记录。
+<h1 align="center">Steam 游戏汉化工程库</h1>
 
-- 面向玩家：到 [Releases](https://github.com/lanlanLZ/Steam-Game-Localization-Projects/releases) 下载打包好的补丁。
-- 面向同行：看 [仓库规范](docs/仓库规范.md) 和 [贡献指南](docs/贡献指南.md)，欢迎 Issue / PR 指错、补译。
-- 本仓库**不包含**游戏本体、游戏原始资源、第三方运行时二进制或字体文件，请支持正版。
-- 整理原则：**只上传工程中可公开、来源清楚的部分**；已删除或原本缺失的中间件不重建、不编造；拿不准授权的内容先不公开。可复现程度按 [可复现分级标准](docs/可复现分级标准.md) 分为 A / B / C，目前 12 个项目为 **B 档 9 个、C 档 3 个、A 档 0 个**。
+<p align="center">
+  能公开的译表、脚本、踩坑记录和验证过程，都收在这里。
+</p>
+
+<p align="center">
+  <a href="https://lanlanlz.github.io/Steam-Game-Localization-Projects/"><img alt="在线展示页" src="https://img.shields.io/badge/展示页-在线浏览-66c0f4?style=for-the-badge&labelColor=0b1424"></a>
+  <img alt="12 个工程" src="https://img.shields.io/badge/工程-12_个-7dd3fc?style=for-the-badge&labelColor=0b1424">
+  <img alt="B 档 9 个" src="https://img.shields.io/badge/B_档-9_个-38bdf8?style=for-the-badge&labelColor=0b1424">
+  <img alt="C 档 3 个" src="https://img.shields.io/badge/C_档-3_个-f5b85c?style=for-the-badge&labelColor=0b1424">
+  <img alt="10 个成品包" src="https://img.shields.io/badge/成品包-10_个-34d399?style=for-the-badge&labelColor=0b1424">
+</p>
+
+<p align="center">
+  <a href="https://lanlanlz.github.io/Steam-Game-Localization-Projects/"><img src="docs/assets/overview.svg" alt="工程库数据概览：12 个工程、9 个 B 档、3 个 C 档、10 个 Release 成品包" width="100%"></a>
+</p>
+
+> [!TIP]
+> **只想玩游戏？** 去 [Releases](https://github.com/lanlanLZ/Steam-Game-Localization-Projects/releases) 找对应那一包，源码可以完全不管。装之前看一眼项目 README 里的适用版本和卸载方法。
+>
+> **想读工程、改译文或接着往下改？** 从下面的[项目一览](#项目一览)挑一个，或者先看 [ShellShockLive 样板](projects/shellshock-live/README.md)。
+
+> [!IMPORTANT]
+> 仓库只放工程源，不放游戏本体、游戏原始资源、字体、第三方运行时和成品压缩包。已经删掉或找不到授权依据的文件，这里没有补造。所以目前没有 A 档项目：9 个 B 档能看清做法，但重建还要自备一部分东西；3 个 C 档只能当作存档。
 
 ## 项目一览
 
@@ -28,71 +49,80 @@
 > 每个项目的安装方法、更新日志与已知问题见其 README；成品补丁请到 Releases 下载。
 <!-- END:PROJECTS -->
 
-档位说明：
+## 档位说明
 
-| 档位 | 含义 |
+| 档位 | 是什么意思 |
 |---|---|
-| **A · 完整可复现** | 结合正版游戏与公开工具，可按仓库文档从工程源重建发布包 |
-| **B · 部分可复现** | 译表、核心脚本与文档齐全；个别中间件、二进制或配置未随仓库分发，重建需补依赖 |
-| **C · 仅存档** | 保留译文或说明，不保证可重建 |
+| **A · 完整可复现** | 拿正版游戏，再按文档备齐公开依赖，能从工程源重建发布包，而且实际完整跑通过至少一次对照验证。 |
+| **B · 部分可复现** | 译表、核心脚本和文档都在，缺的是部分中间件、二进制、配置或原版素材。照着做能走通大半，但得自己补东西，不能保证做的和发布包一模一样。 |
+| **C · 仅存档** | 只留下部分译文、代码或说明。可以翻看、学习，不保证能重建。 |
 
-> 档位只表示「别人下载后能重建到什么程度」，不代表汉化质量；各项目为什么是这个档位、缺了什么，见 [可复现分级标准](docs/可复现分级标准.md)。已有本地成品包且可公开的项目放在 GitHub Releases；KOPP1（旧译授权待确认）与 Vermintide 1（语料来源待确认）暂不提供 Release。
+档位说的是“别人拿到仓库能重建到哪一步”，跟汉化质量、文本多少没有关系。每个项目为什么定在这个档位、还缺什么、满足什么条件能升级，都写在 [可复现分级标准](docs/可复现分级标准.md) 里。
 
-## 目录结构
+目前 10 个项目在 Releases 有成品包。KOPP1 的旧译授权没确认，Vermintide 1 的语料来源没确认，所以这两个只公开自有部分，不重新分发成品。ShellShockLive 做过一次从已部署内容出发的重建测试：模组文件 265/265 逐字节一致，但因为模板说明有三处改动，整个压缩包的哈希与旧包不同；它仍然只算 B 档，细节见[验证记录](projects/shellshock-live/docs/验证记录.md)。
+
+## 仓库结构
 
 ```text
 Steam-Game-Localization-Projects/
-├─ README.md                 本文件（“项目一览”由脚本自动生成）
-├─ index.json                机器可读的项目索引（自动生成）
-├─ LICENSE                   代码许可：MIT
-├─ LICENSE-Translations.md   译表/译文许可：CC BY-NC-SA 4.0（署名-非商业-相同方式共享）
+├─ README.md                 本文件（“项目一览”由脚本生成）
+├─ index.html                在线展示页（GitHub Pages 入口）
+├─ index.json                机器可读的项目索引
+├─ LICENSE                   脚本许可：MIT
+├─ LICENSE-Translations.md   译文许可：CC BY-NC-SA 4.0
 ├─ NOTICE.md                 版权范围与第三方组件说明
-├─ docs/                     仓库规范、贡献指南
-│  └─ 可复现分级标准.md       A/B/C 判定、各项目定档依据与升级条件
+├─ site/                     展示页模板、样式与脚本
+├─ docs/                     仓库规范、贡献指南、分级标准、页面资源
 ├─ templates/project/        新项目模板
-├─ shared/                   跨项目通用脚本（Python 标准库）
-│  ├─ new_project.py         从模板新建一个项目
-│  ├─ build_index.py         重新生成 index.json 与下方项目一览
-│  └─ check_repo.py          提交前体检（大文件、二进制、敏感路径、译表格式）
-└─ projects/                 12 个汉化工程（每个项目一个 slug 目录）
-   ├─ shellshock-live/       样板项目：lang/ + 脱敏 config/ + 打包/安装/校验工具
-   ├─ 35mm/                  NS 官方繁中移植的工具与流程存档
-   ├─ after-hours/           GameMaker 贴图重绘 + 字体注入
+├─ shared/                   通用脚本（只用 Python 标准库）
+│  ├─ new_project.py         从模板新建项目
+│  ├─ build_index.py         刷新索引、README 项目表与展示页
+│  ├─ build_site.py          根据 index.json 生成 index.html 和概览图
+│  └─ check_repo.py          提交前体检
+└─ projects/                 12 个汉化工程，一个项目一个目录
+   ├─ shellshock-live/       样板：译表、脱敏配置、打包/安装/校验工具齐全
+   ├─ 35mm/                  NS 官方繁中移植的工具与流程
+   ├─ a-story-about-my-uncle/  UE3 字幕与界面
+   ├─ after-hours/           GameMaker 贴图重绘与字体注入
    ├─ alchemists-castle/     Unity TMP/UGUI 运行时注入
-   ├─ a-story-about-my-uncle/ UE3 字幕与界面
-   ├─ beat-the-game/         UGUI 静态补丁 + 运行时钩子
-   ├─ knights-of-pen-and-paper/ Steam 正版移植旧译 + 自译 DLC（旧译不公开）
+   ├─ beat-the-game/         UGUI 静态补丁与运行时钩子
+   ├─ knights-of-pen-and-paper/  Steam 正版移植旧译 + 自译 DLC
    ├─ scheherazade/          Ren'Py 6 全量翻译与 FixPack 工具
    ├─ snowbot/               UE5 界面与 pak 工程
    ├─ tales-of-maana/        Ren'Py 8 全量重译
-   ├─ vermintide-1/          C 语言字体/文本注入源码（语料不公开）
+   ├─ vermintide-1/          C 语言字体/文本注入源码
    └─ vermintide-2/          官方中文修正 mod 工坊源工程
-      通用结构：project.json / README.md / NOTICE.md / docs/（原工程说明与报告）
-      译文目录：lang/（ShellShockLive 的 key=value 表）或 translations/（其它项目的原生格式：
-                JSON、CSV、TSV、.rpy、Lua mod 源码、C# 源码等）
-      工具目录：tools/（各项目的自写构建、分析与验证脚本，路径已脱敏）
 ```
 
-## 常用命令
+每个项目目录通常有这几个东西：
 
-需要 Python 3.10+（只用标准库，无需 `pip install`）。
+- `project.json`：版本、档位、Release 标签等元数据；根目录的表格和展示页都从它生成。
+- `README.md` / `NOTICE.md`：项目说明、复现边界、版权与第三方组件。
+- `docs/`：原来的工程说明、技术报告和验证记录。
+- `translations/`（或 ShellShockLive 的 `lang/`）：能公开的译文和译表。
+- `tools/`：项目脚本，路径常量大多换成了占位符，运行前要按自己的环境改。
+
+## 本地使用
+
+需要 Python 3.10 或更高版本，不依赖第三方库：
 
 ```powershell
-# 提交前体检
+# 提交前检查：大文件、二进制、敏感路径、索引是否最新
 python shared/check_repo.py
 
-# 改了 project.json 或新增项目后，刷新 README 项目一览与 index.json
+# 改了 project.json 或新增项目后，刷新 index.json、README 项目表和展示页
 python shared/build_index.py
 
 # 新建一个待填写的项目骨架
 python shared/new_project.py my-game --name "某游戏 简中汉化"
 ```
 
-## 许可
+展示页在本地可以直接用浏览器打开 `index.html`。改完文案或项目数据后记得再跑一次 `build_index.py`，否则页面、概览图和 README 表格会对不上。
 
-- **代码 / 脚本**（`shared/`、`projects/*/tools/` 及 `tools/` 下的源码）：[MIT](LICENSE)。
-- **译表与自有译文**（`projects/*/lang/`、`projects/*/translations/` 中作者自有部分及文档中的译文；另有标注的第三方/官方译文除外）：[CC BY-NC-SA 4.0](LICENSE-Translations.md)——可免费使用、分享、非商业修改，须署名并注明修改，衍生译文须同许可发布；**禁止商用、倒卖、付费下载/付费墙**。
-- 各项目的官方中文、第三方旧译、官方素材与字体不适用上述译文许可，范围见项目 `NOTICE.md`。
-- 游戏原作文本、名称、商标、素材归各自权利人，本仓库不授予这些权利；详见 [NOTICE.md](NOTICE.md)。
+## 许可与转载
 
-> 补丁是对游戏客户端的本地修改，可能有被反作弊/联网条款限制的风险。每个项目的 README 会写明自己的风险提示，请自行判断后使用。
+- 脚本和工具源码用 [MIT](LICENSE)。可以拿来用、改、再发布，保留版权声明就行。
+- 作者自己的译表、译文和校对文本用 [CC BY-NC-SA 4.0](LICENSE-Translations.md)。可以免费用、分享、非商业修改；转载或二次发布时请署名、附上仓库链接、写明改过什么，衍生译文也按同一许可发布。不能拿去卖钱、设付费墙或者挂广告分成。
+- 官方中文、第三方旧译、游戏原文、名称、商标和素材不在这两个许可里。每个项目实际包含什么、排除了什么，见它的 `NOTICE.md`；总说明在 [NOTICE.md](NOTICE.md)。
+
+给游戏客户端打本地补丁有风险，可能碰到反作弊或联网条款。每个项目 README 里写了当时的测试情况和已知问题，装不装、怎么装，自己拿主意。

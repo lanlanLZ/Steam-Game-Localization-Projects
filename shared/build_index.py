@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""扫描 projects/*/project.json，生成根目录 index.json 并刷新 README 的“项目一览”。
+"""扫描 projects/*/project.json，生成 index.json、刷新 README“项目一览”，
+并重建展示页 index.html 与统计横幅 docs/assets/overview.svg。
 
 用法：
     python shared/build_index.py
@@ -13,6 +14,8 @@ import json
 import re
 import sys
 from pathlib import Path
+
+from build_site import build as build_site_outputs
 
 ROOT = Path(__file__).resolve().parent.parent
 PROJECTS_DIR = ROOT / "projects"
@@ -143,11 +146,13 @@ def build_index(check_only: bool = False) -> int:
         if not check_only:
             README.write_text(new_readme, encoding="utf-8", newline="\n")
 
+    stale.extend(build_site_outputs(payload, check_only=check_only))
+
     if check_only:
         if stale:
             print("[x] 以下文件不是最新，请运行 python shared/build_index.py：" + ", ".join(stale))
             return 1
-        print(f"[ok] index.json 与 README 项目一览均为最新（{len(projects)} 个项目）")
+        print(f"[ok] index.json、README 项目一览、index.html 与统计横幅均为最新（{len(projects)} 个项目）")
         return 0
     if stale:
         print(f"[ok] 已更新 {', '.join(stale)}（{len(projects)} 个项目）")
@@ -157,7 +162,7 @@ def build_index(check_only: bool = False) -> int:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="生成 index.json 并刷新 README 项目一览")
+    ap = argparse.ArgumentParser(description="生成索引、README 项目一览、展示页与统计横幅")
     ap.add_argument("--check", action="store_true", help="只检查是否最新，不写入文件")
     args = ap.parse_args()
     try:
