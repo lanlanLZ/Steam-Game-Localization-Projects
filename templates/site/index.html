@@ -1,224 +1,282 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Steam 游戏汉化工程库 · lanlanLZ</title>
-  <meta name="description" content="lanlanLZ 的 Steam 游戏简体中文汉化工程库：译表、脚本、技术文档与验证记录，按可复现程度分 A / B / C 三档公开。">
-  <meta name="theme-color" content="#08111e">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Steam 游戏汉化工程库">
-  <meta property="og:description" content="译表、脚本和踩坑记录，都摊在这儿。">
+  <meta name="description" content="Steam 游戏汉化工程档案：整理公开的译表、自写脚本、技术方案和验证记录，按可复现程度分为 A / B / C 三档。">
+  <meta name="theme-color" content="#FBF6EA">
   <link rel="icon" type="image/svg+xml" href="docs/assets/logo.svg">
   <link rel="stylesheet" href="docs/assets/site.css">
-  <script src="docs/assets/site.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">跳到正文</a>
-  <div class="bg-decor" aria-hidden="true"></div>
+  <!-- 纸墨边线的抖动滤镜：给卡片、按钮和面板的描边加一点手绘的抖 -->
+  <svg class="ink-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="ink-wobble" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.024 0.036" numOctaves="2" seed="11" result="noise"/>
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </defs>
+  </svg>
 
-  <header class="site-header" id="top">
+  <div class="bg-decor" aria-hidden="true"></div>
+  <a class="skip-link" href="#projects">跳到工程列表</a>
+
+  <header class="site-header" id="siteHeader">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="汉化工程库首页">
-        <img src="docs/assets/logo.svg" width="36" height="36" alt="">
-        <span class="brand-text">汉化工程库<small>Steam Localization Projects</small></span>
+      <a class="brand" href="#top" aria-label="Steam 游戏汉化工程库 首页">
+        <img class="brand-logo" src="docs/assets/logo.svg" alt="" width="46" height="46">
+        <span class="brand-text">
+          <span class="brand-name">汉化工程库</span>
+          <span class="brand-sub">STEAM GAME LOCALIZATION PROJECTS</span>
+        </span>
       </a>
-      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开导航菜单">
-        <span></span><span></span><span></span>
-      </button>
-      <nav class="site-nav" id="site-nav" aria-label="主导航">
+
+      <nav class="site-nav" id="siteNav" aria-label="页面导航">
         <a href="#projects">工程一览</a>
         <a href="#tiers">可复现分级</a>
         <a href="#players">安装说明</a>
         <a href="#about">仓库内容</a>
         <a class="nav-github" href="https://github.com/lanlanLZ/Steam-Game-Localization-Projects" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
       </nav>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="siteNav">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </header>
 
-  <main id="main">
-    <section class="hero container">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-dot"></span>STEAM 游戏汉化 · 工程档案</p>
-        <h1>做了汉化，<br><span class="text-gradient">也把过程留下来。</span></h1>
-        <p class="hero-lede">译表、脚本、方案和验证记录都在这里。想玩游戏，去 Releases 拿成品补丁；想改翻译，或者自己动手重建，往下看。</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#projects">看看有哪些工程 <span aria-hidden="true">↓</span></a>
-          <a class="btn btn-ghost" href="https://github.com/lanlanLZ/Steam-Game-Localization-Projects/releases" target="_blank" rel="noopener">下载成品补丁 <span aria-hidden="true">↗</span></a>
+  <main id="top">
+    <!-- 首屏 -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span>STEAM 游戏汉化 · 工程档案</p>
+          <h1>做了汉化，<br><span class="text-gradient">也把过程留下来。</span></h1>
+          <p class="hero-lede">译表、脚本、方案和验证记录都在这里。想玩游戏，去 Releases 拿成品补丁；想改翻译，或者自己动手重建，往下看。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">看看有哪些工程 <span class="btn-arrow" aria-hidden="true">↓</span></a>
+            <a class="btn btn-ghost" href="https://github.com/lanlanLZ/Steam-Game-Localization-Projects/releases" target="_blank" rel="noopener">下载成品补丁 <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="hero-note">目前 <strong>{{TOTAL}}</strong> 个工程归档，<strong>{{RELEASES}}</strong> 个成品包已发布。</p>
         </div>
-        <p class="hero-note">目前 <strong>{{TOTAL}}</strong> 个工程归档，<strong>{{RELEASES}}</strong> 个成品包已发布。</p>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="paper-wash wash-one"></div>
+          <div class="paper-wash wash-two"></div>
+
+          <div class="chip chip-c"><i></i>C 档 · {{TIER_C}} 个</div>
+          <div class="chip chip-b"><i></i>B 档 · {{TIER_B}} 个</div>
+
+          <svg class="doodle-arrow" viewBox="0 0 96 64" fill="none">
+            <path d="M6 12 C 32 2, 62 12, 72 38" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="1 6"/>
+            <path d="M60 34 L73 41 L77 26" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+
+          <div class="hero-logo">
+            <img src="docs/assets/logo.svg" alt="" width="120" height="120">
+          </div>
+
+          <div class="hero-panel sketch">
+            <span class="ink-outline"></span>
+            <span class="tape-strip"></span>
+            <div class="panel-bar">
+              <span class="panel-dots"><i></i><i></i><i></i></span>
+              <span class="panel-path">Steam-Game-Localization-Projects /</span>
+            </div>
+            <div class="panel-head">
+              <span class="panel-badge">译</span>
+              <div>
+                <strong>工程书架</strong>
+                <small>只放来源清楚、愿意公开的部分</small>
+              </div>
+            </div>
+            <ul class="panel-list">
+              <li><span class="panel-icon icon-blue"></span><span class="panel-name">projects/</span><span class="panel-meta">{{TOTAL}} 个工程</span></li>
+              <li><span class="panel-icon icon-green"></span><span class="panel-name">lang/ · translations/</span><span class="panel-meta">译表与译文</span></li>
+              <li><span class="panel-icon icon-amber"></span><span class="panel-name">tools/ · shared/</span><span class="panel-meta">脚本与体检</span></li>
+              <li><span class="panel-icon icon-pink"></span><span class="panel-name">Releases</span><span class="panel-meta">{{RELEASES}} 个成品包</span></li>
+            </ul>
+            <div class="panel-foot"><span class="panel-tick"></span>build_site.py · 自动生成</div>
+          </div>
+        </div>
       </div>
 
-      <div class="hero-visual" aria-hidden="true">
-        <div class="glow glow-cyan"></div>
-        <div class="glow glow-amber"></div>
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-        <div class="hero-logo">
-          <img src="docs/assets/logo.svg" alt="" width="168" height="168">
-        </div>
-        <div class="chip chip-c"><i></i>C 档 · {{TIER_C}} 个</div>
-        <div class="chip chip-b"><i></i>B 档 · {{TIER_B}} 个</div>
-        <div class="hero-panel">
-          <div class="panel-bar">
-            <span class="panel-dots"><i></i><i></i><i></i></span>
-            <span class="panel-path">Steam-Game-Localization-Projects /</span>
+      <!-- 数据条 -->
+      <div class="container">
+        <div class="stats-strip" aria-label="工程库数据概览">
+          <div class="stat-card sketch">
+            <span class="ink-outline"></span>
+            <div class="stat-label"><span class="stat-dot dot-ink"></span>工程总数</div>
+            <div class="stat-value">{{TOTAL}}</div>
+            <div class="stat-sub">份公开的工程档案</div>
           </div>
-          <div class="panel-head">
-            <span class="panel-badge">译</span>
-            <div><strong>工程书架</strong><small>只放来源清楚、愿意公开的部分</small></div>
+          <div class="stat-card sketch stat-b">
+            <span class="ink-outline"></span>
+            <div class="stat-label"><span class="stat-dot dot-blue"></span>B 档 · 部分可复现</div>
+            <div class="stat-value">{{TIER_B}}</div>
+            <div class="stat-sub">译表、脚本、文档大多还在</div>
           </div>
-          <ul class="panel-list">
-            <li><span class="row-icon folder"></span><span class="row-path">projects/</span><span class="row-desc">{{TOTAL}} 个工程</span></li>
-            <li><span class="row-icon file"></span><span class="row-path">lang/ · translations/</span><span class="row-desc">译表与译文</span></li>
-            <li><span class="row-icon file"></span><span class="row-path">tools/ · shared/</span><span class="row-desc">脚本与体检</span></li>
-            <li><span class="row-icon tag"></span><span class="row-path">Releases</span><span class="row-desc">{{RELEASES}} 个成品包</span></li>
-          </ul>
-          <div class="panel-foot"><span class="pulse-dot"></span>build_site.py · 自动生成</div>
+          <div class="stat-card sketch stat-c">
+            <span class="ink-outline"></span>
+            <div class="stat-label"><span class="stat-dot dot-amber"></span>C 档 · 仅存档</div>
+            <div class="stat-value">{{TIER_C}}</div>
+            <div class="stat-sub">能翻能看，不保证重建</div>
+          </div>
+          <div class="stat-card sketch stat-rel">
+            <span class="ink-outline"></span>
+            <div class="stat-label"><span class="stat-dot dot-green"></span>Releases</div>
+            <div class="stat-value">{{RELEASES}}</div>
+            <div class="stat-sub">个可下载的成品包</div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="stats-strip container" aria-label="数据概览">
-      <div class="stat-card">
-        <span class="stat-label">工程总数</span>
-        <strong class="stat-value">{{TOTAL}}</strong>
-        <span class="stat-sub">份公开的工程档案</span>
-      </div>
-      <div class="stat-card stat-b">
-        <span class="stat-label"><i></i>B 档 · 部分可复现</span>
-        <strong class="stat-value">{{TIER_B}}</strong>
-        <span class="stat-sub">译表、脚本、文档大多还在</span>
-      </div>
-      <div class="stat-card stat-c">
-        <span class="stat-label"><i></i>C 档 · 仅存档</span>
-        <strong class="stat-value">{{TIER_C}}</strong>
-        <span class="stat-sub">能翻能看，不保证重建</span>
-      </div>
-      <div class="stat-card stat-r">
-        <span class="stat-label"><i></i>Releases</span>
-        <strong class="stat-value">{{RELEASES}}</strong>
-        <span class="stat-sub">个可下载的成品包</span>
-      </div>
-    </section>
-
+    <!-- 工程一览 -->
     <section class="section" id="projects">
       <div class="container">
-        <div class="section-heading" data-reveal>
+        <div class="section-head">
           <div>
-            <p class="eyebrow">PROJECTS · 工程一览</p>
+            <p class="eyebrow"><span class="eyebrow-dot amber"></span>PROJECTS · 工程一览</p>
             <h2>{{TOTAL}} 个工程，各自到了哪一步</h2>
             <p class="section-lede">有的还能凑齐工具重做，有的只剩一份能看的存档。点进项目说明，能看到具体做了什么、缺了什么。</p>
           </div>
-          <a class="text-link" href="https://github.com/lanlanLZ/Steam-Game-Localization-Projects/tree/main/projects" target="_blank" rel="noopener">在 GitHub 看目录 <span aria-hidden="true">↗</span></a>
+          <a class="text-link section-link" href="https://github.com/lanlanLZ/Steam-Game-Localization-Projects/tree/main/projects" target="_blank" rel="noopener">在 GitHub 看目录 <span aria-hidden="true">↗</span></a>
         </div>
 
-        <div class="project-toolbar" data-reveal>
-          <div class="filter-group" role="group" aria-label="按档位筛选">
-            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">全部<span>{{TOTAL}}</span></button>
-            <button class="filter-btn" type="button" data-filter="B" aria-pressed="false">B 档<span>{{TIER_B}}</span></button>
-            <button class="filter-btn" type="button" data-filter="C" aria-pressed="false">C 档<span>{{TIER_C}}</span></button>
+        <div class="toolbar">
+          <div class="filter-group" role="tablist" aria-label="按可复现档位筛选工程">
+            <button class="filter-btn is-active" type="button" data-tier="all" role="tab" aria-selected="true">全部 <span class="filter-count">{{TOTAL}}</span></button>
+            <button class="filter-btn" type="button" data-tier="B" role="tab" aria-selected="false">B 档 <span class="filter-count">{{TIER_B}}</span></button>
+            <button class="filter-btn" type="button" data-tier="C" role="tab" aria-selected="false">C 档 <span class="filter-count">{{TIER_C}}</span></button>
           </div>
-          <label class="project-search">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path></svg>
-            <span class="sr-only">搜索工程</span>
-            <input id="project-search" type="search" placeholder="搜游戏名、引擎或关键词…" autocomplete="off">
+          <label class="search-box" for="projectSearch">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.6" cy="8.6" r="5.4"/><path d="M12.7 12.7 L17 17"/></svg>
+            <input id="projectSearch" type="search" placeholder="搜游戏名、引擎或关键词..." autocomplete="off" aria-label="搜索工程">
           </label>
         </div>
-        <p class="result-line" id="result-line" aria-live="polite">显示全部 {{TOTAL}} 个工程</p>
+        <p class="result-count" id="resultCount">显示全部 {{TOTAL}} 个工程</p>
 
-        <div class="project-grid" id="project-grid">
+        <div class="projects-grid" id="projectsGrid">
 {{PROJECT_CARDS}}
         </div>
-        <div class="empty-state" id="empty-state" hidden>
-          <strong>没找到对得上的工程</strong>
-          <span>换个关键词，或者切回“全部”看看。</span>
-        </div>
+        <p class="empty-state" id="emptyState" hidden>没有找到符合条件的工程，换个关键词或档位试试。</p>
       </div>
     </section>
 
+    <!-- 分级说明 -->
     <section class="section section-alt" id="tiers">
       <div class="container">
-        <div class="section-heading" data-reveal>
-          <div>
-            <p class="eyebrow">REPRODUCIBILITY · 分级</p>
-            <h2>三档，只看一件事：能不能重建</h2>
-            <p class="section-lede">分级跟翻译好坏、文本多少没关系。它只回答一个问题：只拿这个仓库，加上正版游戏和公开工具，别人能把补丁重新做出来多少。</p>
-          </div>
-        </div>
+        <p class="eyebrow"><span class="eyebrow-dot blue"></span>REPRODUCIBILITY · 分级</p>
+        <h2>三档，只看一件事：能不能重建</h2>
+        <p class="section-lede">分级跟翻译好坏、文本多少没关系。它只回答一个问题：只拿这个仓库，加上正版游戏和公开工具，别人能把补丁重新做出来多少。</p>
 
         <div class="tier-grid">
-          <article class="tier-card tier-a" data-reveal>
-            <div class="tier-top">
+          <article class="tier-card tier-a sketch">
+            <span class="ink-outline"></span>
+            <div class="tier-head">
               <span class="tier-letter">A</span>
-              <div><h3>完整可复现</h3><p class="tier-count">目前 {{TIER_A}} 个</p></div>
+              <div>
+                <h3>完整可复现</h3>
+                <p class="tier-count">目前 {{TIER_A}} 个</p>
+              </div>
             </div>
-            <p class="tier-desc">正版游戏和公开依赖都备齐后，按文档能从工程源重新做出发布包，并且至少完整跑通过一次对照验证。</p>
+            <p class="tier-desc">正版游戏和公开依赖都备齐后，按文档能从工程源重新做出发布包，并且至少完整跑通一次对照验证。</p>
             <p class="tier-status"><span>现状</span>这一档还空着。等哪天真跑通了再放进来，不提前占位。</p>
           </article>
-          <article class="tier-card tier-b" data-reveal>
-            <div class="tier-top">
+
+          <article class="tier-card tier-b sketch">
+            <span class="ink-outline"></span>
+            <div class="tier-head">
               <span class="tier-letter">B</span>
-              <div><h3>部分可复现</h3><p class="tier-count">目前 {{TIER_B}} 个</p></div>
+              <div>
+                <h3>部分可复现</h3>
+                <p class="tier-count">目前 {{TIER_B}} 个</p>
+              </div>
             </div>
             <p class="tier-desc">译表、核心脚本和文档都在，但有些中间文件、二进制或原始输入没公开，得自己补依赖。</p>
             <p class="tier-status"><span>现状</span>不保证一键跑通，也不保证做出来逐字节一样。</p>
           </article>
-          <article class="tier-card tier-c" data-reveal>
-            <div class="tier-top">
+
+          <article class="tier-card tier-c sketch">
+            <span class="ink-outline"></span>
+            <div class="tier-head">
               <span class="tier-letter">C</span>
-              <div><h3>仅存档</h3><p class="tier-count">目前 {{TIER_C}} 个</p></div>
+              <div>
+                <h3>仅存档</h3>
+                <p class="tier-count">目前 {{TIER_C}} 个</p>
+              </div>
             </div>
-            <p class="tier-desc">只剩部分译文、代码或说明，关键步骤不全。能翻能学，但不承诺能靠它重建补丁。</p>
-            <p class="tier-status"><span>现状</span>缺的文件没有硬补，只把能找到的部分如实整理了出来。</p>
+            <p class="tier-desc">只剩部分译文、代码或说明，关键步骤不全。能翻能学，但不承诺靠它重建补丁。</p>
+            <p class="tier-status"><span>现状</span>缺的文件没有硬补，也没有拿推测出来的步骤冒充重建记录。</p>
           </article>
         </div>
-        <p class="tier-footnote">拿不准授权的旧译、找不到出处的语料都先留在外面，所以 KOPP1 和 Vermintide 1 暂时没有 Release。每个项目缺了什么，README 里都单独写了；完整的判定依据和升档条件见 <a href="https://github.com/lanlanLZ/Steam-Game-Localization-Projects/blob/main/docs/可复现分级标准.md" target="_blank" rel="noopener">可复现分级标准</a>。</p>
+
+        <p class="tier-footnote">拿不准授权的旧译、找不到出处的语料都先留在外面，所以 KOPP1 和 Vermintide 1 暂时没有 Release。每个项目缺了什么，README 里都单独写了；完整的判定依据和开档条件见 <a href="https://github.com/lanlanLZ/Steam-Game-Localization-Projects/blob/main/docs/可复现分级标准.md" target="_blank" rel="noopener">可复现分级标准</a>。</p>
       </div>
     </section>
 
+    <!-- 玩家安装说明 -->
     <section class="section" id="players">
-      <div class="container player-layout">
-        <div class="player-intro" data-reveal>
-          <p class="eyebrow">FOR PLAYERS · 安装说明</p>
+      <div class="container split-layout">
+        <div class="split-copy">
+          <p class="eyebrow"><span class="eyebrow-dot green"></span>FOR PLAYERS · 安装说明</p>
           <h2>只想装补丁？<br>看完这四步就差不多</h2>
-          <p>能公开的成品都放在 GitHub Releases，源码仓库里不放压缩包。找到对应游戏那一包，再按项目说明里的步骤来。</p>
+          <p class="section-lede">能公开的成品都放在 GitHub Releases，源码仓库里不放压缩包。找到对应游戏那一包，再按项目说明里的步骤来。</p>
           <a class="btn btn-primary" href="https://github.com/lanlanLZ/Steam-Game-Localization-Projects/releases" target="_blank" rel="noopener">去 Releases 挑补丁 <span aria-hidden="true">↗</span></a>
         </div>
-        <ol class="steps" data-reveal>
-          <li>
-            <span class="step-no">01</span>
-            <div><h3>先确认游戏版本</h3><p>不少补丁只认特定的 Build ID，游戏一更新就可能失效。装之前扫一眼项目 README 里的支持范围。</p></div>
-          </li>
-          <li>
-            <span class="step-no">02</span>
-            <div><h3>照着项目说明安装</h3><p>每个补丁的装法不一样：有的用 JSGME，有的替换文件，有的跑脚本。别只凭压缩包里的文件名猜。</p></div>
-          </li>
-          <li>
-            <span class="step-no">03</span>
-            <div><h3>留条还原的后路</h3><p>装之前备份原文件，或者记好卸载方法。有些包自带还原脚本，有些用 Steam 验证文件完整性就能恢复。</p></div>
-          </li>
-          <li>
-            <span class="step-no">04</span>
-            <div><h3>联机和反作弊要多想一步</h3><p>改动游戏文件或运行时组件的补丁，可能碰到反作弊、成就或联机限制。拿不准就先看项目 README 的风险说明。</p></div>
-          </li>
-        </ol>
-      </div>
-      <div class="container">
-        <div class="honest-note" data-reveal>
-          <span class="note-mark" aria-hidden="true">!</span>
-          <div>
-            <strong>两句实在话</strong>
-            <p>部分译文用过 AI 辅助，之后做过人工校对，难免还有别扭的地方；遇到错字、漏翻或者显示问题，欢迎到仓库开 Issue。补丁都是非官方修改，不附带游戏本体，记得支持正版。</p>
+
+        <div class="split-side">
+          <ol class="steps">
+            <li>
+              <span class="step-no">01</span>
+              <div>
+                <h3>先确认游戏版本</h3>
+                <p>不少补丁只认特定的 Build ID，游戏一更新就可能失效。装之前扫一眼项目 README 里的支持范围。</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-no">02</span>
+              <div>
+                <h3>照着项目说明安装</h3>
+                <p>每个补丁的装法不一样：有的用 JSGME，有的替换文件，有的跑脚本。别只凭压缩包里的文件名猜。</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-no">03</span>
+              <div>
+                <h3>留条还原的后路</h3>
+                <p>装之前备份原文件，或者记好卸载方法。有些包自带还原脚本，有些用 Steam 验证文件完整性就能恢复。</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-no">04</span>
+              <div>
+                <h3>联机和反作弊要多想一步</h3>
+                <p>改动游戏文件或运行时组件的补丁，可能碰到反作弊、成就或联机限制。拿不准就先看项目 README 的风险说明。</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="honest-note sketch">
+            <span class="ink-outline"></span>
+            <span class="note-mark" aria-hidden="true">!</span>
+            <div>
+              <strong>两句实在话</strong>
+              <p>有些工程的译文借助过 AI 翻译，再由人工校对，难免还有别扭的地方。遇到错字、漏翻或者显示问题，欢迎到仓库开 Issue。补丁都是非官方修改，不附带游戏本体，记得支持正版。</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- 仓库内容 -->
     <section class="section section-alt" id="about">
       <div class="container about-layout">
-        <div class="about-copy" data-reveal>
-          <p class="eyebrow">INSIDE THE REPO · 仓库内容</p>
+        <div class="about-copy">
+          <p class="eyebrow"><span class="eyebrow-dot pink"></span>INSIDE THE REPO · 仓库内容</p>
           <h2>这里放了什么，<br>没放什么</h2>
           <p>公开的是我写得出处、也愿意公开的部分：译表、自写脚本、技术方案和校验记录。游戏本体、原始素材、字体、第三方运行时和成品压缩包不进源码树。</p>
           <p>旧工程缺的中间文件没有重做，找不到授权的旧译也没有硬放。所以分级停在 B 和 C。以后把缺的补回来、重新跑通了，再往上调。</p>
@@ -228,24 +286,29 @@
             <a class="text-link" href="https://github.com/lanlanLZ/Steam-Game-Localization-Projects/blob/main/NOTICE.md" target="_blank" rel="noopener">版权与第三方说明 <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <div class="folder-grid" data-reveal>
-          <article class="folder-card">
-            <span class="folder-tag">projects/</span>
+
+        <div class="folder-grid">
+          <article class="folder-card sketch">
+            <span class="ink-outline"></span>
+            <span class="folder-tag tag-blue">projects/</span>
             <h3>{{TOTAL}} 个工程</h3>
-            <p>一个工程一个目录，里面是 README、元数据、译表、脚本和原有的技术记录。</p>
+            <p>一个工程一个目录。里面有 README、元数据、译表、脚本和原有的技术记录。</p>
           </article>
-          <article class="folder-card">
-            <span class="folder-tag">shared/</span>
+          <article class="folder-card sketch">
+            <span class="ink-outline"></span>
+            <span class="folder-tag tag-green">shared/</span>
             <h3>通用脚本</h3>
             <p>新建项目、刷新索引、生成这个展示页和提交前体检，只用 Python 标准库。</p>
           </article>
-          <article class="folder-card">
-            <span class="folder-tag">docs/</span>
+          <article class="folder-card sketch">
+            <span class="ink-outline"></span>
+            <span class="folder-tag tag-amber">docs/</span>
             <h3>规范与记录</h3>
-            <p>仓库规范、贡献指南、A / B / C 分级标准，还有本站用的图标和统计横幅。</p>
+            <p>仓库规范、贡献指南、A / B / C 分级标准，还有本站用的图标、概览图和样式。</p>
           </article>
-          <article class="folder-card">
-            <span class="folder-tag">Releases</span>
+          <article class="folder-card sketch">
+            <span class="ink-outline"></span>
+            <span class="folder-tag tag-pink">Releases</span>
             <h3>{{RELEASES}} 个成品包</h3>
             <p>玩家直接下载的地方。ShellShockLive 样板项目还附了编译好的安装包；其余视来源与授权慢慢补。</p>
           </article>
@@ -255,21 +318,27 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-main">
-      <div class="footer-brand">
-        <img src="docs/assets/logo.svg" width="42" height="42" alt="">
-        <div><strong>Steam 游戏汉化工程库</strong><span>由 <a href="https://github.com/lanlanLZ" target="_blank" rel="noopener">lanlanLZ</a> 整理维护</span></div>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="docs/assets/logo.svg" alt="" width="44" height="44">
+          <div>
+            <strong>Steam 游戏汉化工程库</strong>
+            <span>由 lanlanLZ 整理维护</span>
+          </div>
+        </div>
+        <nav class="footer-links" aria-label="相关链接">
+          <a href="https://github.com/lanlanLZ/Steam-Game-Localization-Projects" target="_blank" rel="noopener">GitHub 仓库 <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/lanlanLZ/Steam-Game-Localization-Projects/blob/main/docs/可复现分级标准.md" target="_blank" rel="noopener">可复现分级标准 <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/lanlanLZ/steam-patch-badge" target="_blank" rel="noopener">Steam 汉化补丁角标 <span aria-hidden="true">↗</span></a>
+        </nav>
       </div>
-      <div class="footer-links">
-        <a href="https://github.com/lanlanLZ/Steam-Game-Localization-Projects" target="_blank" rel="noopener">GitHub 仓库 <span aria-hidden="true">↗</span></a>
-        <a href="https://github.com/lanlanLZ/Steam-Game-Localization-Projects/blob/main/docs/可复现分级标准.md" target="_blank" rel="noopener">可复现分级标准</a>
-        <a href="https://lanlanLZ.github.io/steam-patch-badge/" target="_blank" rel="noopener">Steam 汉化补丁角标 <span aria-hidden="true">↗</span></a>
-      </div>
-    </div>
-    <div class="container footer-legal">
-      <p>脚本和工具采用 <a href="https://github.com/lanlanLZ/Steam-Game-Localization-Projects/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a> 许可；作者自译的译文与译表采用 <a href="https://github.com/lanlanLZ/Steam-Game-Localization-Projects/blob/main/LICENSE-Translations.md" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>。游戏原文、官方译文、角色、商标、素材以及第三方组件归各自权利人所有，不在上述许可范围内。详见 <a href="https://github.com/lanlanLZ/Steam-Game-Localization-Projects/blob/main/NOTICE.md" target="_blank" rel="noopener">NOTICE.md</a>。</p>
+      <div class="footer-divider"></div>
+      <p class="footer-legal">脚本和工具采用 <strong>MIT</strong> 许可；作者自译的译文与译表采用 <strong>CC BY-NC-SA 4.0</strong>。游戏原文、官方译文、角色、商标、素材以及第三方组件归各自权利人所有，不在上述许可范围内。详见 <a href="https://github.com/lanlanLZ/Steam-Game-Localization-Projects/blob/main/NOTICE.md" target="_blank" rel="noopener">NOTICE.md</a>。</p>
       <p class="footer-meta">页面由 shared/build_site.py 根据 index.json 生成 · 数据更新于 {{UPDATED}}</p>
     </div>
   </footer>
+
+  <script src="docs/assets/site.js" defer></script>
 </body>
 </html>

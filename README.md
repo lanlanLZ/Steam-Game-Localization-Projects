@@ -9,11 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://lanlanlz.github.io/Steam-Game-Localization-Projects/"><img alt="在线展示页" src="https://img.shields.io/badge/展示页-在线浏览-66c0f4?style=for-the-badge&labelColor=0b1424"></a>
-  <img alt="12 个工程" src="https://img.shields.io/badge/工程-12_个-7dd3fc?style=for-the-badge&labelColor=0b1424">
-  <img alt="B 档 9 个" src="https://img.shields.io/badge/B_档-9_个-38bdf8?style=for-the-badge&labelColor=0b1424">
-  <img alt="C 档 3 个" src="https://img.shields.io/badge/C_档-3_个-f5b85c?style=for-the-badge&labelColor=0b1424">
-  <img alt="10 个成品包" src="https://img.shields.io/badge/成品包-10_个-34d399?style=for-the-badge&labelColor=0b1424">
+  <a href="https://lanlanlz.github.io/Steam-Game-Localization-Projects/"><img alt="在线展示页" src="https://img.shields.io/badge/展示页-在线浏览-2E7FB0?style=for-the-badge&labelColor=26221C"></a>
+  <img alt="12 个工程" src="https://img.shields.io/badge/工程-12_个-6B6457?style=for-the-badge&labelColor=26221C">
+  <img alt="B 档 9 个" src="https://img.shields.io/badge/B_档-9_个-2E7FB0?style=for-the-badge&labelColor=26221C">
+  <img alt="C 档 3 个" src="https://img.shields.io/badge/C_档-3_个-A9761C?style=for-the-badge&labelColor=26221C">
+  <img alt="10 个成品包" src="https://img.shields.io/badge/成品包-10_个-3F8F5E?style=for-the-badge&labelColor=26221C">
 </p>
 
 <p align="center">
@@ -71,13 +71,14 @@ Steam-Game-Localization-Projects/
 ├─ LICENSE                   脚本许可：MIT
 ├─ LICENSE-Translations.md   译文许可：CC BY-NC-SA 4.0
 ├─ NOTICE.md                 版权范围与第三方组件说明
-├─ site/                     展示页模板、样式与脚本
-├─ docs/                     仓库规范、贡献指南、分级标准、页面资源
+├─ templates/site/           纸墨风展示页模板
+├─ docs/                     仓库规范、贡献指南、分级标准；assets/ 放图标、站点样式和概览图
 ├─ templates/project/        新项目模板
 ├─ shared/                   通用脚本（只用 Python 标准库）
 │  ├─ new_project.py         从模板新建项目
 │  ├─ build_index.py         刷新索引、README 项目表与展示页
 │  ├─ build_site.py          根据 index.json 生成 index.html 和概览图
+│  ├─ wenkai_glyphs.py       概览图与图标用的霞鹜文楷字形轮廓
 │  └─ check_repo.py          提交前体检
 └─ projects/                 12 个汉化工程，一个项目一个目录
    ├─ shellshock-live/       样板：译表、脱敏配置、打包/安装/校验工具齐全

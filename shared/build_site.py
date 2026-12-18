@@ -1,18 +1,21 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""根据 index.json 数据生成展示页 index.html 与统计横幅 docs/assets/overview.svg。
+"""根据 index.json 生成纸墨手账风的展示页 index.html 与统计横幅 docs/assets/overview.svg。
 
 用法：
     python shared/build_site.py
     python shared/build_site.py --check   # 只检查是否最新，不改文件
 
 页面的静态样式和交互在 docs/assets/site.css、docs/assets/site.js；
-HTML 模板在 templates/site/index.html。所有图标、横幅都是仓库里的本地文件。
+HTML 模板在 templates/site/index.html。横幅的字形来自 shared/wenkai_glyphs.py
+（霞鹜文楷 OFL 子集），不依赖查看者系统里是否安装了同款字体。
 """
 from __future__ import annotations
 
 import argparse
 import html
+import math
+import random
 import sys
 from pathlib import Path
 from urllib.parse import quote
@@ -24,23 +27,94 @@ SITE = ROOT / "index.html"
 OVERVIEW = ROOT / "docs" / "assets" / "overview.svg"
 REPO_URL = "https://github.com/lanlanLZ/Steam-Game-Localization-Projects"
 
-TIER_SHORT = {
-    "A": "A 档 · 完整可复现",
-    "B": "B 档 · 部分可复现",
-    "C": "C 档 · 仅存档",
-}
-TIER_METRIC_LABEL = {
-    "A": "A 档 · 完整可复现",
-    "B": "B 档 · 部分可复现",
-    "C": "C 档 · 仅存档",
-}
-TIER_COLOR = {"A": "#4ade80", "B": "#66c0f4", "C": "#e6a860"}
-TIER_GRADIENT = {"A": "barA", "B": "barB", "C": "barC"}
-SANS_STACK = "'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC',sans-serif"
+try:  # 字形子集和脚本放在同一目录
+    from wenkai_glyphs import GLYPHS
+except Exception:  # pragma: no cover - 缺子集时退回系统字体
+    GLYPHS = {}
+
+USED: set[str] = set()
+
+# 纸墨配色：米色纸底、墨黑线、粉彩点缀（与角标项目的统计图同一套）
+PAPER = "#FBF6EA"
+CARD = "#FFFDF6"
+INK = "#26221C"
+SUB = "#6B6457"
+RULE = "#D9CDB4"
+HILITE = "#FFF6DE"
+BLUE = "#8FC7E8"
+BLUE_T = "#2E7FB0"
+AMBER = "#F5C46B"
+AMBER_T = "#B98423"
+GREEN = "#9BD7A8"
+GREEN_T = "#3F8F5E"
+FONT = "KaiTi, STKaiti, 'LXGW WenKai', 'Kaiti SC', 'Noto Serif CJK SC', serif"
 
 
 def _esc(value: object) -> str:
     return html.escape(str(value), quote=True)
+
+
+def num(x: float) -> str:
+    return f"{x:.2f}".rstrip("0").rstrip(".")
+
+
+def rough_rect(x: float, y: float, w: float, h: float, r: float = 10, amp: float = 1.2, seed: int = 1) -> str:
+    """带确定性抖动的圆角矩形路径，模仿手绘墨线。"""
+    rnd = random.Random(seed)
+    pts: list[tuple[float, float]] = []
+
+    def line(x1: float, y1: float, x2: float, y2: float, n: int) -> None:
+        for i in range(n):
+            t = i / n
+            pts.append((x1 + (x2 - x1) * t + rnd.uniform(-amp, amp) * 0.25,
+                        y1 + (y2 - y1) * t + rnd.uniform(-amp, amp) * 0.25))
+
+    def arc(cx: float, cy: float, a0: float, a1: float, n: int) -> None:
+        for i in range(n):
+            a = a0 + (a1 - a0) * (i / n)
+            rr = r + rnd.uniform(-amp, amp) * 0.35
+            pts.append((cx + rr * math.cos(a), cy + rr * math.sin(a)))
+
+    line(x + r, y, x + w - r, y, 30)
+    arc(x + w - r, y + r, -1.5708, 0, 6)
+    line(x + w, y + r, x + w, y + h - r, 14)
+    arc(x + w - r, y + h - r, 0, 1.5708, 6)
+    line(x + w - r, y + h, x + r, y + h, 30)
+    arc(x + r, y + h - r, 1.5708, 3.1416, 6)
+    line(x, y + h - r, x, y + r, 14)
+    arc(x + r, y + r, 3.1416, 4.7124, 6)
+    pts.append(pts[0])
+    return "M " + " L ".join(f"{p[0]:.2f} {p[1]:.2f}" for p in pts) + " Z"
+
+
+def label(x: float, y: float, text: object, size: float = 14, color: str = SUB, weight: str = "400") -> str:
+    """优先把文字画成文楷字形路径，跨平台显示一致；缺字时退回系统楷体。"""
+    s = str(text)
+    if not GLYPHS or any(ch not in GLYPHS for ch in s):
+        return (f'<text x="{num(x)}" y="{num(y)}" fill="{color}" font-size="{num(size)}" font-weight="{weight}" '
+                f'font-family="{FONT}">{xml_escape(s)}</text>')
+    k = size / 1000.0
+    stroke = 0 if weight in ("400", "normal") else (22 if weight in ("700", "bold") else 14)
+    head = f'<g transform="translate({num(x)} {num(y)}) scale({k:.5f})" fill="{color}"'
+    if stroke:
+        head += f' stroke="{color}" stroke-width="{stroke}" stroke-linejoin="round"'
+    parts = [head + ">"]
+    adv = 0.0
+    for ch in s:
+        d, a = GLYPHS[ch]
+        USED.add(ch)
+        if d:
+            parts.append(f'<use href="#g{ord(ch):X}" x="{num(adv)}"/>')
+        adv += a
+    parts.append("</g>")
+    return "".join(parts)
+
+
+def label_width(text: object, size: float) -> float:
+    s = str(text)
+    if GLYPHS and all(ch in GLYPHS for ch in s):
+        return sum(GLYPHS[ch][1] for ch in s) * size / 1000.0
+    return len(s) * size * 0.62
 
 
 def _stats(payload: dict) -> dict:
@@ -63,6 +137,11 @@ def _stats(payload: dict) -> dict:
 def render_cards(payload: dict) -> str:
     """返回项目卡片的 HTML 片段（每张卡片靠 data-tier / data-search 供筛选）。"""
     cards: list[str] = []
+    tier_short = {
+        "A": "A 档 · 完整可复现",
+        "B": "B 档 · 部分可复现",
+        "C": "C 档 · 仅存档",
+    }
     for project in payload.get("projects", []):
         tier = str(project.get("tier", "C"))
         slug = str(project.get("slug", ""))
@@ -93,8 +172,9 @@ def render_cards(payload: dict) -> str:
             "\n".join(
                 [
                     f'          <article class="project-card tier-{_esc(tier)}" data-tier="{_esc(tier)}" data-search="{_esc(search_blob)}">',
+                    '            <span class="ink-outline" aria-hidden="true"></span>',
                     '            <div class="card-top">',
-                    f'              <span class="tier-pill"><i></i>{_esc(TIER_SHORT.get(tier, tier))}</span>',
+                    f'              <span class="tier-pill"><i></i>{_esc(tier_short.get(tier, tier))}</span>',
                     f'              <span class="card-version">v{_esc(version)}</span>',
                     '            </div>',
                     f'            <h3 class="card-title"><a href="{_esc(project_url)}" target="_blank" rel="noopener">{_esc(name)}</a></h3>',
@@ -113,127 +193,92 @@ def render_cards(payload: dict) -> str:
 
 
 def render_overview_svg(payload: dict) -> str:
-    """生成 README 与文档共用的 1200×300 统计横幅（纯字符串，确定性输出）。"""
+    """生成 README 与文档共用的 1200×300 纸墨风统计横幅（确定性输出）。"""
+    global USED
+    USED = set()
     stats = _stats(payload)
     total, a, b, c = stats["total"], stats["A"], stats["B"], stats["C"]
     releases, updated = stats["releases"], stats["updated"]
 
-    bar_x, bar_y, bar_w, bar_h = 500, 192, 644, 14
-    segments: list[str] = []
-    nonzero = [(tier, {"A": a, "B": b, "C": c}[tier]) for tier in ("A", "B", "C") if {"A": a, "B": b, "C": c}[tier] > 0]
-    if nonzero and total > 0:
-        gap = 4 if len(nonzero) > 1 else 0
-        usable = bar_w - gap * (len(nonzero) - 1)
-        widths = [int(round(usable * count / total)) for _, count in nonzero]
-        widths[-1] += usable - sum(widths)
-        cursor = bar_x
-        for (tier, _), width in zip(nonzero, widths):
-            segments.append(
-                f'      <rect x="{cursor}" y="{bar_y}" width="{width}" height="{bar_h}" fill="url(#{TIER_GRADIENT[tier]})"/>'
-            )
-            cursor += width + gap
-    segments_svg = "\n".join(segments) if segments else (
-        f'      <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" fill="#1a2d43"/>'
+    aria = (
+        f"工程库数据概览：{total} 个工程，A 档 {a} 个，B 档 {b} 个，C 档 {c} 个，"
+        f"已发布 {releases} 个 Release 成品包，数据更新于 {updated}"
     )
 
-    metrics = [
-        (500, str(total), "个汉化工程", "#f1f7ff"),
-        (662, str(b), TIER_METRIC_LABEL["B"], "#66c0f4"),
-        (824, str(c), TIER_METRIC_LABEL["C"], "#e6a860"),
-        (986, str(releases), "个 Release 成品包", "#4ade80"),
-    ]
-    metric_svg = []
-    for x, value, label, color in metrics:
-        metric_svg.append(
-            "\n".join(
-                [
-                    f'    <text x="{x}" y="96" font-size="52" font-weight="700" letter-spacing="-1" fill="{color}">{xml_escape(value)}</text>',
-                    f'    <text x="{x}" y="127" font-size="15" fill="#9cb3cb">{xml_escape(label)}</text>',
-                    f'    <rect x="{x}" y="145" width="26" height="3" rx="1.5" fill="{color}" opacity="0.75"/>',
-                ]
-            )
-        )
+    out: list[str] = []
+    out.append(
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" '
+        f'role="img" aria-label="{xml_escape(aria)}">'
+    )
+    out.append("  <title>Steam 游戏汉化工程库 · 数据概览</title>")
+    # 米色纸底 + 抖动墨线外框
+    out.append(
+        f'  <path d="{rough_rect(3, 3, 1194, 294, 16, 1.4, 31)}" fill="{PAPER}" stroke="{INK}" '
+        f'stroke-width="2.2" stroke-linejoin="round"/>'
+    )
 
+    # 标题区
+    out.append("  " + label(46, 60, "汉化工程库概览", 34, INK, "700"))
+    out.append("  " + label(46, 92, f"{total} 个工程 · A 档 {a} 个 · B 档 {b} 个 · C 档 {c} 个 · {releases} 个成品包", 15, SUB))
+    out.append("  " + label(46, 120, f"译表、脚本和踩坑记录，都摊在这儿。数据来自 index.json · 更新于 {updated}", 12.5, SUB))
+
+    # 右上角 A 档小标签（跟统计图的圆角描边小牌同一做法）
+    out.append(
+        f'  <path d="{rough_rect(906, 36, 248, 36, 18, 0.8, 43)}" fill="{HILITE}" stroke="{INK}" '
+        f'stroke-width="1.3" stroke-linejoin="round"/>'
+    )
+    out.append(f'  <circle cx="928" cy="54" r="4.2" fill="none" stroke="{SUB}" stroke-width="1.4"/>')
+    out.append("  " + label(940, 58.5, f"A 档 · 完整可复现：{a} 个", 13, INK))
+
+    # 四张纸片数据卡
+    metrics = [
+        (str(total), "个工程", "工程总数", "份公开的工程档案", INK, INK, 51),
+        (str(b), "个", "B 档 · 部分可复现", "译表、脚本、文档大多还在", BLUE, BLUE_T, 52),
+        (str(c), "个", "C 档 · 仅存档", "能翻能看，不保证重建", AMBER, AMBER_T, 53),
+        (str(releases), "个", "Releases", "可下载的成品包", GREEN, GREEN_T, 54),
+    ]
+    card_y, card_h, card_w = 146, 114, 268
+    for i, (value, unit, title, sub, dot, value_color, seed) in enumerate(metrics):
+        x = 40 + i * (card_w + 16)
+        out.append(
+            f'  <path d="{rough_rect(x, card_y, card_w, card_h, 12, 1.05, seed)}" fill="{CARD}" '
+            f'stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/>'
+        )
+        out.append(
+            f'  <circle cx="{x + 25}" cy="{card_y + 25}" r="4.5" fill="{dot}" stroke="{INK}" stroke-width="0.9"/>'
+        )
+        out.append("  " + label(x + 38, card_y + 30, title, 14, SUB))
+        out.append("  " + label(x + 20, card_y + 82, value, 40, value_color, "700"))
+        out.append("  " + label(x + 20 + label_width(value, 40) + 8, card_y + 80, unit, 13, SUB))
+        out.append("  " + label(x + 20, card_y + 101, sub, 12, SUB))
+
+    # 页脚：虚线 + 档位说明
+    out.append(f'  <line x1="46" y1="272" x2="1154" y2="272" stroke="{RULE}" stroke-width="1.2" stroke-dasharray="6 6"/>')
     caption = (
         "A 档暂未达到 · B 档需自备部分依赖 · C 档只作存档"
         if a == 0
         else "A 档完整可复现 · B 档需自备部分依赖 · C 档只作存档"
     )
-    aria = (
-        f"工程库数据概览：{total} 个工程，A 档 {a} 个，B 档 {b} 个，C 档 {c} 个，"
-        f"已发布 {releases} 个 Release 成品包，数据更新于 {updated}"
-    )
-    lines = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="' + xml_escape(aria) + '">',
-        "  <title>Steam 游戏汉化工程库 · 数据概览</title>",
-        "  <defs>",
-        '    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">',
-        '      <stop offset="0" stop-color="#11243a"/>',
-        '      <stop offset="0.52" stop-color="#0c1829"/>',
-        '      <stop offset="1" stop-color="#08111e"/>',
-        "    </linearGradient>",
-        '    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">',
-        '      <stop offset="0" stop-color="#4a8fbd" stop-opacity="0.75"/>',
-        '      <stop offset="0.5" stop-color="#1f3a55"/>',
-        '      <stop offset="1" stop-color="#1a3048"/>',
-        "    </linearGradient>",
-        '    <linearGradient id="barA" x1="0" y1="0" x2="1" y2="0">',
-        '      <stop offset="0" stop-color="#2fae65"/>',
-        '      <stop offset="1" stop-color="#4ade80"/>',
-        "    </linearGradient>",
-        '    <linearGradient id="barB" x1="0" y1="0" x2="1" y2="0">',
-        '      <stop offset="0" stop-color="#2a6f97"/>',
-        '      <stop offset="1" stop-color="#66c0f4"/>',
-        "    </linearGradient>",
-        '    <linearGradient id="barC" x1="0" y1="0" x2="1" y2="0">',
-        '      <stop offset="0" stop-color="#b97a3c"/>',
-        '      <stop offset="1" stop-color="#e6a860"/>',
-        "    </linearGradient>",
-        '    <radialGradient id="glow" cx="50%" cy="50%" r="50%">',
-        '      <stop offset="0" stop-color="#66c0f4" stop-opacity="0.32"/>',
-        '      <stop offset="1" stop-color="#66c0f4" stop-opacity="0"/>',
-        "    </radialGradient>",
-        '    <radialGradient id="warm" cx="50%" cy="50%" r="50%">',
-        '      <stop offset="0" stop-color="#e6a860" stop-opacity="0.16"/>',
-        '      <stop offset="1" stop-color="#e6a860" stop-opacity="0"/>',
-        "    </radialGradient>",
-        '    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">',
-        '      <circle cx="1.5" cy="1.5" r="1" fill="#9fc9ea" opacity="0.10"/>',
-        "    </pattern>",
-        '    <clipPath id="barClip"><rect x="500" y="192" width="644" height="14" rx="7"/></clipPath>',
-        "  </defs>",
-        '  <rect x="1" y="1" width="1198" height="298" rx="22" fill="url(#bg)" stroke="url(#frame)" stroke-width="1.5"/>',
-        '  <rect x="1" y="1" width="1198" height="298" rx="22" fill="url(#dots)"/>',
-        '  <circle cx="1090" cy="18" r="190" fill="url(#glow)" opacity="0.6"/>',
-        '  <circle cx="70" cy="290" r="150" fill="url(#warm)" opacity="0.55"/>',
-        '  <g font-family="' + SANS_STACK + '">',
-        '    <rect x="56" y="36" width="168" height="28" rx="14" fill="#10263b" stroke="#235070"/>',
-        '    <circle cx="73" cy="50" r="3.5" fill="#66c0f4"/>',
-        '    <text x="84" y="54.5" font-size="12.5" font-weight="600" letter-spacing="0.8" fill="#9dd9fb">STEAM 汉化工程库</text>',
-        '    <text x="56" y="116" font-size="42" font-weight="700" letter-spacing="-0.5" fill="#f2f8ff">工程库概览</text>',
-        '    <text x="56" y="151" font-size="17" fill="#a9bfd6">译表、脚本和踩坑记录，都摊在这儿。</text>',
-        f'    <text x="56" y="180" font-size="13" fill="#6f8aa6">数据来自 index.json · 更新于 {xml_escape(updated)}</text>',
-        '    <rect x="56" y="205" width="244" height="36" rx="18" fill="#0c1828" stroke="#2a4058"/>',
-        '    <circle cx="76" cy="223" r="4.5" fill="none" stroke="#6c86a3" stroke-width="1.5"/>',
-        f'    <text x="89" y="228" font-size="13.5" fill="#b9cbe0">A 档 · 完整可复现：{xml_escape(str(a))} 个</text>',
-        '    <line x1="472" y1="38" x2="472" y2="262" stroke="#1c334b" stroke-width="1"/>',
-        "\n".join(metric_svg),
-        '    <rect x="500" y="192" width="644" height="14" rx="7" fill="#16283d"/>',
-        '    <g clip-path="url(#barClip)">',
-        segments_svg,
-        "    </g>",
-        '    <circle cx="504" cy="232" r="4" fill="#617b97"/>',
-        f'    <text x="514" y="237" font-size="14.5" fill="#9cb3cb">A 档 · {xml_escape(str(a))} 个</text>',
-        '    <circle cx="642" cy="232" r="4" fill="#66c0f4"/>',
-        f'    <text x="652" y="237" font-size="14.5" fill="#bfe6fb">B 档 · {xml_escape(str(b))} 个</text>',
-        '    <circle cx="784" cy="232" r="4" fill="#e6a860"/>',
-        f'    <text x="794" y="237" font-size="14.5" fill="#f0c591">C 档 · {xml_escape(str(c))} 个</text>',
-        f'    <text x="1144" y="237" font-size="13.5" text-anchor="end" fill="#6f8aa6">合计 {xml_escape(str(total))} 个工程</text>',
-        f'    <text x="500" y="269" font-size="12.5" fill="#5f7a96">{xml_escape(caption)}</text>',
-        "  </g>",
-        "</svg>",
-    ]
-    return "\n".join(lines) + "\n"
+    out.append("  " + label(46, 290, caption, 12, SUB))
+    right_text = f"合计 {total} 个工程"
+    out.append("  " + label(1154 - label_width(right_text, 12), 290, right_text, 12, SUB))
+    out.append("</svg>")
+
+    # 把用到的字形路径放进 <defs>，<use> 引用，跨平台一致
+    body = "\n".join(out)
+    defs = ""
+    if USED:
+        items = []
+        for ch in sorted(USED):
+            d, _a = GLYPHS[ch]
+            if d:
+                items.append(f'<path id="g{ord(ch):X}" d="{d}"/>')
+        if items:
+            defs = "<defs>" + "".join(items) + "</defs>\n"
+    if defs:
+        marker = body.index(">", body.index("<svg")) + 1
+        body = body[:marker] + "\n" + defs + body[marker:]
+    return body + "\n"
 
 
 def render_index_html(payload: dict) -> str:
