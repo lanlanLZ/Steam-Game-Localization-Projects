@@ -1,7 +1,7 @@
 # 译文许可（CC BY-NC-SA 4.0）
 
 > SPDX 标识：`CC-BY-NC-SA-4.0`
-> 适用于 `projects/*/lang/` 下的译表、译文与校对文本，以及仓库文档中标注为译文的片段（统称“本译文”）。
+> 适用于 `projects/*/lang/`、`projects/*/translations/` 下由作者原创或有权公开的译文、译表与校对文本，以及仓库文档中标注为自有译文的片段（统称“本译文”）；各项目 `NOTICE.md` 中明确排除的官方译文、第三方旧译、外部语料、官方素材与字体不在本许可范围。
 > 原游戏文本、名称、商标、图片与游戏资源不属于本许可范围，其权利归原游戏作者/发行商所有。
 
 Copyright (c) 2026 lanlanLZ and contributors
@@ -26,7 +26,7 @@ Copyright (c) 2026 lanlanLZ and contributors
 
 - 游戏原作文本、角色名、武器名、商标与素材仍归原权利人，仅作为译文的对照键名或合理引用出现。
 - 本仓库脚本采用 [MIT 许可](LICENSE)。
-- 第三方工具（BepInEx、XUnity.AutoTranslator、JSGME、字体资产等）不在本仓库内，各自适用其原许可；详见 [NOTICE.md](NOTICE.md)。
+- 第三方工具（BepInEx、XUnity.AutoTranslator、JSGME、字体资产等）不随本仓库源码树分发；可能出现在既有 Releases 成品包中，各自适用其原许可；详见 [NOTICE.md](NOTICE.md) 与各项目 `NOTICE.md`。
 
 ## 简单说
 

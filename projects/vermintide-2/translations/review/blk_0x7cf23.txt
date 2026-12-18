@@ -1,0 +1,54 @@
+EN: Trial by Plague III: Grail Knight
+ZH: 瘟疫审判3：圣杯骑士
+
+EN: New career for Markus Kruber
+
+The Grail Knight is the pride of Bretonnia – a blessed warri
+ZH: 马库斯·克鲁泊尔的新职业
+
+圣杯骑士是巴托尼亚的骄傲，是被神秘的湖之女神授予力量的幸运勇者。和所有的巴托尼亚骑士一样，他从不参与远程战斗，喜欢在近距离与高手过招。无论是用长剑还是用
+
+EN: Trial by Plague IV: Grail Knight
+ZH: 瘟疫审判4：圣杯骑士
+
+EN: Use the Bretonnian Longsword to riposte a monster three times and kill it without getting 
+ZH: 使用巴托尼亚长剑回击怪物3次，并且扮演圣杯骑士无伤击杀它。
+
+EN: Complete a map without falling below 90% health as Grail Knight.
+ZH: 扮演圣杯骑士在生命值维持在不低于90%的前提下完成地图。
+
+EN: Deals 25% more damage to the first enemy hit.
+ZH: 对第一个击中的敌人额外造成25%伤害。
+
+EN: Completed 40 Quickplay Weaves
+ZH: 完成40次快速魔网
+
+EN: Trial by Plague I: Grail Knight
+ZH: 瘟疫审判1：圣杯骑士
+
+EN: Complete Act 2 without failing a mission on Legend difficulty or above as Grail Knight.
+ZH: 扮演圣杯骑士以传奇或以上难度完成第二幕。
+
+EN: Trial by Plague II: Grail Knight
+ZH: 瘟疫审判2：圣杯骑士
+
+EN: Have you notice how Azumgi keeps speaking of himself in the 3rd person? All this 'knight o
+ZH: 你注意到大块头会用第三人称称呼自己了吗？这堆“圣杯骑士”的屁话。
+
+EN: Complete Act 1 without failing a mission on Legend difficulty or above as Grail Knight.
+ZH: 扮演圣杯骑士以传奇或以上难度完成第一幕。
+
+EN: Quest Season 3
+ZH: 第三季任务
+
+EN: Complete 100 missions as the Grail Knight.
+ZH: 作为圣杯骑士完成100个任务。
+
+EN: Complete Act 3 without failing a mission on Legend difficulty or above as Grail Knight.
+ZH: 扮演圣杯骑士以传奇或以上难度完成第三幕。
+
+EN: Increases movement speed by 10%.
+ZH: 移动速度提高10%。
+
+EN: Upon entering a mission the Lady of the Lake grants 2 random Duties for the Grail Knight a
+ZH: 进入任务后，湖之女神会随机授予2个圣杯使命供圣杯骑士及其小队完成任务。完成一个任务后，小队在完成剩余任务时将被赋予一项神赐。

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "slug": "snowbot",
+  "name": "SnowBot 简体中文汉化",
+  "name_en": "SnowBot",
+  "appid": 4243940,
+  "engine": "Unreal Engine 5.3",
+  "method": "替换 localres 文本并封装 _P.pak + 同路径字体资源（Noto Sans SC）",
+  "tier": "C",
+  "status": "released",
+  "version": "1.0",
+  "release_tag": "snowbot-v1.0",
+  "updated": "2026-12-19",
+  "summary": "UE5 界面 117 条唯一文本 + 字体，单 pak 补丁（构建链部分缺失）",
+  "license": {
+    "code": "MIT",
+    "translations": "CC-BY-NC-SA-4.0"
+  }
+}

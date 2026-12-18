@@ -1,0 +1,1047 @@
+[
+ {
+  "id": 109,
+  "en": "You awake from your disturbed dreams with a terrible headache. \r\nYou are on the floor in a storage room and can't for the life of you remember how you ended up in such a ghastly way. \r\nIn fact, you can't remember anything at all! You can't remember if it's the year 2642 or 2632. \r\nYou can't even remember what species you belong to.",
+  "zh": "你从噩梦中醒来，头痛欲裂。\r\n你躺在储藏室地板上，怎么也想不起自己为何落到这步田地。\r\n其实你什么都想不起来！连今年是 2642 还是 2632 年都不知道。\r\n你甚至不记得自己是什么物种。"
+ },
+ {
+  "id": 111,
+  "en": "Look around.",
+  "zh": "四处看看"
+ },
+ {
+  "id": 113,
+  "en": "You assume you were wrong to awake from the get-go and very much prefered your life when you were fast asleep. \r\nYou choose to close your tiny eyes and go back to sleep.",
+  "zh": "你觉得自己本就不该醒来，还是睡着的日子好。\r\n你闭上小眼睛，继续睡。"
+ },
+ {
+  "id": 115,
+  "en": "You look around. A mirror and a window. \r\nNeat! \r\nYou notice a door at the end of the room, where they naturally stand. \r\nThe room is full of cardboard boxes.",
+  "zh": "你环视四周。一面镜子，一扇窗。\r\n真妙！\r\n房间尽头有扇门，门本就该在那儿。\r\n房里堆满纸箱。"
+ },
+ {
+  "id": 116,
+  "en": "Look at yourself in the mirror.",
+  "zh": "照照镜子"
+ },
+ {
+  "id": 117,
+  "en": "Look out the window.",
+  "zh": "望向窗外"
+ },
+ {
+  "id": 118,
+  "en": "Walk out the door.",
+  "zh": "走出门去"
+ },
+ {
+  "id": 119,
+  "en": "You fall asleep on the floor again. Why should you care about who and where you are anyway?\r\nIn the dream you are a sea captain on a sinking ship. Water fills your lungs and you can't breath. You die. Oops.\r\n\r\nGame over.\r\n\r\n\r\n\r\nPress R to restart\r\nPress Q to quit",
+  "zh": "你又躺在地板上睡着了。管他是谁、在哪呢？\r\n梦里你是沉船上的船长。海水灌满肺，你无法呼吸。你死了。哎呀。\r\n\r\n游戏结束。\r\n\r\n\r\n\r\n按 R 重开\r\n按 Q 退出"
+ },
+ {
+  "id": 120,
+  "en": "You open the fridge. The only thing there is a glowing avocado. Luckily Mos doesn't seem to be here.",
+  "zh": "你打开冰箱。里面只有一个发光的牛油果。幸好 Mos 似乎不在。"
+ },
+ {
+  "id": 121,
+  "en": "Leave it and close the fridge.",
+  "zh": "算了，关上冰箱"
+ },
+ {
+  "id": 122,
+  "en": "Take it and return to the community room to ask people who it belongs to \r\nAnd if it's okay for you to eat it.",
+  "zh": "拿着它回公共舱，问大家这是谁的\r\n以及你能否吃它。"
+ },
+ {
+  "id": 123,
+  "en": "You look at yourself in the mirror.\r\nYou are a young human. You ask yourself who you are and why you let yourself get so fat.",
+  "zh": "你照镜子。\r\n你是个年轻人类。你问自己是谁，怎么把自己吃这么胖。"
+ },
+ {
+  "id": 124,
+  "en": "Black with polka dots. That's what goes through your mind when you look out the window.\r\nA few seconds later you realize you must be in outer space! Yikes!",
+  "zh": "黑底带波点。你望着窗外时想到的。\r\n几秒后你意识到：你在太空！天哪！"
+ },
+ {
+  "id": 125,
+  "en": "You leave the storage room and find yourself in a community room. There's a crew sitting around the room.\r\nLuckily they all wear nametags.\r\n\r\nHenry Rearden.\r\nA human man in a nice suit.\r\n\r\nYan Nard.\r\nA bug-eyed human woman.\r\n\r\nRagnar Dustshield.\r\nHe really looks like a pig. An alien of some sort. Not sure from where.\r\n\r\nEkks Karyykh.\r\nIt's a bajora. Probably a female, based on the size of her shell.\r\n\r\nYou look down on your own nametag.\r\n\r\nPeter Bonner.\r\nDamn it.",
+  "zh": "你离开储藏室，来到公共舱。一队船员围坐四周。\r\n幸好他们都戴着名牌。\r\n\r\nHenry Rearden。\r\n穿体面西装的男性人类。\r\n\r\nYan Nard。\r\n凸眼的人类女性。\r\n\r\nRagnar Dustshield。\r\n真像头猪。某种外星人，不知哪来的。\r\n\r\nEkks Karyykh。\r\n是个 bajora。看她壳的大小，大概是雌性。\r\n\r\n你低头看自己的名牌。\r\n\r\nPeter Bonner。\r\n见鬼。"
+ },
+ {
+  "id": 126,
+  "en": "Ask the crew if someone there struck you down.",
+  "zh": "问船员谁打了你"
+ },
+ {
+  "id": 127,
+  "en": "Walk away and explore the spaceship.",
+  "zh": "走开，去探索飞船"
+ },
+ {
+  "id": 128,
+  "en": "Walk out the door",
+  "zh": "走出门"
+ },
+ {
+  "id": 129,
+  "en": "You question the crew, but no one wants to confess to the crime.\r\nEkks Karyykh can't even understand you.",
+  "zh": "你质问船员，但没人承认。\r\nEkks Karyykh 甚至听不懂你。"
+ },
+ {
+  "id": 130,
+  "en": "Explore the spacecraft by walking to a hallway.",
+  "zh": "走到走廊去探索飞船"
+ },
+ {
+  "id": 131,
+  "en": "Do a little gesturing dance in an attempt to be understood.",
+  "zh": "比划一段舞，试着让人听懂。"
+ },
+ {
+  "id": 132,
+  "en": "You are in the hallway.",
+  "zh": "你在走廊里。"
+ },
+ {
+  "id": 133,
+  "en": "Go to the sleeping quarters.",
+  "zh": "去卧舱。"
+ },
+ {
+  "id": 134,
+  "en": "Go to the bathroom.",
+  "zh": "去洗手间。"
+ },
+ {
+  "id": 135,
+  "en": "Go to the dining hall",
+  "zh": "去餐厅"
+ },
+ {
+  "id": 136,
+  "en": "You do a little gesturing dance. The crew gives you a hand of applause.\r\nNot too shabby! Ekks is gesturing her respons. She's pointing at herself and then hold her hand at her waist height.",
+  "zh": "你比划了一段舞，船员们鼓掌。\r\n不错嘛！Ekks 也回以手势。她指着自己，又把手放到腰那么高。"
+ },
+ {
+  "id": 137,
+  "en": "You figure Ekks wants to talk about her childhood. You snort at her and leave.\r\nYou walk to a hallway.",
+  "zh": "你觉得 Ekks 想聊她的童年。你朝她哼了一声就走。\r\n你走到走廊。"
+ },
+ {
+  "id": 138,
+  "en": "You figure Ekks wants to talk about her child. You try to ask her about it.",
+  "zh": "你觉得 Ekks 想聊她的孩子。你试着问她。"
+ },
+ {
+  "id": 139,
+  "en": "You have no time for guessing games. You decide to keep exploring the spacecraft and walk to a hallway.",
+  "zh": "你没时间猜谜。你继续探索飞船，走向走廊。"
+ },
+ {
+  "id": 140,
+  "en": "Secret option.",
+  "zh": "隐藏选项"
+ },
+ {
+  "id": 141,
+  "en": "In a faboulus dance that would have made Gene Kelly green with envy, you ask Ekks where her child is.\r\nWith a not as impressive dance, she answers that she don't know where Mos is. That must be the childs name.",
+  "zh": "你跳了一段绝妙的舞，Gene Kelly 看了都要眼红，问 Ekks 孩子在哪。\r\n她回了一段平淡的舞，说她不知道 Mos 在哪。孩子准叫这名。"
+ },
+ {
+  "id": 142,
+  "en": "Accept the mission to find Ekk's child!",
+  "zh": "接下找 Ekks 孩子的任务！"
+ },
+ {
+  "id": 143,
+  "en": "Bah, the child can wait. You want to find the abuser! You leave the room",
+  "zh": "孩子先等等。你要找出打你的人！你离开房间"
+ },
+ {
+  "id": 144,
+  "en": "The sleeping quarters are empty and messy. A bathrobe and a towel are hanging on a chair.",
+  "zh": "卧舱又空又乱。椅子上挂着浴袍和毛巾。"
+ },
+ {
+  "id": 145,
+  "en": "Take a nap.",
+  "zh": "小睡"
+ },
+ {
+  "id": 146,
+  "en": "Put on the bathrobe and the towel.",
+  "zh": "穿上浴袍，围上毛巾。"
+ },
+ {
+  "id": 147,
+  "en": "Turn around and walk back to the hallway.",
+  "zh": "转身走回走廊。"
+ },
+ {
+  "id": 148,
+  "en": "You decide to explore the spacecraft. Ekks Karyykh shouts something after you that you can't possibly understand.\r\nYou arrive at a hallway.",
+  "zh": "你决定去探索飞船。Ekks Karyykh 在你身后喊了句你肯定听不懂的话。\r\n你到了走廊。"
+ },
+ {
+  "id": 149,
+  "en": "Go to the dining hall.",
+  "zh": "去餐厅。"
+ },
+ {
+  "id": 150,
+  "en": "Return to the community room to speak with Ekks Karyykh.",
+  "zh": "回公共舱找 Ekks Karyykh 谈谈。"
+ },
+ {
+  "id": 151,
+  "en": "You turn back to the community room to see what Ekks Karyykh wants.",
+  "zh": "你转回公共舱，看看 Ekks Karyykh 要什么。"
+ },
+ {
+  "id": 152,
+  "en": "Go to Ekks.",
+  "zh": "去见 Ekks"
+ },
+ {
+  "id": 153,
+  "en": "You try to talk to Ekks Karyykh, but can't understand her. And she can't understand you.",
+  "zh": "你想和 Ekks Karyykh 说话，但听不懂她，她也听不懂你。"
+ },
+ {
+  "id": 154,
+  "en": "Make her understand.",
+  "zh": "让她听懂"
+ },
+ {
+  "id": 155,
+  "en": "You are in the bathroom. Smells kinda funky.",
+  "zh": "你在洗手间。味儿挺冲。"
+ },
+ {
+  "id": 156,
+  "en": "Explore the toilet booth.",
+  "zh": "查看马桶隔间"
+ },
+ {
+  "id": 157,
+  "en": "Leave the bathroom and go back to the hallway.",
+  "zh": "离开洗手间，回走廊。"
+ },
+ {
+  "id": 158,
+  "en": "You arrive at the dining hall. The sight of leftovers makes your stomach grumble.",
+  "zh": "你到了餐厅。看到剩饭，肚子咕咕叫。"
+ },
+ {
+  "id": 159,
+  "en": "You eat a opened bad of chips you find on a table.",
+  "zh": "你吃了桌上找到的一袋开过的薯片。"
+ },
+ {
+  "id": 160,
+  "en": "You open the fridge.",
+  "zh": "你打开冰箱。"
+ },
+ {
+  "id": 161,
+  "en": "You turn back to the hallway. There's nothing here to help you find the criminal.",
+  "zh": "你转回走廊。这里没东西能帮你找出罪犯。"
+ },
+ {
+  "id": 162,
+  "en": "Damn, those are some funny chips! They don't even look like chips. More like red mushrooms with white dots.\r\nVery odd. They don't taste good either. After a few bites you fall to the ground and slowly fade away. \r\nYou feel pretty satisfied with the tiny, precious life you had.\r\n\r\n\r\nGame over.\r\n\r\n\r\n\r\nPress R to restart\r\nPress Q to quit",
+  "zh": "天，这薯片真怪！都不像薯片，更像白点红蘑菇。\r\n太怪了。也不好吃。吃几口你就倒地，慢慢消散。\r\n你对自己这渺小珍贵的一生还挺满意。\r\n\r\n\r\n游戏结束。\r\n\r\n\r\n\r\n按 R 重开\r\n按 Q 退出"
+ },
+ {
+  "id": 163,
+  "en": "You return to the community room with the avocado in your pocket. It glows and has some sort of pulse.\r\nRight when you are about to ask who the crap brought a avocado to a spacecraft, you notice a tiny bajora in the storange rooms door frame.\r\nThat must be Mos. Damn it. Stupid kid. \r\nHe looks at you with worried eyes and you feel how the avocado gets warm.",
+  "zh": "你揣着牛油果回到公共舱。它发着光，还像在跳。\r\n你正要问哪个鬼把牛油果带上飞船，就看见储藏室门口有个小小 bajora。\r\n准是 Mos。见鬼。小兔崽子。\r\n他用担忧的眼睛看你，你感觉牛油果变暖了。"
+ },
+ {
+  "id": 164,
+  "en": "You walk up and speaks with the moron.",
+  "zh": "你过去跟这蠢货说话。"
+ },
+ {
+  "id": 165,
+  "en": "You open the fridge. The only thing in there is a glowing avocado.",
+  "zh": "你打开冰箱。里面只有个发光牛油果。"
+ },
+ {
+  "id": 166,
+  "en": "Take it and return to the community room to ask people who it belongs to \r\nAnd if it's okay for you to eat it..",
+  "zh": "拿着它回公共舱，问大家这是谁的\r\n以及你能否吃它。"
+ },
+ {
+  "id": 167,
+  "en": "You return to the community room with the avocado in your pocket. It glows and has some sort of pulse.\r\nRight when you are about to ask who the crap brought a avocado to a spacecraft, you notice a tiny bajora in the storange rooms door frame.\r\nWho the hell is that? \r\nHe looks at you with worried eyes and you feel how the avocado gets warm.",
+  "zh": "你揣着牛油果回到公共舱。它发着光，还像在跳。\r\n你正要问哪个鬼把牛油果带上飞船，就看见储藏室门口有个小小 bajora。\r\n那到底是谁？\r\n他用担忧的眼睛看你，你感觉牛油果变暖了。"
+ },
+ {
+  "id": 168,
+  "en": "You walk up and speak with the bajora.",
+  "zh": "你走过去和 bajora 说话。"
+ },
+ {
+  "id": 169,
+  "en": "You put on the bathrobe and hang the towel over your shoulder. When you've put this on, you notice how an identical bathrobe and an identical towel appears right where you snatched yours.\r\nClever!",
+  "zh": "你穿上浴袍，把毛巾搭在肩上。穿好后你发现，原处又出现了一模一样的浴袍和毛巾。\r\n真聪明！"
+ },
+ {
+  "id": 170,
+  "en": "Go back to the middle of the sleeping quarters.",
+  "zh": "回到卧舱中间。"
+ },
+ {
+  "id": 171,
+  "en": "You fall asleep. Your brain turns on auto-pilot and let your cerebral haemorrhage thrive.\r\nAfter twenty minutes of disturbing dreams you pass away in your sleep.;\r\n\r\n\r\nGame over.\r\n\r\n\r\n\r\nPress R to restart\r\nPress Q to quit",
+  "zh": "你睡着了。大脑自动驾驶，让脑出血肆意发展。\r\n做了二十分钟噩梦后，你在睡梦中去世。\r\n\r\n\r\n游戏结束。\r\n\r\n\r\n\r\n按 R 重开\r\n按 Q 退出"
+ },
+ {
+  "id": 172,
+  "en": "You explore the filthy bathroom. You really hope you're not the one responsible for cleaning on this spacecraft.",
+  "zh": "你查看脏兮兮的洗手间。真希望你不是这船上负责打扫的人。"
+ },
+ {
+  "id": 173,
+  "en": "Use the toilet.",
+  "zh": "上厕所"
+ },
+ {
+  "id": 174,
+  "en": "Search the booths.",
+  "zh": "搜查隔间"
+ },
+ {
+  "id": 175,
+  "en": "You accept the challenge of finding Ekk's child! How exiting!",
+  "zh": "你接下寻找 Ekks 孩子的挑战！真刺激！"
+ },
+ {
+  "id": 176,
+  "en": "Search in the hallway",
+  "zh": "搜走廊"
+ },
+ {
+  "id": 177,
+  "en": "You don't care about the brat. Locating a kid won't help you find your abuser.",
+  "zh": "你才不管那小鬼。找孩子帮不了你抓打你的人。"
+ },
+ {
+  "id": 178,
+  "en": "Go to the hallway.",
+  "zh": "去走廊。"
+ },
+ {
+  "id": 179,
+  "en": "You stand in the hallway and calls out\r\n\r\nHello! Mos?\r\n\r\nNo answer. Where do you want to go?",
+  "zh": "你站在走廊里喊\r\n\r\n嘿！Mos？\r\n\r\n没人应。你想去哪？"
+ },
+ {
+  "id": 180,
+  "en": "Forward, to the bathroom.",
+  "zh": "往前，去洗手间。"
+ },
+ {
+  "id": 181,
+  "en": "Right, to the sleeping quarters.",
+  "zh": "往右，去卧舱。"
+ },
+ {
+  "id": 182,
+  "en": "Left, to the dining room.",
+  "zh": "往左，去餐厅。"
+ },
+ {
+  "id": 183,
+  "en": "You stand in the hallway. Where do you want to go?",
+  "zh": "你站在走廊里。想去哪？"
+ },
+ {
+  "id": 184,
+  "en": "You stand in the dining room. Sure hope that little brat isn't in here.\r\nThe sight of leftovers makes your stomach rumble.",
+  "zh": "你站在餐厅里。真希望那小鬼不在这。\r\n看到剩饭，肚子咕咕叫。"
+ },
+ {
+  "id": 185,
+  "en": "You eat a opened bag of potato chips you find on the dinner table.",
+  "zh": "你吃了餐桌上找到的一袋开过的薯片。"
+ },
+ {
+  "id": 186,
+  "en": "You go back to the hallway. There's nothing here that can help you catch the criminal.",
+  "zh": "你回到走廊。这里没东西能帮你抓罪犯。"
+ },
+ {
+  "id": 187,
+  "en": "You are in the sleeping quarters. You take a quick look around you. Can't see Mos anywhere. Good.\r\nIt's just empty and messy. On a chair hangs a bathrobe and a towel.",
+  "zh": "你在卧舱。你环视四周。看不到 Mos。很好。\r\n这里又空又乱。椅子上挂着浴袍和毛巾。"
+ },
+ {
+  "id": 188,
+  "en": "You are in the bathroom. Luckily, you can't spot Mos in here.",
+  "zh": "你在洗手间。幸好这里看不到 Mos。"
+ },
+ {
+  "id": 189,
+  "en": "Explore the bathroom.",
+  "zh": "探索洗手间"
+ },
+ {
+  "id": 190,
+  "en": "Go back to the hallway.",
+  "zh": "回走廊。"
+ },
+ {
+  "id": 191,
+  "en": "You are in the bathroom. You can't spot Mos in here.",
+  "zh": "你在洗手间。没看到 Mos。"
+ },
+ {
+  "id": 192,
+  "en": "You are in the sleeping quarters. You call out for Mos, but there's no little bajora in here.\r\nIt's just empty and messy. On a chair hangs a bathrobe and a towel.",
+  "zh": "你在卧舱。你喊 Mos，但这里没有小 bajora。\r\n这里又空又乱。椅子上挂着浴袍和毛巾。"
+ },
+ {
+  "id": 193,
+  "en": "Turn around and walk out.",
+  "zh": "转身离开。"
+ },
+ {
+  "id": 194,
+  "en": "You stand in the dining room.\r\nThe sight of leftovers makes your stomach rumble. But you don't see Mos in here.",
+  "zh": "你站在餐厅里。\r\n看到剩饭，肚子咕咕叫。但这里没见着 Mos。"
+ },
+ {
+  "id": 195,
+  "en": "You go back to the hallway. There's nothing here that can help you catch the criminal or find Mos.",
+  "zh": "你回到走廊。这里没东西能帮你抓罪犯或找 Mos。"
+ },
+ {
+  "id": 196,
+  "en": "You put on the bathrobe and hang the towel over your shoulder. When you've put this on, you notice how an identical bathrobe and an identical towel appears right where you snatched yours.\r\nClever! Hopefully the robe is made out of the skin from Mos's dead body.",
+  "zh": "你穿上浴袍，把毛巾搭在肩上。穿好后你发现，原处又出现了一模一样的浴袍和毛巾。\r\n真聪明！希望这浴袍是用 Mos 尸体的皮做的。"
+ },
+ {
+  "id": 197,
+  "en": "You explore the bathroom.",
+  "zh": "你探索洗手间。"
+ },
+ {
+  "id": 198,
+  "en": "You open the toilet lid to ease the pressure. Down there in the toilet, you see a tiny golden fish! Amazing!\r\nYou take it and put it in your pocket.\r\nHappy as a clamb, you run back to the community room to show the others what you've found. \r\nIn there, you see Mos. Damn kid to disappear like that. He stands next to the door leading to the storage room and looks at you with worried eyes.\r\nThe fish swims around in your pocket.",
+  "zh": "你掀开马桶盖。马桶里有条小金鱼！太棒了！\r\n你把它放进口袋。\r\n你开心极了，跑回公共舱给大家看。\r\n你看到了 Mos。这臭小鬼，就这么不见了。他站在通往储藏室的门口，担忧地看着你。\r\n鱼在你口袋里游。"
+ },
+ {
+  "id": 199,
+  "en": "You go up and talk to the idiot.",
+  "zh": "你过去和这白痴说话。"
+ },
+ {
+  "id": 200,
+  "en": "You find a laptop in a booth! You try to log in on it, without any results.",
+  "zh": "你在隔间里发现一台笔记本！你想登录，没成功。"
+ },
+ {
+  "id": 201,
+  "en": "You take the computer.",
+  "zh": "拿走电脑"
+ },
+ {
+  "id": 202,
+  "en": "You leave both the computer and the booth.",
+  "zh": "留下电脑，离开隔间"
+ },
+ {
+  "id": 203,
+  "en": "You walk to the community room with the computer. \r\nThere, in the door frame to the storage room is Mos! Well, what do you know. The best way to find someone is apparently not to look. \r\nHe looks worried at you.",
+  "zh": "你抱着电脑走向公共舱。\r\n通往储藏室的门口站着 Mos！瞧瞧，原来找人最好的办法是不找。\r\n他担忧地看着你。"
+ },
+ {
+  "id": 204,
+  "en": "You walk up to Mos to talk with him.",
+  "zh": "你走过去和 Mos 谈谈。"
+ },
+ {
+  "id": 205,
+  "en": "You take the computer. Hopefully, it doesn't affect your karma.",
+  "zh": "你拿走电脑。希望这不会影响你的业力。"
+ },
+ {
+  "id": 206,
+  "en": "Walk to the community room to snoop out the password.",
+  "zh": "走向公共舱，套出密码。"
+ },
+ {
+  "id": 207,
+  "en": "You explore the bathroom, but can't find Mos.",
+  "zh": "你查看洗手间，但找不到 Mos。"
+ },
+ {
+  "id": 208,
+  "en": "You open the toilet lid to ease the pressure. Down there in the toilet, you see a tiny golden fish! Amazing!\r\nYou take it and put it in your pocket.\r\nHappy as a clamb, you run back to the community room to show the others what you've found. \r\nIn there, you see Mos! He stands next to the door leading to the storage room and looks at you with worried eyes.\r\nThe fish swims around in your pocket.",
+  "zh": "你掀开马桶盖。马桶里有条小金鱼！太棒了！\r\n你把它放进口袋。\r\n你开心极了，跑回公共舱给大家看。\r\n你看到了 Mos！他站在通往储藏室的门口，担忧地看着你。\r\n鱼在你口袋里游。"
+ },
+ {
+  "id": 209,
+  "en": "You go up and talk with Mos.",
+  "zh": "你过去和 Mos 说话。"
+ },
+ {
+  "id": 210,
+  "en": "You walk to the community room with the computer. \r\nThere, in the door frame to the storage room is Mos! That darn brat. Was he here the whole time? \r\nHe looks worried at you.",
+  "zh": "你抱着电脑走向公共舱。\r\n通往储藏室的门口站着 Mos！这小鬼。他一直在这？\r\n他担忧地看着你。"
+ },
+ {
+  "id": 211,
+  "en": "You walk up to Mos to talk with the moron.",
+  "zh": "你过去和这蠢货说话。"
+ },
+ {
+  "id": 212,
+  "en": "You open the toilet lid to ease the pressure. Down there in the toilet, you see a tiny golden fish! Amazing!\r\nYou take it and put it in your pocket.\r\nHappy as a clamb, you run back to the community room to show the others what you've found. \r\nIn there, you see a litte bajora kid! He stands next to the door leading to the storage room and looks at you with worried eyes.\r\nThe fish swims around in your pocket.",
+  "zh": "你掀开马桶盖。马桶里有条小金鱼！太棒了！\r\n你把它放进口袋。\r\n你开心极了，跑回公共舱给大家看。\r\n你看到一个小 bajora 小孩！他站在通往储藏室的门口，担忧地看着你。\r\n鱼在你口袋里游。"
+ },
+ {
+  "id": 213,
+  "en": "You walk up to the kid to talk.",
+  "zh": "你过去和小鬼说话。"
+ },
+ {
+  "id": 214,
+  "en": "You return to the community room with the avocado in your pocket. It glows and has some sort of pulse.\r\nRight when you are about to ask who the crap brought a avocado to a spacecraft, you notice a tiny bajora in the storange rooms door frame.\r\nMos! Finally! Ekks will be so happy about this.  \r\nHe looks at you with worried eyes and you feel how the avocado gets warm.",
+  "zh": "你揣着牛油果回到公共舱。它发着光，还像在跳。\r\n你正要问哪个鬼把牛油果带上飞船，就看见储藏室门口有个小小 bajora。\r\nMos！终于！Ekks 会很高兴。\r\n他用担忧的眼睛看你，你感觉牛油果变暖了。"
+ },
+ {
+  "id": 215,
+  "en": "You find a laptop in a booth! Sweet.",
+  "zh": "隔间发现笔记本！真棒。"
+ },
+ {
+  "id": 216,
+  "en": "You try to log in.",
+  "zh": "试着登录"
+ },
+ {
+  "id": 217,
+  "en": "You take the computer and head back to the community room",
+  "zh": "你拿走电脑，回公共舱去"
+ },
+ {
+  "id": 218,
+  "en": "You walk to the community room with the computer. \r\nThere, in the door frame to the storage room is Mos! Finally!\r\nHe looks worried at you.",
+  "zh": "你抱着电脑走向公共舱。\r\n通往储藏室的门口站着 Mos！终于！\r\n他担忧地看着你。"
+ },
+ {
+  "id": 219,
+  "en": "You walk up to Mos to talk with Mos.",
+  "zh": "你过去和 Mos 谈谈。"
+ },
+ {
+  "id": 220,
+  "en": "You try to log in on the computer, but you need a password.",
+  "zh": "你想登录电脑，但需要密码。"
+ },
+ {
+  "id": 221,
+  "en": "Try typing Password.",
+  "zh": "输入 Password"
+ },
+ {
+  "id": 222,
+  "en": "Try typing Please.",
+  "zh": "输入 Please"
+ },
+ {
+  "id": 223,
+  "en": "You walk to the community room with the computer. \r\nThere, in the door frame to the storage room is a little bajora. He wasn't in here before.\r\nHe looks worried at you.",
+  "zh": "你抱着电脑走向公共舱。\r\n通往储藏室的门口站着一个小 bajora。他刚才不在这。\r\n他担忧地看着你。"
+ },
+ {
+  "id": 224,
+  "en": "You walk up to the little kid to talk with him.",
+  "zh": "你过去和这小孩说话。"
+ },
+ {
+  "id": 225,
+  "en": "You try the password Password. It didn't go too well. You decide to find the true password!\r\nIt's probably somewhere in the community room with the crew",
+  "zh": "你试了 Password。不太行。你决定找出真密码！\r\n它大概在公共舱船员那儿"
+ },
+ {
+  "id": 226,
+  "en": "Go to the community room.",
+  "zh": "去公共舱。"
+ },
+ {
+  "id": 227,
+  "en": "You try the password Please. It didn't go too well. You decide to find the true password!\r\nIt's probably somewhere in the community room with the crew",
+  "zh": "你试了 Please。不太行。你决定找出真密码！\r\n它大概在公共舱船员那儿"
+ },
+ {
+  "id": 228,
+  "en": "You try to communicate with Mos, but it's no use. \r\nDamn, this kid can't do anything righrt.\r\nHe's gesturing a bit and finally you realize that the kid is looking for his guitar!\r\nHe also wonders why you hate him so much. Can you forgive him?",
+  "zh": "你试着和 Mos 沟通，没用。\r\n天，这孩子什么都做不好。\r\n他比划了一会儿，你终于明白他在找他的吉他！\r\n他还问你为什么这么恨他。你能原谅他吗？"
+ },
+ {
+  "id": 229,
+  "en": "No! You still hate Mos.",
+  "zh": "不！我还是恨 Mos"
+ },
+ {
+  "id": 230,
+  "en": "Yeah, why not. Go question the crew.",
+  "zh": "好啊。去问问船员。"
+ },
+ {
+  "id": 231,
+  "en": "He is forgiven, the little shit. Eat the fish you found in the toilet.",
+  "zh": "原谅这臭小鬼。吃掉马桶里的鱼。"
+ },
+ {
+  "id": 232,
+  "en": "You try to communicate with Mos, but it's no use. \r\nHe's gesturing a bit and finally you realize that the kid is looking for his guitar!",
+  "zh": "你试着和 Mos 沟通，没用。\r\n他比划了一会儿，你终于明白他在找他的吉他！"
+ },
+ {
+  "id": 233,
+  "en": "Go question the crew.",
+  "zh": "去问船员。"
+ },
+ {
+  "id": 234,
+  "en": "Play computer games instead.",
+  "zh": "改玩电脑游戏。"
+ },
+ {
+  "id": 235,
+  "en": "Yeah, why not. Play computer games instead.",
+  "zh": "好啊。改玩电脑游戏。"
+ },
+ {
+  "id": 236,
+  "en": "He is forgiven, the little shit. Go question the crew.",
+  "zh": "原谅这臭小鬼。去问船员。"
+ },
+ {
+  "id": 237,
+  "en": "You try to communicate with the kid, but it's no use. \r\nHe's gesturing a bit and finally you realize that the kid's name is Mos and he's looking for his guitar!",
+  "zh": "你试着和这孩子沟通，没用。\r\n他比划了一会儿，你终于明白这孩子叫 Mos，他在找他的吉他！"
+ },
+ {
+  "id": 238,
+  "en": "You try to communicate with Mos, but it's no use. Well, at least you found him.\r\nHe's gesturing a bit and finally you realize that the kid is looking for his guitar!",
+  "zh": "你试着和 Mos 沟通，没用。至少你找到他了。\r\n他比划了一会儿，你终于明白这孩子在找他的吉他！"
+ },
+ {
+  "id": 239,
+  "en": "Eat the avocado.",
+  "zh": "吃牛油果。"
+ },
+ {
+  "id": 240,
+  "en": "Eat the fish you found in the toilet.",
+  "zh": "吃掉马桶里找到的鱼。"
+ },
+ {
+  "id": 241,
+  "en": "Eat the fish you found in the toilet .",
+  "zh": "吃掉马桶里找到的鱼。"
+ },
+ {
+  "id": 242,
+  "en": "eat the avocado .",
+  "zh": "吃牛油果。"
+ },
+ {
+  "id": 243,
+  "en": "Yeah, why not. Eat the avocado.",
+  "zh": "好啊。吃牛油果。"
+ },
+ {
+  "id": 244,
+  "en": "You look at the crew and wonder who you should question.\r\nProbably best to skip Ekks, because you don't understand her language.\r\nYou have the computer in your hands, who do you want to ask?",
+  "zh": "你看着船员，想该问谁。\r\n最好跳过 Ekks，你听不懂她的话。\r\n你手里拿着电脑，想问谁？"
+ },
+ {
+  "id": 245,
+  "en": "Henry Rearden.",
+  "zh": "Henry Rearden."
+ },
+ {
+  "id": 246,
+  "en": "Yan Nard.",
+  "zh": "Yan Nard."
+ },
+ {
+  "id": 247,
+  "en": "Ragnar Dustshield.",
+  "zh": "Ragnar Dustshield."
+ },
+ {
+  "id": 248,
+  "en": "You look at the crew and wonder who you should question.\r\nProbably best to skip Ekks, because you don't understand her language.\r\nYou have a fish in your pocket, who do you want to ask?",
+  "zh": "你看着船员，想该问谁。\r\n最好跳过 Ekks，你听不懂她的话。\r\n你口袋里有条鱼，想问谁？"
+ },
+ {
+  "id": 249,
+  "en": "You look at the crew and wonder who you should question.\r\nProbably best to skip Ekks, because you don't understand her language.\r\nYou have the avocado in your hand, who do you want to ask?",
+  "zh": "你看着船员，想该问谁。\r\n最好跳过 Ekks，你听不懂她的话。\r\n你手里拿着牛油果，想问谁？"
+ },
+ {
+  "id": 250,
+  "en": "A tiny green creature from the planet Dagobah once said\r\n\r\nHate leads to suffering.\r\n\r\nYour hate is so huge that it didn't only lead to suffering but straight to pure death.\r\n\r\n\r\n\r\nGame over.\r\n\r\n\r\n\r\nPress R to restart\r\nPress Q to quit",
+  "zh": "一位来自达戈巴星的小绿人说过\r\n\r\n仇恨导致痛苦。\r\n\r\n你的仇恨太大，不只带来痛苦，直接带来死亡。\r\n\r\n\r\n\r\n游戏结束。\r\n\r\n\r\n\r\n按 R 重开\r\n按 Q 退出"
+ },
+ {
+  "id": 251,
+  "en": "You jam the avocado down your throat, with peel and everything. \r\nIt wasn't an avocado. Thorns shoot out from your throat and you fall dead to the ground.\r\nThis went even worse than you thought.\r\n\r\n\r\n\r\nGame over.\r\n\r\n\r\n\r\nPress R to restart\r\nPress Q to quit",
+  "zh": "你把牛油果连皮塞进喉咙。\r\n它不是牛油果。刺从你喉咙里射出，你倒地身亡。\r\n这比你想的还糟。\r\n\r\n\r\n\r\n游戏结束。\r\n\r\n\r\n\r\n按 R 重开\r\n按 Q 退出"
+ },
+ {
+  "id": 252,
+  "en": "You put the fish in your mouth and bites down on it. The fish retaliates by biting back.\r\nUnfortunately it was far better at it than you.\r\nYou have become toiletfish food.\r\n\r\n\r\nGame over.\r\n\r\n\r\n\r\nPress R to restart\r\nPress Q to quit",
+  "zh": "你把鱼放进嘴里咬下去。鱼回咬了你。\r\n很遗憾，它比你厉害多了。\r\n你成了马桶鱼的食物。\r\n\r\n\r\n游戏结束。\r\n\r\n\r\n\r\n按 R 重开\r\n按 Q 退出"
+ },
+ {
+  "id": 253,
+  "en": "You try to log in with the password\r\n\r\nplay games please.\r\n\r\nUnfortunately it seems to be a very special bomb code you had no way of knowing of. \r\nThe bomb explodes and takes down the whole ship Distance with it. \r\n\r\n\r\nGame over.\r\n\r\n\r\n\r\nPress R to restart\r\nPress Q to quit",
+  "zh": "你用密码登录\r\n\r\nplay games please.\r\n\r\n可惜这只是个你无从得知的炸弹密码。\r\n炸弹爆炸，把整艘 Distance 号炸毁。\r\n\r\n\r\n游戏结束。\r\n\r\n\r\n\r\n按 R 重开\r\n按 Q 退出"
+ },
+ {
+  "id": 254,
+  "en": "You go up to Henry Rearden. What do you want to ask him?",
+  "zh": "你走到 Henry Rearden 身边。想问他什么？"
+ },
+ {
+  "id": 255,
+  "en": "Ask about the computer.",
+  "zh": "问电脑"
+ },
+ {
+  "id": 256,
+  "en": "Ask about the guitar.",
+  "zh": "问吉他。"
+ },
+ {
+  "id": 257,
+  "en": "You go up to Yan Nard. What do you want to ask her?",
+  "zh": "你走到 Yan Nard 身边。想问她什么？"
+ },
+ {
+  "id": 258,
+  "en": "You go up to Ragnar Dustshield. What do you want to ask him?",
+  "zh": "你走到 Ragnar Dustshield 身边。想问他什么？"
+ },
+ {
+  "id": 259,
+  "en": "Ask about the fish.",
+  "zh": "问鱼。"
+ },
+ {
+  "id": 260,
+  "en": "Ask about the avocado.",
+  "zh": "问牛油果。"
+ },
+ {
+  "id": 261,
+  "en": "You ask Henry about the computer. He's suddently nervous and says that you under no circumstances can type GALT. \r\nYou write it in right away and a door opens nearby.",
+  "zh": "你问 Henry 电脑的事。他突然紧张，说千万别输入 GALT。\r\n你立刻输入，旁边的门开了。"
+ },
+ {
+  "id": 262,
+  "en": "Go inside.",
+  "zh": "进去"
+ },
+ {
+  "id": 263,
+  "en": "Don't go inside.",
+  "zh": "别进去"
+ },
+ {
+  "id": 264,
+  "en": "You ask Henry about the guitar. He says that he wants to talk with you in the storage room.",
+  "zh": "你问 Henry 吉他。他说想在储藏室和你谈谈。"
+ },
+ {
+  "id": 265,
+  "en": "Follow him to the storage room.",
+  "zh": "跟他去储藏室。"
+ },
+ {
+  "id": 266,
+  "en": "You ask about the computer instead.",
+  "zh": "改问电脑。"
+ },
+ {
+  "id": 267,
+  "en": "You ask Yan Nard about the computer. She doesn't know anything about it.",
+  "zh": "你问 Yan Nard 关于电脑的事。她一无所知。"
+ },
+ {
+  "id": 268,
+  "en": "Ask Henry Rearden instead.",
+  "zh": "改问 Henry Rearden。"
+ },
+ {
+  "id": 269,
+  "en": "Ask Ragnar Dushshield instead.",
+  "zh": "改问 Ragnar Dushshield。"
+ },
+ {
+  "id": 270,
+  "en": "You ask Yan Nard about the guitar. She doesn't know anything about it.",
+  "zh": "你问 Yan Nard 关于吉他的事。她一无所知。"
+ },
+ {
+  "id": 271,
+  "en": "You ask Ragnar Dustshield about the computer. He says that Henry Rearden is the one who knows about computers and stuff.\r\nIt's not for no reason people call him Henry Computerguy Rearden.",
+  "zh": "你问 Ragnar Dustshield 关于电脑的事。他说懂电脑的是 Henry Rearden。\r\n难怪人家叫他 Henry Computerguy Rearden。"
+ },
+ {
+  "id": 272,
+  "en": "Ask the Computerguy instead.",
+  "zh": "改问电脑哥。"
+ },
+ {
+  "id": 273,
+  "en": "You ask Ragnar Dustshield about the guitar. He says that he saw it in the sleeping quarters, under a bed.\r\nYou briskly run to the sleeping quarters and find the guitar! What do you want to do?",
+  "zh": "你问 Ragnar Dustshield 关于吉他的事。他说在卧舱的床底下见过。\r\n你跑到卧舱找到吉他！要做什么？"
+ },
+ {
+  "id": 274,
+  "en": "Take it to Mos.",
+  "zh": "带给 Mos。"
+ },
+ {
+  "id": 275,
+  "en": "Play a tune.",
+  "zh": "弹一曲。"
+ },
+ {
+  "id": 276,
+  "en": "You ask Henry Rearden about the fish. He says that he wants to talk with you in the storage room.\r\nWeird guy.",
+  "zh": "你问 Henry Rearden 关于鱼的事。他说想在储藏室和你谈谈。\r\n怪人。"
+ },
+ {
+  "id": 277,
+  "en": "You ask Yan Nard instead.",
+  "zh": "改问 Yan Nard。"
+ },
+ {
+  "id": 278,
+  "en": "You decide to ask Ragnar Dustshield instead.",
+  "zh": "你决定改问 Ragnar Dustshield。"
+ },
+ {
+  "id": 279,
+  "en": "You ask Henry Rearden about the guitar. He says that he wants to talk with you in the storage room.\r\nWeird guy.",
+  "zh": "你问 Henry Rearden 关于吉他的事。他说想在储藏室和你谈谈。\r\n怪人。"
+ },
+ {
+  "id": 280,
+  "en": "You ask Yan Nard about the fish. She doesn't know anything about it.\r\nMaybe Ragnar knows more.",
+  "zh": "你问 Yan Nard 关于鱼的事。她一无所知。\r\n也许 Ragnar 知道更多。"
+ },
+ {
+  "id": 281,
+  "en": "Ask Ragnar Dustshield instead.",
+  "zh": "改问 Ragnar Dustshield。"
+ },
+ {
+  "id": 282,
+  "en": "You ask Yan Nard about the guitar. She doesn't really know what a guitar looks like, but says that Ragnar Dustshield knows more.\r\nNot very bright, this Yan.",
+  "zh": "你问 Yan Nard 关于吉他的事。她不太清楚吉他长什么样，但说 Ragnar Dustshield 知道更多。\r\n这 Yan 不太聪明。"
+ },
+ {
+  "id": 283,
+  "en": "You ask Ragnar Dustshield about the fish. He says that it looks tasty.",
+  "zh": "你问 Ragnar Dustshield 关于鱼的事。他说看着很好吃。"
+ },
+ {
+  "id": 284,
+  "en": "Ask about the guitar instead.",
+  "zh": "改问吉他。"
+ },
+ {
+  "id": 285,
+  "en": "You ask Henry Rearden about the avocado. He says that he wants to talk with you in the storage room.\r\nWeird guy.",
+  "zh": "你问 Henry Rearden 关于牛油果的事。他说想在储藏室和你谈谈。\r\n怪人。"
+ },
+ {
+  "id": 286,
+  "en": "You ask Yan Nard about the avocado. She doesn't know anything about it.\r\nMaybe Ragnar knows more.",
+  "zh": "你问 Yan Nard 关于牛油果的事。她一无所知。\r\n也许 Ragnar 知道更多。"
+ },
+ {
+  "id": 287,
+  "en": "You ask Yan Nard about the guitar. She doesn't know anything about it.\r\nMaybe Ragnar knows more.",
+  "zh": "你问 Yan Nard 关于吉他的事。她一无所知。\r\n也许 Ragnar 知道更多。"
+ },
+ {
+  "id": 288,
+  "en": "You ask Ragnar Dustshield about the avocado. He says that it looks tasty.",
+  "zh": "你问 Ragnar Dustshield 关于牛油果的事。他说看着很好吃。"
+ },
+ {
+  "id": 289,
+  "en": "Eat the nasty avocado.",
+  "zh": "吃下恶心牛油果"
+ },
+ {
+  "id": 290,
+  "en": "You follow Henry Rearden to the storage room.\r\nAs soon as you are alone he points at something behind you and you turn around.\r\nYou hear a bang and you feel a sharp pain in your head.\r\nYou pass out and wonder how many times this has happened before.",
+  "zh": "你跟 Henry Rearden 去储藏室。\r\n周围没别人时，他指着你身后，你转过身。\r\n只听砰一声，你头上一阵剧痛。\r\n你昏了过去，心想这事发生过多少回了。"
+ },
+ {
+  "id": 291,
+  "en": "Wake up.",
+  "zh": "醒来"
+ },
+ {
+  "id": 292,
+  "en": "You enter a control room with a huge computer in it.\r\nOn the computer you find the software G.A.L.T. opened. It must be one of Henry's softwares.\r\nYou read on the huge computer what G.A.L.T. means. A process to get the next found planet completely populated by robots - the same kind of robot that Henry Rearden is.\r\nGosh, it wasn't too subtile. \r\nYou confront him about this and he makes excuses. It's no use. The rest of the crew jumps him. You have evidence enough to make everyone happy and Henry thrown out of the ship.\r\n\r\nBut inside of the control room, G.A.L.T. keeps ticking and the ship is slowly on its way towards the planet X325-211-Z-APPLE...\r\nWell, that's not your problem!\r\n\r\nVICTORY!\r\n\r\n\r\n\r\n\r\nPress Q to quit",
+  "zh": "你走进控制室，里面有台巨型电脑。\r\n电脑上开着 G.A.L.T. 软件。准是 Henry 的作品。\r\n你在巨型电脑上读到 G.A.L.T. 是什么：让下一个找到的星球住满机器人——和 Henry Rearden 一样的机器人。\r\n天，这也太不隐晦了。\r\n你当面质问他，他百般辩解。没用。其他船员扑了上去。你有足够证据让大家满意，把 Henry 扔出飞船。\r\n\r\n可控制室里 G.A.L.T. 仍在运转，飞船正缓缓驶向 X325-211-Z-APPLE 星球……\r\n好吧，那可不关你的事！\r\n\r\n胜利！\r\n\r\n\r\n\r\n\r\n按 Q 退出"
+ },
+ {
+  "id": 293,
+  "en": "You don't go inside and instead ask the other crew members. \r\nAs soon as you have turned your back, Henry Rearden runs into the newly opened room and closes the door behind him.\r\nOdd. \r\nWho do you want to talk with?",
+  "zh": "你没进去，改问其他船员。\r\n你一转身，Henry Rearden 冲进新开的房间，把门关上。\r\n奇怪。\r\n你想和谁说话？"
+ },
+ {
+  "id": 294,
+  "en": "Yan Nard looks at you funny. What do you want to ask her?",
+  "zh": "Yan Nard 古怪地看着你。想问什么？"
+ },
+ {
+  "id": 295,
+  "en": "Ask about Henry Rearden",
+  "zh": "问 Henry Rearden"
+ },
+ {
+  "id": 296,
+  "en": "Ragnar Dustshield looks firmly at you. What do you want to ask him?",
+  "zh": "Ragnar Dustshield 死死盯着你。想问什么？"
+ },
+ {
+  "id": 297,
+  "en": "Ask about Henry Rearden.",
+  "zh": "问 Henry Rearden。"
+ },
+ {
+  "id": 298,
+  "en": "You ask Yan Nard about the guitar. She doesn't know what you're talking about.",
+  "zh": "你问 Yan Nard 关于吉他的事。她不知道你在说什么。"
+ },
+ {
+  "id": 299,
+  "en": "You ask Ragnar Dustshield about the computer. \r\nHe recommends you to eat it. That boy ain't right.",
+  "zh": "你问 Ragnar Dustshield 关于电脑的事。\r\n他建议你把它吃了。这小子不对劲。"
+ },
+ {
+  "id": 300,
+  "en": "Ask Yan Nard instead.",
+  "zh": "改问 Yan Nard。"
+ },
+ {
+  "id": 301,
+  "en": "You ask Yan Nard about Henry Rearden. \r\nShe tells you that he sounds a bit funny when he walks.\r\nKling klang, kind of. But nothing else.",
+  "zh": "你问 Yan Nard 关于 Henry Rearden。\r\n她说他走路时声音有点怪。\r\n像叮当叮当。别的没了。"
+ },
+ {
+  "id": 302,
+  "en": "You give the guitar to Mos. He starts to sing and the avocado rolls towards him.\r\nThe avocado translates to English. Guess it was a not-so-ordinary avocado.\r\nThe translation is the following:\r\n\r\nO sing with me because here on Distance we have a misdemeanor\r\nI saw the robot Henry Rearden strike down the ship's cleaner\r\nHe only needed one punch, Mr Peter Bonner was very weak\r\nListen to this song about a man who went down with a shriek\r\n\r\nThe avocado reveals that Henry Rearden is actually a cybernetic robot! Apparently you had already discovered it, and he chose to strike you down. The rest of the crew jumps him. \r\nYou have evidence enough to make everyone happy and Henry gets thrown off the ship!;\r\n\r\n\r\nVICTORY!\r\n\r\n\r\nPress Q to quit.",
+  "zh": "你把吉他交给 Mos。他唱起来，牛油果滚向他。\r\n牛油果把它翻成英语。看来这不是普通牛油果。\r\n译文如下：\r\n\r\n哦，与我同唱，Distance 号上出了桩案子\r\n我见机器人 Henry Rearden 打倒飞船清洁工\r\n他只出一拳，Peter Bonner 先生太弱\r\n听这首关于一个惨叫倒地的男人的歌\r\n\r\n牛油果揭露：Henry Rearden 其实是台控制论机器人！看来你早发现了，他于是把你打倒。其他船员一拥而上。\r\n你有足够证据让大家满意，Henry 被扔下飞船！\r\n\r\n\r\n胜利！\r\n\r\n\r\n按 Q 退出。"
+ },
+ {
+  "id": 303,
+  "en": "You ask Ragnar Dustshield about Henry Rearden. \r\nHe says that he seems like an okay dude, although a bit stiff.",
+  "zh": "你问 Ragnar Dustshield 关于 Henry Rearden。\r\n他说他看起来还行，就是有点僵。"
+ },
+ {
+  "id": 304,
+  "en": "You ask Yan Nard about the computer. She doesn't know anything about it. Never even touched a computer since an ATARI 780000 teleported away her space cat.",
+  "zh": "你问 Yan Nard 关于电脑的事。她一无所知。自从一台 ATARI 780000 传送走她的太空猫，她再没碰过电脑。"
+ },
+ {
+  "id": 305,
+  "en": "You ask Yan Nard about the guitar. She doesn't know what it is. \r\nIs she mental?",
+  "zh": "你问 Yan Nard 关于吉他。她不知道那是什么。\r\n她疯了吗？"
+ },
+ {
+  "id": 306,
+  "en": "You ask Yan Nard about the computer. She doesn't know anything about it either.",
+  "zh": "你问 Yan Nard 关于电脑的事。她也一无所知。"
+ },
+ {
+  "id": 307,
+  "en": "You ask Yan Nard about the guitar. She doesn't know what it is.",
+  "zh": "你问 Yan Nard 关于吉他。她不知道那是什么。"
+ },
+ {
+  "id": 308,
+  "en": "You hurry back to Mos with the guitar.",
+  "zh": "你抱吉他快回 Mos 那儿。"
+ },
+ {
+  "id": 309,
+  "en": "Hurry up!",
+  "zh": "快点！"
+ },
+ {
+  "id": 310,
+  "en": "You sit down on the bed with the guitar on your lap, put your fingers on the C chord and start singing.\r\n\r\nCome on little friends, just do what I say\r\nBonner walks in front and leads the way\r\nI may not know north\r\nBut we will get there\r\nWhen Henry's computer opens our door\r\nAnd through the window we can see the second Mars\r\nDon't fear the black space, it glows with the stars\r\nDon't fear Galt and Ekks, don't have any doubt\r\nCome on little friends, soon the truth will come out",
+  "zh": "你抱着吉他坐到床上，手指按住 C 和弦，唱起来。\r\n\r\n来吧小伙伴，照我说的做\r\nBonner 走在前头带路\r\n我或许不认得北方\r\n但我们终会到达\r\n当 Henry 的电脑为我们开门\r\n透过窗我们望见第二个火星\r\n别怕黑色太空，它有星光\r\n别怕 Galt 和 Ekks，别怀疑\r\n来吧小伙伴，真相就要大白"
+ },
+ {
+  "id": 311,
+  "en": "Hurry back to Mos with the guitar.",
+  "zh": "抱着吉他赶回 Mos 那儿。"
+ },
+ {
+  "id": 312,
+  "en": "You give the guitar to Mos. He starts to sing and the computer begins to scream.\r\nThe computer translates to English. How useful!\r\nThe translation is the following:\r\n\r\nO sing with me because here on Distance we have a misdemeanor\r\nI saw the robot Henry Rearden strike down the ship's cleaner\r\nHe only needed one punch, Mr Peter Bonner was very weak\r\nListen to this song about a man who went down with a shriek\r\n\r\nThe computer reveals that Henry Rearden is actually a cybernetic robot! Apparently you had already discovered it, and he chose to strike you down. The rest of the crew jumps him. \r\nYou have evidence enough to make everyone happy and Henry gets thrown off the ship!;\r\n\r\n\r\nVICTORY!\r\n\r\n\r\nPress Q to quit.",
+  "zh": "你把吉他交给 Mos。他唱起来，电脑开始尖叫。\r\n电脑把它翻成英语。真有用！\r\n译文如下：\r\n\r\n哦，与我同唱，Distance 号上出了桩案子\r\n我见机器人 Henry Rearden 打倒飞船清洁工\r\n他只出一拳，Peter Bonner 先生太弱\r\n听这首关于一个惨叫倒地的男人的歌\r\n\r\n电脑揭露：Henry Rearden 其实是台控制论机器人！看来你早发现了，他于是把你打倒。其他船员一拥而上。\r\n你有足够证据让大家满意，Henry 被扔下飞船！\r\n\r\n\r\n胜利！\r\n\r\n\r\n按 Q 退出。"
+ },
+ {
+  "id": 313,
+  "en": "You ask Ragnar Dustshield about the computer. \r\nHe doesn't know anything about it.",
+  "zh": "你问 Ragnar Dustshield 关于电脑的事。\r\n他一无所知。"
+ },
+ {
+  "id": 314,
+  "en": "You ask Yan Nard about the guitar. She doesn't know what it is.\r\nShe recommends you to ask Ragnar instead.",
+  "zh": "你问 Yan Nard 关于吉他的事。她不知道那是什么。\r\n她建议你去问 Ragnar。"
+ },
+ {
+  "id": 315,
+  "en": "You ask Yan Nard about the fish. She doesn't know what it is.\r\nShe recommends you to ask Ragnar instead.",
+  "zh": "你问 Yan Nard 关于鱼的事。她不知道那是什么。\r\n她建议你去问 Ragnar。"
+ },
+ {
+  "id": 316,
+  "en": "You ask Yan Nard about the avocado. She doesn't know what it is.\r\nShe recommends you to ask Ragnar instead.",
+  "zh": "你问 Yan Nard 关于牛油果的事。她不知道那是什么。\r\n她建议你去问 Ragnar。"
+ },
+ {
+  "id": 317,
+  "en": "Jalla jalla!",
+  "zh": "哟呼！"
+ },
+ {
+  "id": 318,
+  "en": "You give the guitar to Mos. He starts to sing and the little goldfish jumps into your ear.\r\nYou've read about these fishies in some guide a while back. The fish translates the song to English. How useful!\r\nA bit unpleasant, but kind of nice. Like popping a zit.\r\nThe translation is the following:\r\n\r\nO sing with me because here on Distance we have a misdemeanor\r\nI saw the robot Henry Rearden strike down the ship's cleaner\r\nHe only needed one punch, Mr Peter Bonner was very weak\r\nListen to this song about a man who went down with a shriek\r\n\r\nThe fish reveals that Henry Rearden is actually a cybernetic robot! Apparently you had already discovered it, and he chose to strike you down. The rest of the crew jumps him. \r\nYou have evidence enough to make everyone happy and Henry gets thrown off the ship!\r\n\r\n\r\nVICTORY!\r\n\r\n\r\nPress Q to quit.",
+  "zh": "你把吉他交给 Mos。他唱起来，小金鱼跳进你耳朵。\r\n你以前在某本指南里读过这种鱼。它把歌翻成英语。真有用！\r\n有点难受，但挺舒服。像挤痘痘。\r\n译文如下：\r\n\r\n哦，与我同唱，Distance 号上出了桩案子\r\n我见机器人 Henry Rearden 打倒飞船清洁工\r\n他只出一拳，Peter Bonner 先生太弱\r\n听这首关于一个惨叫倒地的男人的歌\r\n\r\n鱼揭露：Henry Rearden 其实是台控制论机器人！看来你早发现了，他于是把你打倒。其他船员一拥而上。\r\n你有足够证据让大家满意，Henry 被扔下飞船！\r\n\r\n\r\n胜利！\r\n\r\n\r\n按 Q 退出。"
+ },
+ {
+  "id": 319,
+  "en": "The password to my diary? Well done figuring this out. Try PARANORMAL.\r\n\r\nPress Q to return to the desktop",
+  "zh": "我日记的密码？能想到这个真行。试试 PARANORMAL。\r\n\r\n按 Q 返回桌面"
+ },
+ {
+  "id": 320,
+  "en": "Return to the game",
+  "zh": "回到游戏"
+ }
+]

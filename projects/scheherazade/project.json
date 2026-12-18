@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "slug": "scheherazade",
+  "name": "1931: Scheherazade 简体中文汉化",
+  "name_en": "1931: Scheherazade at the Library of Pergamum",
+  "appid": 334850,
+  "engine": "Ren'Py 6.18.3.761 / Python 2.7",
+  "method": "Ren'Py 翻译块（.rpy）+ 字体替换/运行时拼接短句正则 + FixPack 补丁",
+  "tier": "B",
+  "status": "released",
+  "version": "1.0",
+  "release_tag": "scheherazade-v1.0",
+  "updated": "2026-12-19",
+  "summary": "Ren'Py 全量汉化 44,898 段剧情 + 10,359 条界面字符串",
+  "license": {
+    "code": "MIT",
+    "translations": "CC-BY-NC-SA-4.0"
+  }
+}

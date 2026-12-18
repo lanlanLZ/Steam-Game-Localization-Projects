@@ -16,6 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 PROJECTS_DIR = ROOT / "projects"
 
+sys.dont_write_bytecode = True  # 避免体检脚本自己生成 __pycache__ 干扰检查
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_index import (  # noqa: E402
     BEGIN, END, INDEX, README, load_projects, index_payload, render_markdown,
@@ -27,11 +28,15 @@ REQUIRED_PROJECT_FILES = ["project.json", "README.md", "NOTICE.md"]
 FORBIDDEN_EXTS = {
     ".exe", ".dll", ".sys", ".pdb", ".so", ".dylib", ".zip", ".7z", ".rar", ".tar", ".gz",
     ".pak", ".bundle", ".assets", ".resS", ".unity3d", ".psarc", ".vpk", ".bin", ".dat",
+    ".pyc", ".pyo", ".pyd", ".rpyc", ".ttf", ".otf", ".woff", ".woff2",
 }
 FORBIDDEN_DIR_NAMES = {"00_勘察", "01_发布包", "构建中间", "vendor", "原版备份", "原始备份"}
 MAX_BYTES = 5 * 1024 * 1024
-TEXT_SUFFIXES = {".md", ".py", ".json", ".txt", ".tsv", ".ini", ".cfg", ".bat", ".cmd", ".yml", ".yaml", ".gitignore", ".gitattributes"}
-LOCAL_PATH_RE = re.compile(r"(?<![A-Za-z0-9_])[A-Za-z]:\\[A-Za-z0-9_.\u4e00-\u9fff -]")
+TEXT_SUFFIXES = {
+    ".md", ".py", ".json", ".txt", ".tsv", ".csv", ".ini", ".cfg", ".bat", ".cmd", ".yml", ".yaml",
+    ".gitignore", ".gitattributes", ".lua", ".rpy", ".xml", ".cs", ".c", ".h", ".ps1", ".mod", ".package", ".example",
+}
+LOCAL_PATH_RE = re.compile(r"(?<![A-Za-z0-9_])(?!X:[\\/])[A-Za-z]:[\\/][A-Za-z0-9_.\u4e00-\u9fff -]", re.IGNORECASE)
 SECRET_RE = re.compile(
     r"ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|sk-[A-Za-z0-9]{20,}|"
     r"-----BEGIN [A-Z ]*PRIVATE KEY-----"
@@ -104,8 +109,6 @@ def main() -> int:
         if p.name == "local_paths.json":
             errors.append(f"出现本机路径配置: {rel}")
         if p.suffix.lower() in TEXT_SUFFIXES or p.name in TEXT_SUFFIXES:
-            if "review" in rel.parts:
-                continue
             try:
                 text = p.read_text(encoding="utf-8")
             except UnicodeDecodeError:
@@ -131,8 +134,11 @@ def main() -> int:
                 errors.append(f"{slug}: 缺少 {name}")
         if proj["tier"] in {"A", "B"}:
             lang_dir = pdir / "lang"
-            if not lang_dir.is_dir() or not list(lang_dir.glob("*.txt")):
-                errors.append(f"{slug}: 档位 {proj['tier']} 需要 lang/*.txt 译表")
+            trans_dir = pdir / "translations"
+            has_lang = lang_dir.is_dir() and any(lang_dir.glob("*.txt"))
+            has_trans = trans_dir.is_dir() and any(p.is_file() for p in trans_dir.rglob("*"))
+            if not has_lang and not has_trans:
+                errors.append(f"{slug}: 档位 {proj['tier']} 需要 lang/*.txt 或 translations/ 译文文件")
             if not (pdir / "tools").is_dir():
                 warnings.append(f"{slug}: 档位 {proj['tier']} 建议包含 tools/ 目录以便复现")
         for lang_file in sorted((pdir / "lang").glob("*.txt")) if (pdir / "lang").is_dir() else []:

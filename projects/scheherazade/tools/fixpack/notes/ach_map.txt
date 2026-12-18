@@ -1,0 +1,107 @@
+=== registered in steam.rpyc: 91 ===
+ACH_TUTORIAL_COMPLETED             tutorial.rpyc
+ACH_SKILL_ATHLETICS_100            *** NEVER SET (literal) ***
+ACH_SKILL_GRACE_100                *** NEVER SET (literal) ***
+ACH_SKILL_CLIMBING_100             *** NEVER SET (literal) ***
+ACH_SKILL_LEAPING_100              *** NEVER SET (literal) ***
+ACH_SKILL_STRENGTH_100             *** NEVER SET (literal) ***
+ACH_SKILL_RIDING_100               *** NEVER SET (literal) ***
+ACH_ATHLETICS_BLOCK                end_interview.rpyc
+ACH_SKILL_CHARM_100                *** NEVER SET (literal) ***
+ACH_SKILL_DECEPTION_100            *** NEVER SET (literal) ***
+ACH_SKILL_DIPLOMACY_100            *** NEVER SET (literal) ***
+ACH_SKILL_FLIRTING_100             *** NEVER SET (literal) ***
+ACH_SKILL_NEGOTIATION_100          *** NEVER SET (literal) ***
+ACH_SKILL_ANIMAL_HANDLING_100      *** NEVER SET (literal) ***
+ACH_CHARM_BLOCK                    end_interview.rpyc
+ACH_SKILL_CONSCIENCE_100           *** NEVER SET (literal) ***
+ACH_SKILL_COURAGE_100              *** NEVER SET (literal) ***
+ACH_SKILL_PATIENCE_100             *** NEVER SET (literal) ***
+ACH_SKILL_RESOLVE_100              *** NEVER SET (literal) ***
+ACH_SKILL_HOPE_100                 *** NEVER SET (literal) ***
+ACH_SKILL_KNOWLEDGE_100            *** NEVER SET (literal) ***
+ACH_SKILL_PROBLEM_SOLVING_100      *** NEVER SET (literal) ***
+ACH_SKILL_LANGUAGE_100             *** NEVER SET (literal) ***
+ACH_SKILL_CRYPTOGRAPHY_100         *** NEVER SET (literal) ***
+ACH_SKILL_REPAIR_100               *** NEVER SET (literal) ***
+ACH_SKILL_DEDUCTION_100            *** NEVER SET (literal) ***
+ACH_KNOWLEDGE_BLOCK                end_interview.rpyc
+ACH_SKILL_LISTEN_100               *** NEVER SET (literal) ***
+ACH_SKILL_EMPATHY_100              *** NEVER SET (literal) ***
+ACH_SKILL_SELF_KNOWLEDGE_100       *** NEVER SET (literal) ***
+ACH_SKILL_TOLERANCE_100            *** NEVER SET (literal) ***
+ACH_SKILL_POISE_100                *** NEVER SET (literal) ***
+ACH_SKILL_STRESS_100               *** NEVER SET (literal) ***
+ACH_SKILL_AWARENESS_100            *** NEVER SET (literal) ***
+ACH_SKILL_FISTICUFFS_100           *** NEVER SET (literal) ***
+ACH_SKILL_MOXIE_100                *** NEVER SET (literal) ***
+ACH_SKILL_DODGE_100                *** NEVER SET (literal) ***
+ACH_SKILL_ESCAPE_ARTISTRY_100      *** NEVER SET (literal) ***
+ACH_STRESS_BLOCK                   end_interview.rpyc
+ACH_SKILL_WITS_100                 *** NEVER SET (literal) ***
+ACH_SKILL_MAGIC_TRICKS_100         *** NEVER SET (literal) ***
+ACH_SKILL_OCCULT_LORE_100          *** NEVER SET (literal) ***
+ACH_SKILL_STEALTH_100              *** NEVER SET (literal) ***
+ACH_SKILL_POKER_100                *** NEVER SET (literal) ***
+ACH_SKILL_PERCEPTION_100           *** NEVER SET (literal) ***
+ACH_WITS_BLOCK                     end_interview.rpyc
+ACH_DREAM_AHMOSE_100               mummy_romance_ending.rpyc
+ACH_DREAM_NIGEL_100                professor_romance_endings.rpyc
+ACH_DREAM_FELIX_100                f_romance_ending.rpyc
+ACH_DREAM_STERLING_100             rival_romance_ending.rpyc
+ACH_DREAM_ROLAND_100               spy_main.rpyc
+ACH_DREAM_FAMILY_100               end_interview.rpyc
+ACH_REL_AHMOSE_100                 *** NEVER SET (literal) ***
+ACH_REL_NIGEL_100                  *** NEVER SET (literal) ***
+ACH_REL_FELIX_100                  *** NEVER SET (literal) ***
+ACH_REL_STERLING_100               *** NEVER SET (literal) ***
+ACH_REL_ROLAND_100                 *** NEVER SET (literal) ***
+ACH_REL_EVELYN_100                 *** NEVER SET (literal) ***
+ACH_REL_ANNA_100                   *** NEVER SET (literal) ***
+ACH_REL_MASTER                     end_interview.rpyc
+ACH_COMPLETED_EASY                 end_interview.rpyc
+ACH_COMPLETED_NORMAL               end_interview.rpyc
+ACH_COMPLETED_HARD                 end_interview.rpyc
+ACH_ADV_AHMOSE                     mummy_main.rpyc
+ACH_ADV_NIGEL                      professor_main.rpyc
+ACH_ADV_FELIX                      f_main.rpyc,f_romance_ending.rpyc
+ACH_ADV_STERLING                   rival_romance.rpyc
+ACH_ADV_ROLAND                     spy_main.rpyc
+ACH_ADV_NY_ALL                     end_interview.rpyc
+ACH_ADV_ALL                        end_interview.rpyc
+ACH_EGYPTADV_5_COMPLETED           travel02_from_Egypt.rpyc
+ACH_EGYPTADV_COMPLETED_ALL         travel02_from_Egypt.rpyc
+ACH_AUSTADV_5_COMPLETED            travel04_from_Australia.rpyc
+ACH_AUSTADV_COMPLETED_ALL          travel04_from_Australia.rpyc
+ACH_PERUADV_5_COMPLETED            travel08_from_Peru.rpyc
+ACH_PERUADV_COMPLETED_ALL          travel08_from_Peru.rpyc
+ACH_NOADV_5_COMPLETED              travel10_from_NewOrleans.rpyc
+ACH_NOADV_COMPLETED_ALL            travel10_from_NewOrleans.rpyc
+ACH_INDIAADV_5_COMPLETED           travel06_from_India.rpyc
+ACH_INDIAADV_COMPLETED_ALL         travel06_from_India.rpyc
+ACH_TURKADV_5_COMPLETED            travel12_from_Turkey.rpyc
+ACH_TURKADV_COMPLETED_ALL          travel12_from_Turkey.rpyc
+ACH_BRICKED_COMPLETED              fa.rpyc
+ACH_DRIVEN_COMPLETED               end_interview.rpyc
+ACH_HEARTBREAKER_COMPLETED         end_interview.rpyc
+ACH_MAXIMUMJOHNNY_COMPLETED        end_interview.rpyc
+ACH_MAXIMUMLORE_COMPLETED          end_interview.rpyc
+ACH_MAXIMUMZUL_COMPLETED           end_interview.rpyc
+ACH_THREEWEIRDOS_COMPLETED         end_interview.rpyc
+ACH_WHIPPED_COMPLETED              professor_turkey.rpyc
+ACH_BEIGNET                        mummy_new_orleans.rpyc,professor_new_orleans.rpyc,rival_new_orleans.rpyc,spy_new_orleans_extras.rpyc
+
+=== IDs set but NOT registered ===
+REL_AHMOSE_100                     end_interview.rpyc
+REL_ANNA_100                       end_interview.rpyc
+REL_EVELYN_100                     end_interview.rpyc
+REL_FELIX_100                      end_interview.rpyc
+REL_NIGEL_100                      end_interview.rpyc
+REL_ROLAND_100                     end_interview.rpyc
+REL_STERLING_100                   end_interview.rpyc
+
+=== dynamic prefixes ===
+'ACH_SKILL_'                       stats.rpyc
+
+=== count summary ===
+registered=91 set_literal_unique=51 never_set=47 unregistered=7

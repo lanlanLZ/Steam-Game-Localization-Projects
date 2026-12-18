@@ -1,0 +1,111 @@
+{
+ "sDiary_password": {
+  "body_top": 22,
+  "body_h": 72,
+  "mx": 10,
+  "px": 12,
+  "pitch": 14,
+  "paras": [
+   "名为“Diary”的文档已加密，无法打开。请在下面输入密码。",
+   "",
+   "密码提示：“Quite a Distance to Zip to Brownsville, New York”"
+  ]
+ },
+ "sDistance_password": {
+  "body_top": 22,
+  "body_h": 72,
+  "mx": 10,
+  "px": 12,
+  "pitch": 14,
+  "paras": [
+   "这张软盘已加密，无法打开。请在下面输入密码。",
+   "",
+   "密码提示：“Homework '97, track 7”"
+  ]
+ },
+ "sFloppy_password": {
+  "body_top": 22,
+  "body_h": 72,
+  "mx": 10,
+  "px": 12,
+  "pitch": 14,
+  "paras": [
+   "这张软盘已加密，无法打开。请在下面输入密码。"
+  ]
+ },
+ "sResearch_password": {
+  "body_top": 22,
+  "body_h": 72,
+  "mx": 10,
+  "px": 12,
+  "pitch": 14,
+  "paras": [
+   "名为“Research”的文件夹已加密，无法打开。",
+   "请在下面输入密码。"
+  ]
+ },
+ "sSwinePassword": {
+  "body_top": 10,
+  "body_h": 52,
+  "mx": 10,
+  "px": 12,
+  "pitch": 14,
+  "paras": [
+   "干得漂亮。想领取奖励，请在下面输入密码。"
+  ]
+ },
+ "sChatlogshelp_window": {
+  "body_top": 23,
+  "body_h": 128,
+  "mx": 8,
+  "px": 12,
+  "pitch": 14,
+  "paras": [
+   "聊天记录帮助",
+   "要搜索聊天记录，请在文本框里输入关键词并按回车。",
+   "我们的先进软件会在整个聊天数据库里查找与你关键词匹配的对话。",
+   "一次最多显示四条结果。"
+  ]
+ },
+ "sPassword_Window": {
+  "body_top": 20,
+  "body_h": 58,
+  "mx": 8,
+  "px": 12,
+  "pitch": 14,
+  "paras": [
+   "名为“Password”的文档已损坏，无法打开。",
+   "请联系二进制支持，错误代码："
+  ]
+ },
+ "sInternetConnection": {
+  "body_top": 28,
+  "body_h": 22,
+  "mx": 8,
+  "px": 11,
+  "pitch": 13,
+  "paras": [
+   "需要网络连接。"
+  ]
+ },
+ "sNoPrinter": {
+  "body_top": 3,
+  "body_h": 24,
+  "mx": 6,
+  "px": 11,
+  "pitch": 13,
+  "paras": [
+   "未连接打印机。"
+  ]
+ },
+ "sTooManyHits": {
+  "body_top": 3,
+  "body_h": 16,
+  "mx": 6,
+  "px": 11,
+  "pitch": 13,
+  "paras": [
+   "已显示 4 条结果，请缩小查询范围。"
+  ]
+ }
+}

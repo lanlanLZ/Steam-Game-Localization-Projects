@@ -1,0 +1,8 @@
+font=__PROJECT_ROOT__\work\SourceHanSansSC-Regular.ttf
+chars=952  glyphs=952  missing=0  pages=3
+em=50 px  pointSize=50  =>  1.000 em
+page 0: 348 glyphs
+page 1: 345 glyphs
+page 2: 259 glyphs
+ascender=0.880 em (max ink 43 px)  descender=-0.242 em  lineHeight=1.122 em
+bin=__PROJECT_ROOT__\02_构建\res\cjk.bin  bytes=3164800

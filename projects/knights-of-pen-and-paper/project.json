@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "slug": "knights-of-pen-and-paper",
+  "name": "Knights of Pen and Paper +1 简体中文补丁工程（KOPP1）",
+  "name_en": "Knights of Pen and Paper +1",
+  "appid": 231740,
+  "engine": "Unity 5.6.5p3 + NGUI 位图字体",
+  "method": "移植旧版中文文本与 NGUI 单图集字形；替换资源文件与日期 IL",
+  "tier": "C",
+  "status": "released",
+  "version": "2.0",
+  "release_tag": null,
+  "updated": "2026-12-19",
+  "summary": "Steam 正版资源移植旧译 + DLC 补译（工具与自有部分存档）",
+  "license": {
+    "code": "MIT",
+    "translations": "CC-BY-NC-SA-4.0"
+  }
+}

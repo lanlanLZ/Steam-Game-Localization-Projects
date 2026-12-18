@@ -1,0 +1,437 @@
+[
+ {
+  "id": 113,
+  "en": "You assume you were wrong to awake from the get-go and very much prefered your life when you were fast asleep. \r\nYou choose to close your tiny eyes and go back to sleep.",
+  "zh": "你觉得自己压根就不该醒来，还是呼呼大睡时的人生更合心意。\r\n你闭上小小的眼睛，重新睡去。"
+ },
+ {
+  "id": 115,
+  "en": "You look around. A mirror and a window. \r\nNeat! \r\nYou notice a door at the end of the room, where they naturally stand. \r\nThe room is full of cardboard boxes.",
+  "zh": "你环顾四周。一面镜子，一扇窗。\r\n真不错！\r\n你注意到房间尽头有扇门，门本来就该立在那儿。\r\n房里堆满了纸箱。"
+ },
+ {
+  "id": 119,
+  "en": "You fall asleep on the floor again. Why should you care about who and where you are anyway?\r\nIn the dream you are a sea captain on a sinking ship. Water fills your lungs and you can't breath. You die. Oops.\r\n\r\nGame over.\r\n\r\n\r\n\r\nPress R to restart\r\nPress Q to quit",
+  "zh": "你又在地板上睡着了。反正谁在乎你是谁、身在何处？\r\n梦里你是一艘正在下沉的船的船长。海水灌满你的肺，你无法呼吸。你死了。哎呀。\r\n\r\n游戏结束。\r\n\r\n\r\n\r\n按重开键重新开始\r\n按退出键退出"
+ },
+ {
+  "id": 122,
+  "en": "Take it and return to the community room to ask people who it belongs to \r\nAnd if it's okay for you to eat it.",
+  "zh": "拿走它，回公共舱问问这是谁的\r\n顺便问问你能不能吃。"
+ },
+ {
+  "id": 123,
+  "en": "You look at yourself in the mirror.\r\nYou are a young human. You ask yourself who you are and why you let yourself get so fat.",
+  "zh": "你打量镜中的自己。\r\n你是个年轻的人类。你问自己：你是谁，又为什么让自己胖成这样。"
+ },
+ {
+  "id": 124,
+  "en": "Black with polka dots. That's what goes through your mind when you look out the window.\r\nA few seconds later you realize you must be in outer space! Yikes!",
+  "zh": "黑色，缀满圆点。你望向窗外时，脑中冒出的就是这个。\r\n几秒后你才意识到，自己一定是在外太空！好可怕！"
+ },
+ {
+  "id": 126,
+  "en": "Ask the crew if someone there struck you down.",
+  "zh": "问问船员，有没有人把你打晕。"
+ },
+ {
+  "id": 130,
+  "en": "Explore the spacecraft by walking to a hallway.",
+  "zh": "去走廊走走，探索这艘飞船。"
+ },
+ {
+  "id": 131,
+  "en": "Do a little gesturing dance in an attempt to be understood.",
+  "zh": "比划一段小舞，试着让人听懂。"
+ },
+ {
+  "id": 136,
+  "en": "You do a little gesturing dance. The crew gives you a hand of applause.\r\nNot too shabby! Ekks is gesturing her respons. She's pointing at herself and then hold her hand at her waist height.",
+  "zh": "你比划了一小段舞。船员们为你鼓掌。\r\n还不赖！埃克斯也比划着回应。她指指自己，再把手停在腰的高度。"
+ },
+ {
+  "id": 137,
+  "en": "You figure Ekks wants to talk about her childhood. You snort at her and leave.\r\nYou walk to a hallway.",
+  "zh": "你猜埃克斯想聊童年。你朝她哼了一声，走开了。\r\n你走向一条走廊。"
+ },
+ {
+  "id": 138,
+  "en": "You figure Ekks wants to talk about her child. You try to ask her about it.",
+  "zh": "你猜埃克斯想聊聊她的孩子。你试着问她。"
+ },
+ {
+  "id": 139,
+  "en": "You have no time for guessing games. You decide to keep exploring the spacecraft and walk to a hallway.",
+  "zh": "你没时间玩猜谜游戏。你决定继续探索飞船，走向走廊。"
+ },
+ {
+  "id": 143,
+  "en": "Bah, the child can wait. You want to find the abuser! You leave the room",
+  "zh": "哼，孩子不急。你要找到打你的人！你离开了房间"
+ },
+ {
+  "id": 144,
+  "en": "The sleeping quarters are empty and messy. A bathrobe and a towel are hanging on a chair.",
+  "zh": "寝舱里空荡荡的，乱作一团。椅子上挂着浴袍和毛巾。"
+ },
+ {
+  "id": 147,
+  "en": "Turn around and walk back to the hallway.",
+  "zh": "转身走回走廊。"
+ },
+ {
+  "id": 155,
+  "en": "You are in the bathroom. Smells kinda funky.",
+  "zh": "你在浴室里。味儿有点冲。"
+ },
+ {
+  "id": 157,
+  "en": "Leave the bathroom and go back to the hallway.",
+  "zh": "离开浴室，回到走廊。"
+ },
+ {
+  "id": 158,
+  "en": "You arrive at the dining hall. The sight of leftovers makes your stomach grumble.",
+  "zh": "你到了餐厅。看见残羹剩饭，你的肚子咕咕叫。"
+ },
+ {
+  "id": 159,
+  "en": "You eat a opened bad of chips you find on a table.",
+  "zh": "你吃掉桌上找到的一包开过的薯片。"
+ },
+ {
+  "id": 161,
+  "en": "You turn back to the hallway. There's nothing here to help you find the criminal.",
+  "zh": "你转回走廊。这里没有能帮你找到犯人的东西。"
+ },
+ {
+  "id": 162,
+  "en": "Damn, those are some funny chips! They don't even look like chips. More like red mushrooms with white dots.\r\nVery odd. They don't taste good either. After a few bites you fall to the ground and slowly fade away. \r\nYou feel pretty satisfied with the tiny, precious life you had.\r\n\r\n\r\nGame over.\r\n\r\n\r\n\r\nPress R to restart\r\nPress Q to quit",
+  "zh": "妈的，这薯片真够怪的！它们压根不像薯片。更像长白点的红蘑菇。\r\n太奇怪了。味道也不好。吃了几口，你倒在地上，慢慢消散。\r\n你对自己那渺小又珍贵的一生还挺满意。\r\n\r\n\r\n游戏结束。\r\n\r\n\r\n\r\n按重开键重新开始\r\n按退出键退出"
+ },
+ {
+  "id": 165,
+  "en": "You open the fridge. The only thing in there is a glowing avocado.",
+  "zh": "你打开冰箱。里面只有一颗发光的牛油果。"
+ },
+ {
+  "id": 166,
+  "en": "Take it and return to the community room to ask people who it belongs to \r\nAnd if it's okay for you to eat it..",
+  "zh": "拿走它，回公共舱问问这是谁的\r\n顺便问问你能不能吃它。"
+ },
+ {
+  "id": 167,
+  "en": "You return to the community room with the avocado in your pocket. It glows and has some sort of pulse.\r\nRight when you are about to ask who the crap brought a avocado to a spacecraft, you notice a tiny bajora in the storange rooms door frame.\r\nWho the hell is that? \r\nHe looks at you with worried eyes and you feel how the avocado gets warm.",
+  "zh": "你揣着牛油果回到公共舱。它发着光，还像脉搏一样跳动。\r\n你正要开口问，到底是哪个白痴把牛油果带上了飞船，却注意到储藏室门口站着一个小巴若拉。\r\n那到底是谁？\r\n他用担忧的眼神看着你，你感觉牛油果变暖了。"
+ },
+ {
+  "id": 169,
+  "en": "You put on the bathrobe and hang the towel over your shoulder. When you've put this on, you notice how an identical bathrobe and an identical towel appears right where you snatched yours.\r\nClever!",
+  "zh": "你穿上浴袍，把毛巾搭在肩上。穿戴好之后，你注意到你拿走东西的地方，又出现了一件一模一样的浴袍和一模一样的毛巾。\r\n真聪明！"
+ },
+ {
+  "id": 170,
+  "en": "Go back to the middle of the sleeping quarters.",
+  "zh": "走回寝舱中间。"
+ },
+ {
+  "id": 171,
+  "en": "You fall asleep. Your brain turns on auto-pilot and let your cerebral haemorrhage thrive.\r\nAfter twenty minutes of disturbing dreams you pass away in your sleep.;\r\n\r\n\r\nGame over.\r\n\r\n\r\n\r\nPress R to restart\r\nPress Q to quit",
+  "zh": "你睡着了。大脑切到自动驾驶，让你的脑溢血尽情生长。\r\n做了二十分钟噩梦之后，你在睡眠中离世。\r\n\r\n\r\n游戏结束。\r\n\r\n\r\n\r\n按重开键重新开始\r\n按退出键退出"
+ },
+ {
+  "id": 172,
+  "en": "You explore the filthy bathroom. You really hope you're not the one responsible for cleaning on this spacecraft.",
+  "zh": "你探索着脏兮兮的浴室。你真希望这艘飞船上的打扫工作不归你管。"
+ },
+ {
+  "id": 175,
+  "en": "You accept the challenge of finding Ekk's child! How exiting!",
+  "zh": "你接下寻找埃克斯孩子的挑战！太刺激了！"
+ },
+ {
+  "id": 177,
+  "en": "You don't care about the brat. Locating a kid won't help you find your abuser.",
+  "zh": "你才不管那小鬼。找到孩子也帮不了你找出打你的人。"
+ },
+ {
+  "id": 183,
+  "en": "You stand in the hallway. Where do you want to go?",
+  "zh": "你站在走廊里。想去哪里？"
+ },
+ {
+  "id": 184,
+  "en": "You stand in the dining room. Sure hope that little brat isn't in here.\r\nThe sight of leftovers makes your stomach rumble.",
+  "zh": "你站在餐厅里。真希望那小鬼不在这里。\r\n看见残羹剩饭，你的肚子咕咕作响。"
+ },
+ {
+  "id": 185,
+  "en": "You eat a opened bag of potato chips you find on the dinner table.",
+  "zh": "你吃掉餐桌上找到的一包开过的薯片。"
+ },
+ {
+  "id": 186,
+  "en": "You go back to the hallway. There's nothing here that can help you catch the criminal.",
+  "zh": "你回到走廊。这里没有能帮你抓住犯人的东西。"
+ },
+ {
+  "id": 200,
+  "en": "You find a laptop in a booth! You try to log in on it, without any results.",
+  "zh": "你在隔间里发现一台笔记本！你试着登录，一无所获。"
+ },
+ {
+  "id": 202,
+  "en": "You leave both the computer and the booth.",
+  "zh": "你离开电脑，也离开隔间。"
+ },
+ {
+  "id": 205,
+  "en": "You take the computer. Hopefully, it doesn't affect your karma.",
+  "zh": "你拿走电脑。但愿这不会影响你的业力。"
+ },
+ {
+  "id": 206,
+  "en": "Walk to the community room to snoop out the password.",
+  "zh": "去公共舱打探密码。"
+ },
+ {
+  "id": 212,
+  "en": "You open the toilet lid to ease the pressure. Down there in the toilet, you see a tiny golden fish! Amazing!\r\nYou take it and put it in your pocket.\r\nHappy as a clamb, you run back to the community room to show the others what you've found. \r\nIn there, you see a litte bajora kid! He stands next to the door leading to the storage room and looks at you with worried eyes.\r\nThe fish swims around in your pocket.",
+  "zh": "你打开马桶盖减轻压力。马桶深处，你看见一条小小的金鱼！太神奇了！\r\n你把它拿起来，放进口袋。\r\n你乐颠颠地跑回公共舱，给大家看你找到的东西。\r\n在那里，你看见一个小巴若拉孩子！他站在通往储藏室的门旁，用担忧的眼神看着你。\r\n鱼在你的口袋里游来游去。"
+ },
+ {
+  "id": 217,
+  "en": "You take the computer and head back to the community room",
+  "zh": "你拿起电脑，返回公共舱"
+ },
+ {
+  "id": 220,
+  "en": "You try to log in on the computer, but you need a password.",
+  "zh": "你想登录电脑，但需要一个密码。"
+ },
+ {
+  "id": 223,
+  "en": "You walk to the community room with the computer. \r\nThere, in the door frame to the storage room is a little bajora. He wasn't in here before.\r\nHe looks worried at you.",
+  "zh": "你抱着电脑走向公共舱。\r\n储藏室的门框里站着一个小巴若拉。他刚才还不在这里。\r\n他担忧地看着你。"
+ },
+ {
+  "id": 224,
+  "en": "You walk up to the little kid to talk with him.",
+  "zh": "你走到小孩身边，想和他说话。"
+ },
+ {
+  "id": 225,
+  "en": "You try the password Password. It didn't go too well. You decide to find the true password!\r\nIt's probably somewhere in the community room with the crew",
+  "zh": "You try the password Password. It didn't go too well. You decide to find the true password!\r\nIt's probably somewhere in the community room with the crew"
+ },
+ {
+  "id": 227,
+  "en": "You try the password Please. It didn't go too well. You decide to find the true password!\r\nIt's probably somewhere in the community room with the crew",
+  "zh": "You try the password Please. It didn't go too well. You decide to find the true password!\r\nIt's probably somewhere in the community room with the crew"
+ },
+ {
+  "id": 231,
+  "en": "He is forgiven, the little shit. Eat the fish you found in the toilet.",
+  "zh": "原谅他了，这小混蛋。吃掉你在马桶里发现的鱼。"
+ },
+ {
+  "id": 235,
+  "en": "Yeah, why not. Play computer games instead.",
+  "zh": "好啊，那就玩电脑游戏吧。"
+ },
+ {
+  "id": 236,
+  "en": "He is forgiven, the little shit. Go question the crew.",
+  "zh": "原谅他了，这小混蛋。去盘问船员吧。"
+ },
+ {
+  "id": 244,
+  "en": "You look at the crew and wonder who you should question.\r\nProbably best to skip Ekks, because you don't understand her language.\r\nYou have the computer in your hands, who do you want to ask?",
+  "zh": "你看着船员们，想着该盘问谁。\r\n最好跳过埃克斯，因为你听不懂她的话。\r\n电脑就在你手里，你想问谁？"
+ },
+ {
+  "id": 248,
+  "en": "You look at the crew and wonder who you should question.\r\nProbably best to skip Ekks, because you don't understand her language.\r\nYou have a fish in your pocket, who do you want to ask?",
+  "zh": "你看着船员们，想着该盘问谁。\r\n最好跳过埃克斯，因为你听不懂她的话。\r\n你口袋里有条鱼，你想问谁？"
+ },
+ {
+  "id": 249,
+  "en": "You look at the crew and wonder who you should question.\r\nProbably best to skip Ekks, because you don't understand her language.\r\nYou have the avocado in your hand, who do you want to ask?",
+  "zh": "你看着船员们，想着该盘问谁。\r\n最好跳过埃克斯，因为你听不懂她的话。\r\n你手里拿着牛油果，你想问谁？"
+ },
+ {
+  "id": 250,
+  "en": "A tiny green creature from the planet Dagobah once said\r\n\r\nHate leads to suffering.\r\n\r\nYour hate is so huge that it didn't only lead to suffering but straight to pure death.\r\n\r\n\r\n\r\nGame over.\r\n\r\n\r\n\r\nPress R to restart\r\nPress Q to quit",
+  "zh": "达戈巴星的小绿生物曾说过\r\n\r\n仇恨通向痛苦。\r\n\r\n你的仇恨如此巨大，不只通向痛苦，还径直通向纯粹的死亡。\r\n\r\n\r\n\r\n游戏结束。\r\n\r\n\r\n\r\n按重开键重新开始\r\n按退出键退出"
+ },
+ {
+  "id": 251,
+  "en": "You jam the avocado down your throat, with peel and everything. \r\nIt wasn't an avocado. Thorns shoot out from your throat and you fall dead to the ground.\r\nThis went even worse than you thought.\r\n\r\n\r\n\r\nGame over.\r\n\r\n\r\n\r\nPress R to restart\r\nPress Q to quit",
+  "zh": "你把牛油果连皮一股脑塞进喉咙。\r\n那根本不是牛油果。尖刺从你喉咙里射出来，你倒地身亡。\r\n这事比你想象的还糟。\r\n\r\n\r\n\r\n游戏结束。\r\n\r\n\r\n\r\n按重开键重新开始\r\n按退出键退出"
+ },
+ {
+  "id": 252,
+  "en": "You put the fish in your mouth and bites down on it. The fish retaliates by biting back.\r\nUnfortunately it was far better at it than you.\r\nYou have become toiletfish food.\r\n\r\n\r\nGame over.\r\n\r\n\r\n\r\nPress R to restart\r\nPress Q to quit",
+  "zh": "你把鱼放进嘴里，咬了下去。鱼也回咬了你一口。\r\n不幸的是，它比你擅长得多。\r\n你成了马桶鱼的食物。\r\n\r\n\r\n游戏结束。\r\n\r\n\r\n\r\n按重开键重新开始\r\n按退出键退出"
+ },
+ {
+  "id": 253,
+  "en": "You try to log in with the password\r\n\r\nplay games please.\r\n\r\nUnfortunately it seems to be a very special bomb code you had no way of knowing of. \r\nThe bomb explodes and takes down the whole ship Distance with it. \r\n\r\n\r\nGame over.\r\n\r\n\r\n\r\nPress R to restart\r\nPress Q to quit",
+  "zh": "You try to log in with the password\r\n\r\nplay games please.\r\n\r\nUnfortunately it seems to be a very special bomb code you had no way of knowing of. \r\nThe bomb explodes and takes down the whole ship Distance with it. \r\n\r\n\r\nGame over.\r\n\r\n\r\n\r\nPress R to restart\r\nPress Q to quit"
+ },
+ {
+  "id": 264,
+  "en": "You ask Henry about the guitar. He says that he wants to talk with you in the storage room.",
+  "zh": "你问亨利那吉他的事。他说想和你在储藏室谈谈。"
+ },
+ {
+  "id": 310,
+  "en": "You sit down on the bed with the guitar on your lap, put your fingers on the C chord and start singing.\r\n\r\nCome on little friends, just do what I say\r\nBonner walks in front and leads the way\r\nI may not know north\r\nBut we will get there\r\nWhen Henry's computer opens our door\r\nAnd through the window we can see the second Mars\r\nDon't fear the black space, it glows with the stars\r\nDon't fear Galt and Ekks, don't have any doubt\r\nCome on little friends, soon the truth will come out",
+  "zh": "你抱着吉他坐到床上，手指按上和弦，开口唱了起来。\r\n\r\n来吧小伙伴，照我说的做\r\n邦纳走在前面，为我们带路\r\n我或许不认得北方\r\n但我们总会抵达\r\n等亨利的电脑为我们打开门\r\n透过窗户能看见第二个火星\r\n别怕漆黑的太空，那里群星闪亮\r\n别怕加尔特和埃克斯，不必有疑虑\r\n来吧小伙伴，真相很快就会揭晓"
+ },
+ {
+  "id": 358,
+  "en": "Welcome to Chatlog! The autosave software for you to search through your recorded chats. Just type in your query and press enter. Using our state of the art relevance ranking, you can find the relevant chatlogs below, with a maximom of four results.",
+  "zh": "Welcome to Chatlog! The autosave software for you to search through your recorded chats. Just type in your query and press enter. Using our state of the art relevance ranking, you can find the relevant chatlogs below, with a maximom of four results."
+ },
+ {
+  "id": 722,
+  "en": "Spreadsheet puzzle and swinesweep puzzle#",
+  "zh": "Spreadsheet puzzle and swinesweep puzzle#"
+ },
+ {
+  "id": 729,
+  "en": "Thanks to my lovely Kickstarter backers:#",
+  "zh": "Thanks to my lovely Kickstarter backers:#"
+ },
+ {
+  "id": 730,
+  "en": "Sean Leonard, Cristobal Martinez Lorenzo, Rachel Kaylee Pendergrass#",
+  "zh": "Sean Leonard, Cristobal Martinez Lorenzo, Rachel Kaylee Pendergrass#"
+ },
+ {
+  "id": 731,
+  "en": "Aaron Winston, Allison V, Andres Mauricio Arrieta Afanador#",
+  "zh": "Aaron Winston, Allison V, Andres Mauricio Arrieta Afanador#"
+ },
+ {
+  "id": 732,
+  "en": "Andrew Hatchell, Andrew Lee McCullough, Andrew Plotkin#",
+  "zh": "Andrew Hatchell, Andrew Lee McCullough, Andrew Plotkin#"
+ },
+ {
+  "id": 733,
+  "en": "Austin Wilson, Axel 'Axellency' Beyer, Bjorn Weber#",
+  "zh": "Austin Wilson, Axel 'Axellency' Beyer, Bjorn Weber#"
+ },
+ {
+  "id": 734,
+  "en": "Brian Connors, Brian Dysart, Carrie Witt, Charlie Roberts#",
+  "zh": "Brian Connors, Brian Dysart, Carrie Witt, Charlie Roberts#"
+ },
+ {
+  "id": 735,
+  "en": "Christopher Brito, Claire Bradley, Clara 'Femsynth' Silva#",
+  "zh": "Christopher Brito, Claire Bradley, Clara 'Femsynth' Silva#"
+ },
+ {
+  "id": 736,
+  "en": "Crescent, CrossComplied, Damin Williams, Daniel Cavalcanti#",
+  "zh": "Crescent, CrossComplied, Damin Williams, Daniel Cavalcanti#"
+ },
+ {
+  "id": 737,
+  "en": "Daniele Giannetti, Dante Cosentino, Dave Polhill, David Diener#",
+  "zh": "Daniele Giannetti, Dante Cosentino, Dave Polhill, David Diener#"
+ },
+ {
+  "id": 738,
+  "en": "David Eisenberg, David Fleischmann, Eleanor Linton#",
+  "zh": "David Eisenberg, David Fleischmann, Eleanor Linton#"
+ },
+ {
+  "id": 739,
+  "en": "Elextric Maenad, Eric Schmeck, Ethan Callahan, Ethan Hussong#",
+  "zh": "Elextric Maenad, Eric Schmeck, Ethan Callahan, Ethan Hussong#"
+ },
+ {
+  "id": 740,
+  "en": "Evelyn Raines, FeastontheFalln, Francesco 'NeutralProxy' P#",
+  "zh": "Evelyn Raines, FeastontheFalln, Francesco 'NeutralProxy' P#"
+ },
+ {
+  "id": 741,
+  "en": "Gareth Halfacree, Georgios Vintiadis, Isak Lundholm, Issah Pierre#",
+  "zh": "Gareth Halfacree, Georgios Vintiadis, Isak Lundholm, Issah Pierre#"
+ },
+ {
+  "id": 742,
+  "en": "Ivan E Locke, James McDonald, Jason Aller, Jason Douglas#",
+  "zh": "Ivan E Locke, James McDonald, Jason Aller, Jason Douglas#"
+ },
+ {
+  "id": 743,
+  "en": "Jesika B, Jessica Calme, Jonathan Hackmeyer, Jorge E Terrones#",
+  "zh": "Jesika B, Jessica Calme, Jonathan Hackmeyer, Jorge E Terrones#"
+ },
+ {
+  "id": 744,
+  "en": "Josh Uy, Julia Razy, Kammy Liu, Katrin Auerweck, Keely Rivers#",
+  "zh": "Josh Uy, Julia Razy, Kammy Liu, Katrin Auerweck, Keely Rivers#"
+ },
+ {
+  "id": 745,
+  "en": "Kevin Waters, Kevin Zdanowski, Kieran Ryle, KoenigsKind#",
+  "zh": "Kevin Waters, Kevin Zdanowski, Kieran Ryle, KoenigsKind#"
+ },
+ {
+  "id": 746,
+  "en": "Krystal Munoz, Larry Brown, Lars-Emil Enbuska#",
+  "zh": "Krystal Munoz, Larry Brown, Lars-Emil Enbuska#"
+ },
+ {
+  "id": 747,
+  "en": "Luis Ricardo Robisco Luengo, Marakina Allen, Mary Ann Morrison#",
+  "zh": "Luis Ricardo Robisco Luengo, Marakina Allen, Mary Ann Morrison#"
+ },
+ {
+  "id": 748,
+  "en": "Matt Clemson, Matthew Werner, Maurice Broers, Maximilian Kwapil#",
+  "zh": "Matt Clemson, Matthew Werner, Maurice Broers, Maximilian Kwapil#"
+ },
+ {
+  "id": 751,
+  "en": "Nolan McMurry, Pauline Jullien, Perrie Iles, Rayjk#",
+  "zh": "Nolan McMurry, Pauline Jullien, Perrie Iles, Rayjk#"
+ },
+ {
+  "id": 752,
+  "en": "Rich Bernhard, Robert Ward Everson, Rory Early II#",
+  "zh": "Rich Bernhard, Robert Ward Everson, Rory Early II#"
+ },
+ {
+  "id": 753,
+  "en": "Ry Busbey, Ryan Stanford, Sauli Nurmi, Scott Padamonsky#",
+  "zh": "Ry Busbey, Ryan Stanford, Sauli Nurmi, Scott Padamonsky#"
+ },
+ {
+  "id": 754,
+  "en": "Sebastian Dottelmayer, Sebastien Delahaye, Spenser Lee#",
+  "zh": "Sebastian Dottelmayer, Sebastien Delahaye, Spenser Lee#"
+ },
+ {
+  "id": 755,
+  "en": "Steffen Vollmer, Taylor C. Berrier, Teng Ruo Hui#",
+  "zh": "Steffen Vollmer, Taylor C. Berrier, Teng Ruo Hui#"
+ },
+ {
+  "id": 756,
+  "en": "Thomas Jager, Vilgot Sjoman, William Culligan#",
+  "zh": "Thomas Jager, Vilgot Sjoman, William Culligan#"
+ },
+ {
+  "id": 757,
+  "en": "Zachary Liebreich-Johnsen, Zachary Reyburn, Zathanz#",
+  "zh": "Zachary Liebreich-Johnsen, Zachary Reyburn, Zathanz#"
+ }
+]

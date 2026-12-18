@@ -1,0 +1,385 @@
+==========================================================================================
+stats.rpyc (Less Grinding)
+orig size 20983 (1135 strings), new size 20998 (1135 strings)
+new co_filename versions: set()
+diff lines: 106
+--- 
++++ 
+@@ -3,3 +3,3 @@
+ (crenpy.ast
+-__LOCAL_PATH__
++__STEAM_DIR__\steamapps\common\Scheherazade/game/stats.rpyq
+ priorityq
+@@ -84,8 +84,8 @@
+                 "Athletics type", 
+-                Statistics("Athletics", "General Physical Skill", 0, 100),
+-                Statistics("Grace", "Fine Coordination", 0, 100),
+-                Statistics("Climbing", "Ability to Ascend", 0, 100),
+-                Statistics("Leaping", "Ability to Jump", 0, 100),
+-                Statistics("Strength", "Raw Muscle", 0, 100),
+-                Statistics("Riding", "Comfort on Horseback", 0, 100)
++                Statistics("Athletics", "General Physical Skill", 50, 100),
++                Statistics("Grace", "Fine Coordination", 50, 100),
++                Statistics("Climbing", "Ability to Ascend", 50, 100),
++                Statistics("Leaping", "Ability to Jump", 50, 100),
++                Statistics("Strength", "Raw Muscle", 50, 100),
++                Statistics("Riding", "Comfort on Horseback", 50, 100)
+                 )
+@@ -94,8 +94,8 @@
+                 "Charm type", 
+-                Statistics("Charm", "Simple Charisma", 0, 100),
+-                Statistics("Deception", "Ability to Mislead", 0, 100),
+-                Statistics("Diplomacy", "Skill at Alliance-Making", 0, 100),
+-                Statistics("Flirting", "Skill at Winks and Smiles", 0, 100),
+-                Statistics("Negotiation", "Skill at Deal-Making", 0, 100),
+-                Statistics("Animal Handling", "Skill with Animals", 0, 100)
++                Statistics("Charm", "Simple Charisma", 50, 100),
++                Statistics("Deception", "Ability to Mislead", 50, 100),
++                Statistics("Diplomacy", "Skill at Alliance-Making", 50, 100),
++                Statistics("Flirting", "Skill at Winks and Smiles", 50, 100),
++                Statistics("Negotiation", "Skill at Deal-Making", 50, 100),
++                Statistics("Animal Handling", "Skill with Animals", 50, 100)
+                 )
+@@ -110,7 +110,7 @@
+                 Statistics("Dream of Sterling", "Connection to the Rogue", 0, 100),
+-                Statistics("Conscience", "Awareness of Consequences", 0, 100),
+-                Statistics("Courage", "Control over Fear", 0, 100),
+-                Statistics("Patience", "Willingness to Wait", 0, 100),
+-                Statistics("Resolve", "Determination to Proceed", 0, 100),
+-                Statistics("Hope", "Faith in Tomorrow", 0, 100),
++                Statistics("Conscience", "Awareness of Consequences", 50, 100),
++                Statistics("Courage", "Control over Fear", 50, 100),
++                Statistics("Patience", "Willingness to Wait", 50, 100),
++                Statistics("Resolve", "Determination to Proceed", 50, 100),
++                Statistics("Hope", "Faith in Tomorrow", 50, 100),
+                 
+@@ -153,8 +153,8 @@
+                 "Knowledge type", 
+-                Statistics("Knowledge", "Formal Learning", 0, 100),
+-                Statistics("Problem Solving", "Knowledge of Problems and Solutions", 0, 100),
+-                Statistics("Language", "Knowledge of Different Tongues", 0, 100),
+-                Statistics("Cryptography", "Knowledge of Codes", 0, 100),
+-                Statistics("Repair", "Knowledge of Machines", 0, 100),
+-                Statistics("Deduction", "Knowledge of Investigation", 0, 100)
++                Statistics("Knowledge", "Formal Learning", 50, 100),
++                Statistics("Problem Solving", "Knowledge of Problems and Solutions", 50, 100),
++                Statistics("Language", "Knowledge of Different Tongues", 50, 100),
++                Statistics("Cryptography", "Knowledge of Codes", 50, 100),
++                Statistics("Repair", "Knowledge of Machines", 50, 100),
++                Statistics("Deduction", "Knowledge of Investigation", 50, 100)
+                 )
+@@ -171,7 +171,7 @@
+                 Statistics("Relationship with Anna",  "Relationship with the Best Friend", 0, 100),
+-                Statistics("Listen", "Hearing What People Say", 0, 100),
+-                Statistics("Empathy", "Feeling People's Pain", 0, 100),
+-                Statistics("Self Knowledge", "Capacity for Introspection", 0, 100),
+-                Statistics("Tolerance", "Enduring Irritation", 0, 100),
+-                Statistics("Poise", "Self-Possession and Style", 0, 100),
++                Statistics("Listen", "Hearing What People Say", 50, 100),
++                Statistics("Empathy", "Feeling People's Pain", 50, 100),
++                Statistics("Self Knowledge", "Capacity for Introspection", 50, 100),
++                Statistics("Tolerance", "Enduring Irritation", 50, 100),
++                Statistics("Poise", "Self-Possession and Style", 50, 100),
+                 )
+@@ -181,7 +181,7 @@
+                 Statistics("Stress", "Weight of the World", 0, 100),
+-                Statistics("Awareness", "Skill at Reading People", 0, 100),
+-                Statistics("Fisticuffs", "Skill at Brawling", 0, 100),
+-                Statistics("Moxie", "Skill at Grinning and Putdowns", 0, 100),
+-                Statistics("Dodge", "Skill at Evasion", 0, 100),
+-                Statistics("Escape Artistry", "Skill at Getting Out", 0, 100)
++                Statistics("Awareness", "Skill at Reading People", 50, 100),
++                Statistics("Fisticuffs", "Skill at Brawling", 50, 100),
++                Statistics("Moxie", "Skill at Grinning and Putdowns", 50, 100),
++                Statistics("Dodge", "Skill at Evasion", 50, 100),
++                Statistics("Escape Artistry", "Skill at Getting Out", 50, 100)
+                 )
+@@ -190,8 +190,8 @@
+                 "Wits type", 
+-                Statistics("Wits", "Craft and Cunning", 0, 100),
+-                Statistics("Magic Tricks", "Pulling Rabbits from Hats", 0, 100),
+-                Statistics("Occult Lore", "Esoteric Knowledge", 0, 100),
+-                Statistics("Stealth", "Skill at Sneaking", 0, 100),
+-                Statistics("Poker", "Skill at Gamesmanship", 0, 100),
+-                Statistics("Perception", "Skill at Seeing, Hearing, etc.", 0, 100)
++                Statistics("Wits", "Craft and Cunning", 50, 100),
++                Statistics("Magic Tricks", "Pulling Rabbits from Hats", 50, 100),
++                Statistics("Occult Lore", "Esoteric Knowledge", 50, 100),
++                Statistics("Stealth", "Skill at Sneaking", 50, 100),
++                Statistics("Poker", "Skill at Gamesmanship", 50, 100),
++                Statistics("Perception", "Skill at Seeing, Hearing, etc.", 50, 100)
+                 )
+==========================================================================================
+inspirations.rpyc (Less Grinding)
+orig size 25481 (7566 strings), new size 24422 (7566 strings)
+new co_filename versions: set()
+diff lines: 2962
+--- 
++++ 
+@@ -3,3 +3,3 @@
+ (crenpy.ast
+-__LOCAL_PATH__
++__STEAM_DIR__\steamapps\common\Scheherazade/game/inspirations.rpyq
+ priorityq
+@@ -212,3 +212,3 @@
+                 "Athletics",
+-                [InspEffect("General", 1, 1),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Strength", 5, 5),
+@@ -222,3 +222,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 1, 1),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Moxie", 3, 3)] 
+@@ -231,3 +231,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 2, 2),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Leaping", 4, 4), 
+@@ -242,3 +242,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 4, 13), 
++                [InspEffect("General", 50, 50), 
+                 InspEffect("Moxie", 4, 4)] 
+@@ -252,3 +252,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 4, 4),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Strength", 6, 6), 
+@@ -265,3 +265,3 @@
+                 [InspEffect("Grace", 6, 6), 
+-                InspEffect("General", 6, 15), 
++                InspEffect("General", 50, 50), 
+                 InspEffect("Resolve", 5, 5)] 
+@@ -274,3 +274,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 6, 6),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Athletics Type", 7, 7), 
+@@ -288,3 +288,3 @@
+                 InspEffect("Strength", 1, 20), 
+-                InspEffect("General", 8, 17), 
++                InspEffect("General", 50, 50), 
+                 InspEffect("Fisticuffs", 5, 5)] 
+@@ -297,3 +297,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 8, 8),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Resolve", 1, 25), 
+@@ -312,3 +312,3 @@
+                 InspEffect("Fisticuffs", 7, 7), 
+-                InspEffect("General", 10, 24)] 
++                InspEffect("General", 50, 50)] 
+             ))
+@@ -320,3 +320,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 11, 35), 
++                [InspEffect("General", 50, 50), 
+                 InspEffect("Athletics Type", 12, 12), 
+@@ -335,3 +335,3 @@
+                 "Athletics",
+-                [InspEffect("General", 1, 1),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Grace", 4, 4),
+@@ -345,3 +345,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 1, 1),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Grace", 5, 5)] 
+@@ -354,3 +354,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 1, 1),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Grace", 3, 3), 
+@@ -364,3 +364,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 1, 1),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Grace", 6, 6), 
+@@ -374,3 +374,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 2,  2),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Grace", 6, 6), 
+@@ -385,3 +385,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 3, 17), 
++                [InspEffect("General", 50, 50), 
+                 InspEffect("Poise", 1, 15), 
+@@ -395,3 +395,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 3, 3),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Grace", 6, 6), 
+@@ -407,3 +407,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 4, 4),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Grace", 7, 7), 
+@@ -419,3 +419,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 5, 5),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Grace", 7, 7), 
+@@ -431,3 +431,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 5, 5),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Grace", 8, 8), 
+@@ -443,3 +443,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 6, 6),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Grace", 12, 12), 
+@@ -463,3 +463,3 @@
+                 "Athletics",
+-                [InspEffect("General", 1, 1),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Climbing", 4, 4),
+@@ -473,3 +473,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 1, 1),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Climbing", 1, 5)] 
+@@ -482,3 +482,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 2, 2),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Climbing", 4, 4), 
+@@ -492,3 +492,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 3, 3),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Climbing", 6, 6), 
+@@ -502,3 +502,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 4, 4),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Climbing", 1, 15), 
+@@ -513,3 +513,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 5, 5),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Climbing", 7, 7), 
+@@ -527,3 +527,3 @@
+                 InspEffect("Leaping", 5, 5), 
+-                InspEffect("General", 7, 16)] 
++                InspEffect("General", 50, 50)] 
+             ))
+@@ -535,3 +535,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 7, 7),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Climbing", 1, 20), 
+@@ -547,3 +547,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 8, 8),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Climbing", 1, 25), 
+@@ -562,3 +562,3 @@
+                 InspEffect("Dodge", 7, 7), 
+-                InspEffect("General", 10, 29)] 
++                InspEffect("General", 50, 50)] 
+             ))
+@@ -574,3 +574,3 @@
+                 InspEffect("Moxie", 1, 25), 
+-                InspEffect("General", 11, 30)] 
++                InspEffect("General", 50, 50)] 
+             ))
+@@ -585,3 +585,3 @@
+                 "Athletics",
+-                [InspEffect("General", 1, 1),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Leaping", 4, 4),
+@@ -595,3 +595,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 1, 1),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Leaping", 1, 5)] 
+@@ -604,3 +604,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 2, 2),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Leaping", 4, 4), 
+@@ -614,3 +614,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 3, 3),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Leaping", 6, 6), 
+@@ -624,3 +624,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 4, 4),
++                [InspEffect("General", 50, 50),
+                 InspEffect("Leaping", 7, 7), 
+@@ -635,3 +635,3 @@
+                 "Athletics", 
+-                [InspEffect("General", 5, 5),
+==========================================================================================
+end_interview.rpyc (BONDED fix)
+orig size 62260 (1395 strings), new size 62291 (1396 strings)
+new co_filename versions: {'renpy-6.18.3-sdk'}
+diff lines: 64
+--- 
++++ 
+@@ -35,2 +35,3 @@
+ q3N}q4(h
++<]tq5U
+ execq6tbh
+@@ -41,3 +42,3 @@
+ q>N}q?(h
+-Vtq@h6tbh
++<]tq@h6tbh
+ Nh9h9u
+@@ -46,3 +47,3 @@
+ qFN}qG(h
+-VtqHh6tbh
++<]tqHh6tbh
+ Nh9h9u
+@@ -51,3 +52,3 @@
+ qNN}qO(h
+-VtqPh6tbh
++<]tqPh6tbh
+ Nh9h9u
+@@ -61,6 +62,6 @@
+ q\N}q](h.h/)
+-steamApi.SetAchievement('REL_ANNA_100')q_h
++steamApi.SetAchievement('ACH_REL_ANNA_100')q_h
+ q`N}qa(h
+-Vtqbh6tbh
+-__LOCAL_PATH__
++<]tqbh6tbh
++__STEAM_DIR__\steamapps\common\Scheherazade/game/end_interview.rpyqcJ
+ Nh9h9u
+@@ -72,5 +73,5 @@
+ qnN}qo(h.h/)
+-steamApi.SetAchievement('REL_EVELYN_100')qqh
++steamApi.SetAchievement('ACH_REL_EVELYN_100')qqh
+ qrN}qs(h
+-Vtqth6tbh
++<]tqth6tbh
+ Nh9h9u
+@@ -82,3 +83,3 @@
+ (h.h/)
+-steamApi.SetAchievement('REL_AHMOSE_100')q
++steamApi.SetAchievement('ACH_REL_AHMOSE_100')q
+ Nh9h9u
+@@ -86,3 +87,3 @@
+ (h.h/)
+-steamApi.SetAchievement('REL_FELIX_100')q
++steamApi.SetAchievement('ACH_REL_FELIX_100')q
+ Nh9h9u
+@@ -90,3 +91,3 @@
+ (h.h/)
+-steamApi.SetAchievement('REL_NIGEL_100')q
++steamApi.SetAchievement('ACH_REL_NIGEL_100')q
+ Nh9h9u
+@@ -94,3 +95,3 @@
+ (h.h/)
+-steamApi.SetAchievement('REL_ROLAND_100')q
++steamApi.SetAchievement('ACH_REL_ROLAND_100')q
+ Nh9h9u
+@@ -98,3 +99,3 @@
+ (h.h/)
+-steamApi.SetAchievement('REL_STERLING_100')q
++steamApi.SetAchievement('ACH_REL_STERLING_100')q
+ Nh9h9u

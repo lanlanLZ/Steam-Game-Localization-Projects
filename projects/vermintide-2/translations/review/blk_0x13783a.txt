@@ -1,0 +1,33 @@
+### 0x13783a n=32
+  0 EN: Solstice Warden's Hood
+    ZH: 劳恩·列奥康沃尔
+  1 EN: Protect thyself from the fell winds of winter. The Frost-Guard Collect
+    ZH: 尽管乍一看，克鲁泊尔似乎不太可能成功获得劳恩·列奥康沃尔的王冠，但克鲁泊尔有他自己的本事。而且这是一件非常不错的头饰。
+  2 EN: The sting of frozen metal against the cheek is merely another trial to
+    ZH: 仿照卡拉克·八峰山著名的贝勒加·铁锤所穿的盔甲所制造……但可能没有正品那么破旧。
+  3 EN: How the candles do not blow out in in the freezing gales of year's end
+    ZH: 据说泰勒斯·戈尔曼拥有一座很大的衣柜，但里面的衣服样式很少。伟大的头脑会鄙视“今天该穿什么”之类的琐事。
+  4 EN: A garb beloved of Ulric perhaps, but once the snows fall its warmth is
+    ZH: 安格朗盔（可能是正品）
+  5 EN: Wolverheart Furs
+    ZH: 虽然直接模仿瓦尔特先知的行为被视为异端，但纪念他（即使只是部分纪念）却不会引起人们的怀疑。
+  6 EN: Sigmarites seldom wrap up against the cold as well as they should, lik
+    ZH: 路瑟·胡思
+  7 EN: Atylwyth Rime Master
+    ZH: 真王之服（未核实）
+  8 EN: The line between magical runes and dawi art is betimes a slender one. 
+    ZH: 带有巴托尼亚国王劳恩·列奥康沃尔的高精度纹章。在他的土地上，这种冒充行为将受到最严重的惩罚。
+  9 EN: As winter is harsh and unforgiving, so too is Ulric. Yet those who bea
+    ZH: 泰勒斯·戈尔曼
+ 10 EN: Winterskins
+    ZH: 穿戴者设计的五种完美魔法旨在将疲惫不堪的战士转变为这个世界（或任何其他世界）见过的最伟大的英雄。
+ 11 EN: Atylwyth Crown
+    ZH: 英雄伪装
+ 12 EN: Where the wolves of Ulric hunt, the followers of Chaos beware.
+    ZH: 适合那些想要拥抱无与伦比的永世女王之优雅的人。
+ 13 EN: There are many wintertime tales of Athel Loren, and year upon year the
+    ZH: 安格朗甲（也许是正品）
+ 14 EN: Flammenbringer
+    ZH: 胡思的头带（基本确定正品）
+ 15 EN: To bear even a flicker of the flame eternal is to stand proof against 
+    ZH: 阿瓦隆之冠（或许是正品）

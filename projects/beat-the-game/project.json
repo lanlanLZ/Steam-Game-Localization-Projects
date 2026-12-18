@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "slug": "beat-the-game",
+  "name": "Beat The Game 简体中文汉化",
+  "name_en": "Beat The Game",
+  "appid": 543100,
+  "engine": "Unity 5.5.3f1",
+  "method": "UGUI 静态文本替换 + 运行时 Text.set_text 钩子 + 字体子集合并",
+  "tier": "B",
+  "status": "released",
+  "version": "1.0",
+  "release_tag": "beat-the-game-v1.0",
+  "updated": "2026-12-19",
+  "summary": "UGUI 静态文本 + 运行时钩子；TMP 11 条保留英文",
+  "license": {
+    "code": "MIT",
+    "translations": "CC-BY-NC-SA-4.0"
+  }
+}

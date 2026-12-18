@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "slug": "vermintide-1",
+  "name": "Warhammer: End Times – Vermintide 1 简体中文汉化工程（VCNText）",
+  "name_en": "Warhammer: End Times – Vermintide",
+  "appid": null,
+  "engine": "Stingray",
+  "method": "Lua 文本 mod + D3D11 代理 DLL 位图字体图集扩容（源码存档）",
+  "tier": "C",
+  "status": "released",
+  "version": "1.1.0",
+  "release_tag": null,
+  "updated": "2026-12-19",
+  "summary": "Stingray 文本 mod + D3D11 字体图集：仅代码/流程源码存档",
+  "license": {
+    "code": "MIT",
+    "translations": "仅自有代码；不包含第三方译文"
+  }
+}

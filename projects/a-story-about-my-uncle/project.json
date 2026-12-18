@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "slug": "a-story-about-my-uncle",
+  "name": "A Story About My Uncle 简体中文汉化（ASAMU）",
+  "name_en": "A Story About My Uncle",
+  "appid": 278360,
+  "engine": "Unreal Engine 3 / UDK（包版本 868）",
+  "method": "UPK 关卡字幕就地替换 + GFx/Config 本地化文件",
+  "tier": "B",
+  "status": "released",
+  "version": "1.3.1",
+  "release_tag": "a-story-about-my-uncle-v1.3.1",
+  "updated": "2026-12-19",
+  "summary": "UE3 字幕 480 句 + 界面 335 条 + GFx 字体的完整汉化",
+  "license": {
+    "code": "MIT",
+    "translations": "CC-BY-NC-SA-4.0"
+  }
+}

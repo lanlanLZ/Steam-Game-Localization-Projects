@@ -1,0 +1,33 @@
+### 0x318b6a n=32
+  0 EN: Garb of Alvani Silestta, a Chracian White Lion tasked with protecting 
+    ZH: 火盆冠
+  1 EN: Headgear of a White Lion of Chrace - renowned royal bodyguards of Ulth
+    ZH: 法师的杂服
+  2 EN: Phoenix King's Bodyguard
+    ZH: 熔岩小丑
+  3 EN: The vestments of a tireless scholar, steeped in the mysteries of turbu
+    ZH: 这套装束适合最具岩浆气质的魔法师。以独特的风格将阿克夏的愤怒展现得淋漓尽致。
+  4 EN: Helm favoured by ironbreakers who prefer to settle their arguments fac
+    ZH: 洛纳的酿酒月收藏
+  5 EN: Huntsmarshal's Raiment
+    ZH: 一件漂亮的法师装束，能让穿戴者更好地与变幻无常的阿克夏沟通……并且天气好的时候，能让他成为几英里外就能看见的靶子。
+  6 EN: Mariah Holsrieke was famed for bringing light to challenging subjects 
+    ZH: 曼纳恩的恩赐
+  7 EN: When wandering the wilds, one should do so in style ... and wearing th
+    ZH: 通常由与古尔、野兽之风或对炖羊肉有密切联系的人穿着。
+  8 EN: Tattered rags once belonging to Gerhardt Wulf, the self-proclaimed Pro
+    ZH: 预言者的头盖骨
+  9 EN: Robes of the Illuminator
+    ZH: 这顶王冠的作用与其制作者一同被埋葬了。有人说它是为艾维领和斯提尔领边境处的法师们准备的，当时当地正在起摩擦。在那个湿冷的冬天，用木材来为信标
+ 10 EN: Seeker's Robes
+    ZH: 杀手海盗的服装
+ 11 EN: Kossar's Crown
+    ZH: 龙庄的新水手
+ 12 EN: Worn by one whose devotion to Sigmar and sanity are seldom questioned,
+    ZH: 没有所谓的鞭笞者战衣存在过……如果有，那就是这种了。
+ 13 EN: Defender of the Eight Peaks
+    ZH: 救赎的人
+ 14 EN: Bakbok
+    ZH: 他们会把海域抢个遍的，伙计！
+ 15 EN: Garb of a White Lion guardian in service to the fabled prince Temakado
+    ZH: 海洋与风暴侍僧

@@ -1,0 +1,628 @@
+{
+ "sStation": {
+  "bubble": {
+   "box": [
+    28,
+    36,
+    280,
+    150
+   ],
+   "auto": true
+  },
+  "px": 13,
+  "pitch": 17,
+  "fg": [
+   255,
+   255,
+   255
+  ],
+  "paras": [
+   "欢迎来到空间站，牛仔。我的技师正在修理你的飞船。买点什么吧，或者把分数留给排行榜。由你决定。"
+  ]
+ },
+ "sStationCantAfford": {
+  "bubble": {
+   "box": [
+    28,
+    36,
+    280,
+    150
+   ],
+   "auto": true
+  },
+  "px": 13,
+  "pitch": 17,
+  "fg": [
+   255,
+   255,
+   255
+  ],
+  "paras": [
+   "这对你来说太贵了点。现在还不能让你拿走。多打几个海盗、攒点分数，好吗？"
+  ]
+ },
+ "sStationDiagonalaSkott": {
+  "bubble": {
+   "box": [
+    28,
+    36,
+    280,
+    150
+   ],
+   "auto": true
+  },
+  "px": 13,
+  "pitch": 17,
+  "fg": [
+   255,
+   255,
+   255
+  ],
+  "paras": [
+   "那玩意儿可酷了。它会以 45 度角额外发射两发子弹。每个牛仔都该有。想要吗？是/否"
+  ]
+ },
+ "sStationGoFaster": {
+  "bubble": {
+   "box": [
+    28,
+    36,
+    280,
+    150
+   ],
+   "auto": true
+  },
+  "px": 13,
+  "pitch": 17,
+  "fg": [
+   255,
+   255,
+   255
+  ],
+  "paras": [
+   "想跑得更快？想比以前更会躲子弹？这大概就是为你准备的升级。对吧？是/否"
+  ]
+ },
+ "sStationMoreLives": {
+  "bubble": {
+   "box": [
+    28,
+    36,
+    280,
+    150
+   ],
+   "auto": true
+  },
+  "px": 13,
+  "pitch": 17,
+  "fg": [
+   255,
+   255,
+   255
+  ],
+  "paras": [
+   "那东西能让你多挨三次攻击。不算赖吧。想用积分买吗？是/否"
+  ]
+ },
+ "sStationMorePoints": {
+  "bubble": {
+   "box": [
+    28,
+    36,
+    280,
+    150
+   ],
+   "auto": true
+  },
+  "px": 13,
+  "pitch": 17,
+  "fg": [
+   255,
+   255,
+   255
+  ],
+  "paras": [
+   "那块大磁铁能收集敌人的残骸。摧毁敌人时你能多拿 50% 的分数。你想要它，对吧？是/否"
+  ]
+ },
+ "sStationRadarRuiner": {
+  "bubble": {
+   "box": [
+    28,
+    36,
+    280,
+    150
+   ],
+   "auto": true
+  },
+  "px": 13,
+  "pitch": 17,
+  "fg": [
+   255,
+   255,
+   255
+  ],
+  "paras": [
+   "被追踪导弹烦到了？雷达干扰器能让它们在两秒内失去你的信号。想要吗？是/否"
+  ]
+ },
+ "sStationShootFaster": {
+  "bubble": {
+   "box": [
+    28,
+    36,
+    280,
+    150
+   ],
+   "auto": true
+  },
+  "px": 13,
+  "pitch": 17,
+  "fg": [
+   255,
+   255,
+   255
+  ],
+  "paras": [
+   "那边那个升级不错。要是你觉得射击有点慢，它会很适合你。你觉得呢？是/否"
+  ]
+ },
+ "sStationShootThrough": {
+  "bubble": {
+   "box": [
+    28,
+    36,
+    280,
+    150
+   ],
+   "auto": true
+  },
+  "px": 13,
+  "pitch": 17,
+  "fg": [
+   255,
+   255,
+   255
+  ],
+  "paras": [
+   "想把枪升级成能直接打穿敌人？那就买吧。你觉得呢？要不要来一个？是/否"
+  ]
+ },
+ "sStationSupershot": {
+  "bubble": {
+   "box": [
+    28,
+    36,
+    280,
+    150
+   ],
+   "auto": true
+  },
+  "px": 13,
+  "pitch": 17,
+  "fg": [
+   255,
+   255,
+   255
+  ],
+  "paras": [
+   "哦，超级射击！让你的飞船每五秒朝七个方向各射一发。你敢来吗？是/否"
+  ]
+ },
+ "sStation_esc": {
+  "item": 110,
+  "labels": [
+   {
+    "text": "按 esc 退出",
+    "box": [
+     108,
+     340,
+     236,
+     32
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "px": 12,
+    "align": "left",
+    "keep_edge": true
+   }
+  ]
+ },
+ "sStationCantAfford_esc": {
+  "item": 134,
+  "labels": [
+   {
+    "text": "按 esc 退出",
+    "box": [
+     108,
+     340,
+     236,
+     32
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "px": 12,
+    "align": "left",
+    "keep_edge": true
+   }
+  ]
+ },
+ "sStationDiagonalaSkott_esc": {
+  "item": 135,
+  "labels": [
+   {
+    "text": "按 esc 退出",
+    "box": [
+     108,
+     340,
+     236,
+     32
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "px": 12,
+    "align": "left",
+    "keep_edge": true
+   }
+  ]
+ },
+ "sStationGoFaster_esc": {
+  "item": 136,
+  "labels": [
+   {
+    "text": "按 esc 退出",
+    "box": [
+     108,
+     340,
+     236,
+     32
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "px": 12,
+    "align": "left",
+    "keep_edge": true
+   }
+  ]
+ },
+ "sStationMoreLives_esc": {
+  "item": 137,
+  "labels": [
+   {
+    "text": "按 esc 退出",
+    "box": [
+     108,
+     340,
+     236,
+     32
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "px": 12,
+    "align": "left",
+    "keep_edge": true
+   }
+  ]
+ },
+ "sStationMorePoints_esc": {
+  "item": 138,
+  "labels": [
+   {
+    "text": "按 esc 退出",
+    "box": [
+     108,
+     340,
+     236,
+     32
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "px": 12,
+    "align": "left",
+    "keep_edge": true
+   }
+  ]
+ },
+ "sStationRadarRuiner_esc": {
+  "item": 139,
+  "labels": [
+   {
+    "text": "按 esc 退出",
+    "box": [
+     108,
+     340,
+     236,
+     32
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "px": 12,
+    "align": "left",
+    "keep_edge": true
+   }
+  ]
+ },
+ "sStationShootFaster_esc": {
+  "item": 140,
+  "labels": [
+   {
+    "text": "按 esc 退出",
+    "box": [
+     108,
+     340,
+     236,
+     32
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "px": 12,
+    "align": "left",
+    "keep_edge": true
+   }
+  ]
+ },
+ "sStationShootThrough_esc": {
+  "item": 141,
+  "labels": [
+   {
+    "text": "按 esc 退出",
+    "box": [
+     108,
+     340,
+     236,
+     32
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "px": 12,
+    "align": "left",
+    "keep_edge": true
+   }
+  ]
+ },
+ "sStationSupershot_esc": {
+  "item": 142,
+  "labels": [
+   {
+    "text": "按 esc 退出",
+    "box": [
+     108,
+     340,
+     236,
+     32
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "px": 12,
+    "align": "left",
+    "keep_edge": true
+   }
+  ]
+ },
+ "sStation_var103": {
+  "item": 103,
+  "bubble": {
+   "auto": true,
+   "box": [
+    22,
+    28,
+    330,
+    182
+   ]
+  },
+  "px": 13,
+  "pitch": 17,
+  "fg": [
+   255,
+   255,
+   255
+  ],
+  "paras": [
+   "欢迎来到空间站，牛仔。我的技师正在修理你的飞船。买点什么吧，或者把分数留给排行榜。由你决定。"
+  ]
+ },
+ "sStation_var103_esc": {
+  "item": 103,
+  "labels": [
+   {
+    "text": "按 esc 退出",
+    "box": [
+     108,
+     340,
+     236,
+     32
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "px": 12,
+    "align": "left",
+    "keep_edge": true
+   }
+  ]
+ },
+ "sStation_var104": {
+  "item": 104,
+  "bubble": {
+   "auto": true,
+   "box": [
+    22,
+    28,
+    330,
+    182
+   ]
+  },
+  "px": 13,
+  "pitch": 17,
+  "fg": [
+   255,
+   255,
+   255
+  ],
+  "paras": [
+   "欢迎来到空间站，牛仔。我的技师正在修理你的飞船。买点什么吧，或者把分数留给排行榜。由你决定。"
+  ]
+ },
+ "sStation_var126": {
+  "item": 126,
+  "bubble": {
+   "auto": true,
+   "box": [
+    22,
+    28,
+    330,
+    182
+   ]
+  },
+  "px": 13,
+  "pitch": 17,
+  "fg": [
+   255,
+   255,
+   255
+  ],
+  "paras": [
+   "欢迎来到空间站，牛仔。我的技师正在修理你的飞船。买点什么吧，或者把分数留给排行榜。由你决定。"
+  ]
+ },
+ "sStation_var126_esc": {
+  "item": 126,
+  "labels": [
+   {
+    "text": "按 esc 退出",
+    "box": [
+     108,
+     340,
+     236,
+     32
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "px": 12,
+    "align": "left",
+    "keep_edge": true
+   }
+  ]
+ },
+ "sDock_Menu": {
+  "item": 632,
+  "labels": [
+   {
+    "text": "菜单",
+    "box": [
+     10,
+     4,
+     44,
+     19
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "px": 12,
+    "align": "left"
+   }
+  ]
+ }
+}

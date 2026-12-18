@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "slug": "tales-of-maana",
+  "name": "Tales of Maana: Lucy 简体中文文本修复补丁",
+  "name_en": "Tales of Maana: Lucy",
+  "appid": 2461990,
+  "engine": "Ren'Py 8.3.7.25031702",
+  "method": "全量重译并生成 .rpy 译文 + Noto Sans SC 子集字体替换",
+  "tier": "B",
+  "status": "released",
+  "version": "1.2",
+  "release_tag": "tales-of-maana-v1.2",
+  "updated": "2026-12-19",
+  "summary": "Ren'Py 全量重译 2,105 条正文 + 410 条界面并替换缺字字体",
+  "license": {
+    "code": "MIT",
+    "translations": "CC-BY-NC-SA-4.0"
+  }
+}

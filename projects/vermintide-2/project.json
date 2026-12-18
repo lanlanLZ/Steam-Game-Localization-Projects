@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "slug": "vermintide-2",
+  "name": "Warhammer: Vermintide 2 官方中文文本修正（VCNFix）",
+  "name_en": "Warhammer: Vermintide 2",
+  "appid": 552500,
+  "engine": "Stingray",
+  "method": "Lua mod hook 本地化 `_base_lookup`：166 条整串替换 + 13 条术语统一",
+  "tier": "B",
+  "status": "released",
+  "version": "1.0",
+  "release_tag": "vermintide-2-v1.0",
+  "updated": "2026-12-19",
+  "summary": "官方简中修正 mod：166 条整串替换 + 13 条术语统一",
+  "license": {
+    "code": "MIT",
+    "translations": "CC-BY-NC-SA-4.0"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "slug": "alchemists-castle",
+  "name": "Alchemist's Castle 简体中文汉化",
+  "name_en": "Alchemist's Castle",
+  "appid": 726340,
+  "engine": "Unity 2017.4.40f1 Mono x64 + TextMeshPro 1.0.55（NGUI/UGUI）",
+  "method": "运行时 DLL 注入（ACChinese.dll + Assembly-CSharp.dll 替换）",
+  "tier": "B",
+  "status": "released",
+  "version": "1.0",
+  "release_tag": "alchemists-castle-v1.0",
+  "updated": "2026-12-19",
+  "summary": "Unity TMP/UGUI 运行时注入：111 条界面与日志汉化",
+  "license": {
+    "code": "MIT",
+    "translations": "CC-BY-NC-SA-4.0"
+  }
+}

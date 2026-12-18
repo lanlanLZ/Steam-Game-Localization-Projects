@@ -1,0 +1,11 @@
+mod = [
+	"VCNFix"
+]
+
+package = [
+	"resource_packages/VCNFix/VCNFix"
+]
+
+lua = [
+	"scripts/mods/VCNFix/*"
+]

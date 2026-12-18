@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "slug": "after-hours",
+  "name": "After Hours 简体中文汉化",
+  "name_en": "After Hours",
+  "appid": 989040,
+  "engine": "GameMaker（data.win）",
+  "method": "贴图文字原地重绘 + Distance 文本/字体注入",
+  "tier": "B",
+  "status": "released",
+  "version": "1.0",
+  "release_tag": "after-hours-v1.0",
+  "updated": "2026-12-19",
+  "summary": "GameMaker 贴图重绘 + 中文字体注入的从零汉化",
+  "license": {
+    "code": "MIT",
+    "translations": "CC-BY-NC-SA-4.0"
+  }
+}

@@ -1,0 +1,33 @@
+### 0x129a2a n=32
+  0 EN: Molten Soul
+    ZH: 守望者索斯提斯的兜帽
+  1 EN: Wanderers in the Wild Collection
+    ZH: 保护自己免造冬日寒风的侵袭。御霜系列包含10款装饰品——每个可玩英雄都有一款皮肤和一顶帽子，因为即便是在雪橇季节，你的造型也应当让人眼前一亮
+  2 EN: Raiment of an (in)famous slayer of undead, Joseph von Helhunten. A man
+    ZH: 冷冰冰的金属刺痛脸颊，这不过是以西格玛之名进行的又一次考验。
+  3 EN: Garb granted to a true champion of Athel Loren, and a foremost protect
+    ZH: 谁也说不清楚在年末的寒风中蜡烛是如何不被吹灭的。魔法，当然是魔法……但究竟是怎样的魔法呢？
+  4 EN: Herald of the Weave
+    ZH: 这也许是深受尤里克喜爱的服饰，但一旦大雪降临，它提供的温暖就会像冬日之神的恩惠一样珍贵。
+  5 EN: Treasured helm belonging to a long dead member of the Order of the Kni
+    ZH: 狼心皮草
+  6 EN: Vargza
+    ZH: 西格玛人很少像他们本应该做的那样穿好御寒的衣服，很可能是因为这样做会被认为是尤里克人获得了一次小小的胜利。
+  7 EN: Clad your favorite hero in the garb of a seasoned traveller. The Wande
+    ZH: 阿特维斯寒霜大师
+  8 EN: Even for Bright Wizards, this garb suggests the primary purpose is con
+    ZH: 魔法符文和矮人艺术之间的界限有时候非常模糊。如果有人问起，巴丁会坚称这些符文有助于御寒。
+  9 EN: Vestments of a Witch Hunter determined to seek out heretics in distant
+    ZH: 冬日严酷无情，尤里克也是如此。然而，那些被他眷顾之人却感受不到冬天的刺骨。
+ 10 EN: Imposing helm of a style popular throughout the Worlds Edge Mountains.
+    ZH: 凛冬之皮
+ 11 EN: Armour of a knight charged with carrying Sigmar's message into the dis
+    ZH: 阿特维斯王冠
+ 12 EN: Blazing Soul Raiment
+    ZH: 尤里克的狼群狩猎之地，混沌的追随者要当心了。
+ 13 EN: Varagvlag
+    ZH: 关于艾索洛伦的冬日故事有很多，而阿特维斯的吟唱匠师们每年都会在清冽的星光下讲述这些故事。
+ 14 EN: The wolf-pelt armour of a lone ranger, possibly an outcast from his ho
+    ZH: 火焰使者
+ 15 EN: Elithis Pilgrimage
+    ZH: 哪怕是一闪而过的永恒之火，也能抵御冬日最严酷的寒风。

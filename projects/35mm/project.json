@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "slug": "35mm",
+  "name": "35MM 简体中文移植（NS 官中 → Steam PC）",
+  "name_en": "35MM",
+  "appid": 466500,
+  "engine": "Unity 4.6.5f1",
+  "method": "TextAsset / DLL 就地替换 + 贴图文字重绘（NS 官方繁中移植）",
+  "tier": "B",
+  "status": "released",
+  "version": "1.2",
+  "release_tag": "35mm-v1.2",
+  "updated": "2026-12-19",
+  "summary": "NS 官方繁中移植到 Steam PC 1.6：工具与流程存档",
+  "license": {
+    "code": "MIT",
+    "translations": "CC-BY-NC-SA-4.0"
+  }
+}

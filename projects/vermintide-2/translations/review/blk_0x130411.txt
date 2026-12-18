@@ -1,0 +1,33 @@
+### 0x130411 n=32
+  0 EN: Louen Leoncoeur
+    ZH: 熔魂
+  1 EN: Though at first blush it might seem unlikely that Kruber has managed t
+    ZH: 荒野漫游者收藏品
+  2 EN: Armour modelled after that worn by the famed Belegar Ironhammer of Kar
+    ZH: 著（臭）名的死灵杀手约瑟夫·冯·赫尔亨腾的外衣。他是个你此生……或死了之后都无法超越的人。
+  3 EN: It is said that Thyrus Gormann possessed a deep, but alas unvaried, wa
+    ZH: 授予效力于艾索洛伦和魔网最重要守卫的冠军勇士的外衣。
+  4 EN: Angrund Helm (Possibly)
+    ZH: 魔网先驱
+  5 EN: While to directly imitate the Prophet of Valten would be considered ta
+    ZH: 从某个死去很久的狮鹫骑士教团成员的尸体上找回来的珍贵头盔。
+  6 EN: Luthor Huss
+    ZH: 瓦尔扎
+  7 EN: Raiment of the True King (Unverified)
+    ZH: 给你最喜欢的英雄穿上经验丰富的旅者服饰。《荒野漫游者》包含10件高级饰品：每名可扮演英雄都有一个新皮肤和一顶新帽子。设计灵感来自那些离开家园
+  8 EN: Bears the unmistakeable heraldry of Louen Leoncoeur, King of Bretonnia
+    ZH: 哪怕是在烈焰法师的衣服里，这件也算得上拘束而非衣物了。
+  9 EN: Thyrus Gormann
+    ZH: 这件法衣属于一位猎巫人。他决心去遥远的土地寻找异教徒。没有任何关于他成功（或失败）的消息传到帝国。
+ 10 EN: Five consumate conjurations of the costumer's art designed to transfor
+    ZH: 在世界尽头山脉很流行的雄伟风的头盔样式。门口太狭窄的话，最好侧身穿行。
+ 11 EN: Heroic Masquerade
+    ZH: 这件盔甲属于一位骑士，他负责将西格玛的消息带到遥远的征战之地阿拉比。从保养情况来看，他在当地没受到欢迎。
+ 12 EN: Flowing raiment fit for one who would seek to embrace the grace of the
+    ZH: 炽焰之魂长衣
+ 13 EN: Angrundklad (Perhaps)
+    ZH: 瓦拉弗拉格
+ 14 EN: Headband of Huss (Almost Certainly)
+    ZH: 独行游侠的狼皮盔甲。他可能是从据点里被放逐出来的。哪怕在最冷的气候里也能保暖。
+ 15 EN: The Crown of Avelorn (Facsimile)
+    ZH: 埃利西斯朝圣

@@ -1,0 +1,124 @@
+[1] en=[] zh=['3']
+EN: Trial by Plague III: Grail Knight
+ZH: 瘟疫审判3：圣杯骑士
+
+[2] en=[] zh=['4']
+EN: Trial by Plague IV: Grail Knight
+ZH: 瘟疫审判4：圣杯骑士
+
+[3] en=[] zh=['3']
+EN: Use the Bretonnian Longsword to riposte a monster three times and kill it without getting hit as Grail Knight.
+ZH: 使用巴托尼亚长剑回击怪物3次，并且扮演圣杯骑士无伤击杀它。
+
+[4] en=[] zh=['1']
+EN: Trial by Plague I: Grail Knight
+ZH: 瘟疫审判1：圣杯骑士
+
+[5] en=['2'] zh=[]
+EN: Complete Act 2 without failing a mission on Legend difficulty or above as Grail Knight.
+ZH: 扮演圣杯骑士以传奇或以上难度完成第二幕。
+
+[6] en=[] zh=['2']
+EN: Trial by Plague II: Grail Knight
+ZH: 瘟疫审判2：圣杯骑士
+
+[7] en=['3'] zh=[]
+EN: Have you notice how Azumgi keeps speaking of himself in the 3rd person? All this 'knight of the grail' nonsense?
+ZH: 你注意到大块头会用第三人称称呼自己了吗？这堆“圣杯骑士”的屁话。
+
+[8] en=['1'] zh=[]
+EN: Complete Act 1 without failing a mission on Legend difficulty or above as Grail Knight.
+ZH: 扮演圣杯骑士以传奇或以上难度完成第一幕。
+
+[9] en=['3'] zh=[]
+EN: Quest Season 3
+ZH: 第三季任务
+
+[10] en=['3'] zh=[]
+EN: Complete Act 3 without failing a mission on Legend difficulty or above as Grail Knight.
+ZH: 扮演圣杯骑士以传奇或以上难度完成第三幕。
+
+[11] en=[] zh=['10']
+EN: Raiment of the True King (Unverified)
+ZH: 给你最喜欢的英雄穿上经验丰富的旅者服饰。《荒野漫游者》包含10件高级饰品：每名可扮演英雄都有一个新皮肤和一顶新帽子。设计灵感来自那些离开家园前去遥远国度冒险的祖先。
+
+[12] en=['10'] zh=[]
+EN: Protect thyself from the fell winds of winter. The Frost-Guard Collection contains 10 cosmetics - one skin and one hat for each playable hero - because your looks should slay, even in the season of sleigh!
+ZH: 尽管乍一看，克鲁泊尔似乎不太可能成功获得劳恩·列奥康沃尔的王冠，但克鲁泊尔有他自己的本事。而且这是一件非常不错的头饰。
+
+[13] en=[] zh=['10']
+EN: Wanderers in the Wild Collection
+ZH: 保护自己免造冬日寒风的侵袭。御霜系列包含10款装饰品——每个可玩英雄都有一款皮肤和一顶帽子，因为即便是在雪橇季节，你的造型也应当让人眼前一亮！
+
+[14] en=['10'] zh=[]
+EN: Clad your favorite hero in the garb of a seasoned traveller. The Wanderers in the Wild collection contains 10 premium cosmetics - one skin and one hat for each playable hero - inspired by forebears who forsook their homes for adventure in distant lands.                
+ZH: 阿特维斯寒霜大师
+
+[15] en=['2,000'] zh=['2000']
+EN: Heal for a grand total of 2,000 health.
+ZH: 恢复总计2000生命值。
+
+[16] en=[] zh=['1']
+EN: An animated portrait frame (usable on all careers)
+ZH: 1 个动态头像框（适用于所有职业）
+
+[17] en=['1,000'] zh=['1000']
+EN: Have the Thorn Wall soak 1,000 attacks from enemies.
+ZH: 使用荆棘之墙吸收1000次敌人的攻击。
+
+[18] en=['2,000'] zh=['2000']
+EN: As Sister of the Thorn deal Bleed damage 2,000 times.
+ZH: 使用荆棘姐刺妹造成2000次流血伤害。
+
+[19] en=[] zh=['3']
+EN: Have three specials lifted by the Deepwood Staff's Curse of Anraheir at the same time.
+ZH: 使用安拉海尔的深林法杖同时击飞3名特殊敌人。
+
+[20] en=['10'] zh=[]
+EN: Grab yourself a new set of armour and honour the Unsung Heroes of the world.  The Unsung Heroes Collection contains 10 premium cosmetics - one skin and one hat for each playable hero - inspired by heroes whose feats deserve to be heard.
+ZH: 真正的狂信徒碰到了一道哑谜：随着世界堕入邪教和混沌，是应该维持纯洁、只接受西格玛的神恩，还是接受其他神祇的好处来对抗黑暗诸神？
+对有些人而言，这种问题连提都不用提。西格玛一直很老派，他为那些忠诚的渴求者送上闪电与怒火。然而，其他人则更实际一些。他们发现塔尔、蕾雅、萨尼亚和其他神也有相同的目标。至少大多数相同，与崇拜海神曼纳恩一样。他的暴脾气跟西格玛的愤怒如出一辙。唉，并非所有曼纳恩崇拜者都对圣战中的兄弟们抱有崇高的敬意。
+也许他们的忠诚标志（例如这顶帽子）并不那么纯粹。
+
+
+[21] en=['2', '3'] zh=['1', '2', '3']
+EN: Back to Ubersreik send the players back to Warhammer: End Times - Vermintide with 3 remastered Ubersreik levels.
+ 
+Upon the heroes discovering an Ubersreik Lodestone Olesya, the resident spy-master and grey wizard, sends the heroes into an illusion of Ubersreik. Claimed to be the birthplace of Sigmar, the city of Ubersreik lies at the mouth of the Grey Lady Pass, and as the heroes return everything appears to be… sort of the same. In the second DLC of Vermintide 2, the heroes return to Ubersreik to uncover the dark truth hidden within the city.
+ZH: 重返厄贝斯雷克将给玩家们带来全新重置的3个末世鼠疫1中的厄贝斯雷克关卡。
+ 
+英雄们发现了一枚厄贝斯雷克结界石后，队伍中身为间谍大师与灰法师的奥莱斯雅将英雄们送入了幻象构成的厄贝斯雷克之中。传说中的西格玛故乡厄贝斯雷克位于灰之女士道口，当英雄们开始故地重游时他们却发现……那里似乎发生了某种变化。在末世鼠疫2的第二份DLC中，英雄们将重新回到厄贝斯雷克并解开城市中隐藏着的黑暗秘密。
+
+[22] en=[] zh=['500']
+EN: Five Hundred Secret Words
+ZH: 500个秘密词语
+
+[23] en=['1'] zh=[]
+EN: Season 1
+ZH: 第一季
+
+[24] en=[] zh=['1']
+EN: ...yes, yes, yes, we're all going to die. But everyone dies, darlings!
+ZH: ……对对对，我们都会死的。但是众生皆有一死啊，亲爱的们1
+
+[25] en=['10', '15', '20', '25', '5'] zh=['10', '15', '20', '5']
+EN: Heroes unlock a talent point on levels 5, 10, 15, 20 and 25. Talents can be changed in the keep.
+ZH: 英雄们在升到5级、10级、15级以及20级时，将会解锁天赋点。天赋可在基地进行变更。
+
+[26] en=['193', '193', '193', '193', '193', '255', '255', '255', '255', '255', '30', '91', '91', '91', '91', '91'] zh=['193', '193', '193', '193', '193', '255', '255', '255', '255', '255', '30', '5', '91', '91', '91', '91', '91']
+EN: Every five levels, up until level 30, each {#color(255, 193, 91)}Hero{#reset()} unlocks a new {#color(255, 193, 91)}Talent{#reset()}. Every {#color(255, 193, 91)}Career{#reset()} has a unique set of Talents that greatly change the way a Career is played.
+
+You can freely experiment with different Talents in the {#color(255, 193, 91)}Keep{#reset()}, but they cannot be changed inside a {#color(255, 193, 91)}Mission{#reset()}. 
+ZH: 30级之前每提升5级，{#color(255, 193, 91)}英雄{#reset()}都会解锁一个新的{#color(255, 193, 91)}天赋{#reset()}。每个{#color(255, 193, 91)}职业{#reset()}都有一套独特的天赋树，采用不同的天赋会使该职业的玩法完全不同。
+
+你可以在{#color(255, 193, 91)}要塞{#reset()}中自由组合不同的天赋，但在{#color(255, 193, 91)}任务{#reset()}期间无法更改。 
+
+[27] en=[] zh=['100']
+EN: The man-things will smell you from a hundred tail-lengths away.
+ZH: 人类玩意儿能从100条尾巴之外闻到你的味道。
+
+[28] en=['0'] zh=[]
+EN: Game Timer
+Toggles on/off a timer for each round of Versus. Game will end when the timer reaches 0.
+ZH: 游戏计时器
+为每轮对战开启/关闭计时器。当计时器归零时，游戏将结束。

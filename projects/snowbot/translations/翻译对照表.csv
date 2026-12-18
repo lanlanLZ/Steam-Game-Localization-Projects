@@ -1,0 +1,118 @@
+序号,英文原文,中文翻译
+0,AIM sensitivity,瞄准灵敏度
+1,Action,行动
+2,"Aim at the ""RMB"" to better see and hit objects at a great distance.",按住“右键”瞄准，可以更清楚地观察并击中远处的物体。
+3,"Alexander Lubenets - development\nIvan Chernov - development, technical art, team lead",Alexander Lubenets —— 开发\nIvan Chernov —— 开发、技术美术、团队负责人
+4,All volumes,全部音量
+5,Antenna,天线
+6,Are you sure you want start new game?,确定要开始新游戏吗？
+7,Are you sure you want to buy this upgrade?,确定要购买这个升级吗？
+8,Are you sure you want to delete old saves?,确定要删除旧存档吗？
+9,Are you sure you want to go back to main menu?,确定要返回主菜单吗？
+10,Are you sure you want to leave the game?,确定要退出游戏吗？
+11,Are you sure you want to load from the latest checkpoint?,确定要从最近的检查点载入吗？
+12,Back to main menu,返回主菜单
+13,Boost,加速
+14,Brightness,亮度
+15,Buy,购买
+16,Choose,选择
+17,Continue,继续
+18,Control,控制
+19,"Control the robot on ""wasd""",使用“WASD”操控机器人
+20,Controlling,控制方式
+21,Data taransmission completed successfully\n\nDirective overwritten\nProceeding under updated directive Destination: Object-class mechanism\nDefensive perimeter detected - ERROR\nModule update unavailable - ERROR\n\nTransmission module unavailable\nArchiving collected data: initiated,数据传输成功\n\n指令已被覆写\n正在按更新后的指令继续行动 目标：物体级机械\n检测到防御边界 - 错误\n模块更新不可用 - 错误\n\n传输模块不可用\n开始归档已收集的数据
+22,"Data transmission antenna, status - active",数据传输天线，状态——正常
+23,Delete old save,删除旧存档
+24,"Denis Polyansky - game design, level design\nIvan Ponomarev - environmental design, cutscenes",Denis Polyansky —— 游戏设计、关卡设计\nIvan Ponomarev —— 环境设计、过场动画
+25,Developers,开发人员
+26,Display mode,显示模式
+27,Energy source detected Classification: “Unclassifiable”\nMoving to source\nDefensive perimeter breached successfully\nSystem damage detected: (?s)^*$\n\nTransmission module unavailable\nArchiving collected data: initiated,检测到能量源 分类：“无法归类”\n正在前往来源\n成功突破防御边界\n检测到系统损伤：(?s)^*$\n\n传输模块不可用\n开始归档已收集的数据
+28,English,英语
+29,Esc,Esc
+30,Evgeniy Sidorov - for the UI for this game\nAlexander Petkovich - for musical compositions\nVyacheslav Verneev - for the playtest of each build and the feedback,Evgeniy Sidorov —— 本作 UI\nAlexander Petkovich —— 音乐创作\nVyacheslav Verneev —— 每个版本的试玩与反馈
+31,Flashlight,手电筒
+32,"For a comfortable playing, \nwe recommend using headphones.",为了获得更舒适的游戏体验，\n建议使用耳机。
+33,Frames per second,每秒帧数
+34,Gameplay,游戏性
+35,Graphics,画面
+36,Graphics quality,画质
+37,High,高
+38,"Hold down ""space"" to rise",按住“空格”上升
+39,Hook,钩索
+40,"If there is a need to cling to something or drag something behind you, then the cable is an excellent choice. Aim and shoot them at the",如果需要攀附物体，或把东西拖在身后，缆绳是极好的选择。瞄准并射向
+41,Interact,互动
+42,Laser,激光
+43,Limit the frame rate,限制帧率
+44,Localization,语言
+45,Loop,循环
+46,Low,低
+47,Mechanism detected: Gear-class\nMechanism origin: unrecognized\nAssessing design advantages\n\nData offload completed successfully\nContinue investigation\nPower cell unstable\n\nTransmission module unavailable\nArchiving collected data: initiated,检测到机械：齿轮级\n机械来源：无法识别\n正在评估设计优势\n\n数据卸载成功\n继续调查\n动力电池不稳定\n\n传输模块不可用\n开始归档已收集的数据
+48,Medium,中
+49,Mobile mechanism unrecognized\nClassifier assigned: “Turbine”\n\nLink established to mechanism: Horizontal Lift\nPower source not detected\nContinuing turbine analysis\nSuspension damage detected\nLocomotion module not responding\n\nTransmission module unavailable\nArchiving collected data: initiated,无法识别移动机械\n已分配分类器：“涡轮”\n\n已与机械建立链接：水平升降机\n未检测到能量源\n继续涡轮分析\n检测到悬挂损伤\n运动模块无响应\n\n传输模块不可用\n开始归档已收集的数据
+50,Mouse sensitivity,鼠标灵敏度
+51,Move backward,后退
+52,Move forward,前进
+53,Move left,向左移动
+54,Move right,向右移动
+55,Music volume,音乐音量
+56,NO,否
+57,Nearly,接近
+58,New game,新游戏
+59,Nikita Yurkovich - 3d models\nStepan Gontar - 3d models\nBogdan Zudilin - robot model,Nikita Yurkovich —— 3D 模型\nStepan Gontar —— 3D 模型\nBogdan Zudilin —— 机器人模型
+60,Object confirmed\nData offload completed successfully\n\nModification completed successfully\nExecuting movement toward target\n\nTransmission module unavailable\nArchiving collected data: initiated,目标已确认\n数据卸载成功\n\n改装成功\n正在向目标移动\n\n传输模块不可用\n开始归档已收集的数据
+61,Other,其他
+62,Pause,暂停
+63,Pavel Panfilov - for mentoring the team \nand endless patience,Pavel Panfilov —— 团队指导\n以及无尽的耐心
+64,"Press ""E"" to enter the pumping terminal",按“E”进入强化终端
+65,Press <enter> to skip,按 <enter> 跳过
+66,Press the key to change (Esc - cancel),按下要设置的按键（Esc 取消）
+67,Quit,退出
+68,Quit the game,退出游戏
+69,Restart from checkpoint,从检查点重新开始
+70,Revival,复活
+71,Rune,符文
+72,Russian,俄语
+73,Saving,保存中
+74,Scan,扫描
+75,"Scan the terrain and objects on ""Q""",按“Q”扫描地形和物体
+76,Scaner,扫描仪
+77,Screen resolution,屏幕分辨率
+78,Settings,设置
+79,Shaders preparing ...,正在准备着色器……
+80,Sound volume,音效音量
+81,Sounds,声音
+82,Special thanks,特别鸣谢
+83,Speed,速度
+84,Tebe Suda,Tebe Suda
+85,Thank you for playing!,感谢游玩！
+86,Thanks,鸣谢
+87,Thanks for playing our game! <3,感谢游玩我们的游戏！<3
+88,The InOutOfIT team represents\nHave a nice game,InOutOfIT 团队呈现\n祝你玩得开心
+89,The War of the Worlds: Siberia Team\nDmitry Telalyan\nUshakov Danila\nSayukina Natalia\nAlexander Ragulin\nto all participants of the playtests,《世界大战：西伯利亚》团队\nDmitry Telalyan\nUshakov Danila\nSayukina Natalia\nAlexander Ragulin\n以及所有参与试玩的朋友
+90,"This is a checkpoint, it is activated automatically and you can continue passing from it.",这是一个检查点，会自动激活，之后可以从这里继续游戏。
+91,This key does no fit,该按键不可用
+92,"To get special runes for leveling up, complete the puzzles with stones",完成石头谜题即可获得用于升级的特殊符文
+93,Unexplored,未探索
+94,Up,向上
+95,"Use the scanner to find gravity cubes, gravitate them to get a reward",用扫描仪找到重力方块，把它们吸引过来即可获得奖励
+96,Use the scanner to highlight special objects.,用扫描仪高亮显示特殊物体。
+97,VSync,垂直同步
+98,Wake up,唤醒
+99,X,X
+100,YES,是
+101,You have successful purchased an upgrade,升级购买成功
+102,You have successfully changed the key,按键修改成功
+103,You need more MONEY or RUNE,你需要更多金钱或符文
+104,Zoom,缩放
+105,allows you to drive on steep slopes and move around the world faster.,让你能在陡坡上行驶，并更快地在地图中移动。
+106,"allows you to manifest objects, making them tangible. discover resources and hidden messages.",让物体显形、变得可以触碰，并发现资源与隐藏信息。
+107,epic,史诗
+108,fullscreen,全屏
+109,helps to lighten dark areas and activate monoliths to melt the nearest ice.,可以照亮黑暗区域，并激活石碑融化附近的冰层。
+110,high,高
+111,low,低
+112,medium,中
+113,windowed,窗口化
+114,windowed fullscreen,无边框窗口
+115,"you will encounter graviton objects, hold down the ""LMB"" to gravitate and clear your way.",你会遇到重力物体，按住“左键”吸引它们来开辟道路。
+116,"Спасибо за плейтест! Дальше не готовые локации, продолжать на свой страх и риск!",感谢参与测试！后面是尚未完成的关卡，继续游玩请自行承担风险！

@@ -1,0 +1,378 @@
+{
+"sChatlog0": {
+"body_top": 21,
+"paras": [
+"Cristobal：测试一下",
+"Herman：收到！干得好。",
+"Cristobal：终于！",
+"Cristobal：这下办公室总算能安静点了。",
+"Herman：但愿如此。"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog1": {
+"body_top": 21,
+"paras": [
+"Rachel：所以这玩意儿跟邮件差不多？",
+"Herman：差不多，但更快。",
+"Rachel：哦，你的消息弹出来了！",
+"Rachel：你刚打出来的？",
+"Herman：你以前没用过聊天软件？",
+"Rachel：一直没机会。",
+"Herman：现在有机会了！ :)",
+"Rachel：那是什么？"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog10": {
+"body_top": 21,
+"paras": [
+"Herman：嘿 Rachel。你翻我邮件了？",
+"Rachel：没有？怎么了？",
+"Herman：Taylor 看见你了。",
+"Herman：Rachel？",
+"Rachel：好吧。是我。",
+"Herman：你怎么知道我的密码的？",
+"Rachel：你给我的啊，忘了？",
+"Herman：什么时候？",
+"Rachel：很久以前。我们聊到你那只猫的时候。",
+"Herman：你到底在找什么？"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog11": {
+"body_top": 21,
+"paras": [
+"Sean：嘿，leonard 当我电脑密码行吗？",
+"Herman：你到处说，就不算密码了。",
+"Sean：我信得过你",
+"Herman：加几个数字吧。随便什么。",
+"Sean：ok 谢了兄弟"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog12": {
+"body_top": 21,
+"paras": [
+"Sean：那 leonard911 呢？",
+"Herman：啥？",
+"Sean：当密码",
+"Sean：你让我加数字，911 很酷",
+"Sean：像个警察什么的",
+"Herman：Sean。我在工作。"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog13": {
+"body_top": 21,
+"paras": [
+"Herman：你看过《回到未来》吗？",
+"Rachel：我不太看电影，抱歉",
+"Herman：你该看看！我打赌你会喜欢。",
+"Rachel：为什么？"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog14": {
+"body_top": 21,
+"paras": [
+"Rachel：我觉得 Whiskers 这名字挺好",
+"Herman：有点普通",
+"Rachel：哎哟，了不起啊！那你家猫叫什么特别的？",
+"Herman：Catzilla",
+"Herman：（顺便，这也是我的邮箱登录名）",
+"Rachel：胖猫叫这名字不错。",
+"Rachel：哈哈，你的秘密我替你保密"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog15": {
+"body_top": 21,
+"paras": [
+"Rachel：你改密码了？",
+"Herman：对，我改了。",
+"Rachel：你不信任我？",
+"Herman：你到底想拿我的邮箱干什么？",
+"Rachel：问 Sarah 去。",
+"Herman：Sarah？她三年前就不在这儿干了。",
+"Rachel：那是谁的错？"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog16": {
+"body_top": 21,
+"paras": [
+"Herman：Sarah？你在线上吗？",
+"Sarah：请别烦我。",
+"Herman：Sarah。求你。",
+"Sarah：是为了你邮箱的事吗？",
+"Herman：你在找什么？",
+"Sarah：你知道的。",
+"Sarah：那个实验。我想知道那是什么。",
+"Herman：我不能说。",
+"Sarah：这就是你的理由。"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog17": {
+"body_top": 21,
+"paras": [
+"Taylor：嘿，张嘴呼吸的",
+"Herman：啥？",
+"Taylor：没啥，开个玩笑。看见我眼镜了吗？",
+"Herman：没有。你干嘛要摘下来？",
+"Taylor：宁可好看也不要看得清，你懂的。",
+"Herman：张嘴呼吸的。"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog18": {
+"body_top": 21,
+"paras": [
+"Herman：嘿，能聊聊吗？",
+"David：我们正在聊。",
+"Herman：我是说，能出来见一面吗？",
+"Herman：在停车场。",
+"David：什么，现在？",
+"Herman：对。就几分钟。",
+"David：我没时间陪你。"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog19": {
+"body_top": 21,
+"paras": [
+"Andrew：嘿老兄。我在报纸上看到你房子的广告。你要搬了？",
+"Herman：是。",
+"Herman：你跟别人说了吗？",
+"Andrew：你要搬家的事？这有什么好保密的？",
+"Andrew：搬得远吗？",
+"Herman：到一个很远很远的星系去。",
+"Andrew：我说真的。你要离开公司？",
+"Herman：你跟别人说了吗？",
+"Andrew：还没。",
+"Herman：请别说。我想自己宣布这个消息。"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog2": {
+"body_top": 21,
+"paras": [
+"Herman：18r 你在干嘛？",
+"Rachel：？",
+"Herman：你待会儿要干嘛？",
+"Rachel：哈哈我看到了！好玩！",
+"Rachel：嗯，我大概会和朋友出去玩。",
+"Herman：好啊！玩得开心！",
+"Rachel：18r 见，哈哈！"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog20": {
+"body_top": 21,
+"paras": [
+"Rachel：你要搬家？",
+"Herman：怎么说？",
+"Rachel：Andrew 提到的。",
+"Herman：对。只是需要个小点的房子。",
+"Rachel：你是说便宜点的房子吧？",
+"Herman：差不多。",
+"Rachel：你要搬去哪？",
+"Rachel：Herman？",
+"Herman：不远。别担心。",
+"Rachel：我为什么要担心？"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog21": {
+"body_top": 21,
+"paras": [
+"Nicolas：嘿 Herman！",
+"Herman：什么事？",
+"Nicolas：Sean 说你帮他弄过密码。",
+"Herman：我可没这么说。",
+"Nicolas：你也能帮我吗？那就太棒了。",
+"Herman：你邮箱的密码？",
+"Nicolas：对！弄得安全点。",
+"Herman：找人帮忙就不安全了。",
+"Nicolas：别这样。"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog22": {
+"body_top": 21,
+"paras": [
+"Alfred：你好。",
+"Herman：你好。你是谁？",
+"Alfred：听说你对密码懂一点。",
+"Alfred：我需要给我的 128k Macintosh 加密。",
+"Herman：呃，好吧？",
+"Herman：我想我能帮上忙。带到办公室来。",
+"Herman：你知道在哪儿吗？",
+"Alfred：我会找到的。"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog23": {
+"body_top": 21,
+"paras": [
+"David：请到我办公室来。",
+"Herman：给我十分钟。",
+"David：就现在，Herman。"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog24": {
+"body_top": 21,
+"paras": [
+"Rachel：David 买了个电子游戏",
+"Herman：你听起来不太兴奋。",
+"Rachel：他整天就知道玩。",
+"Rachel：爬梯子什么的，去打一只猴子",
+"Herman：哦，是《大金刚》吗？",
+"Rachel：怎么连你也这样……"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog25": {
+"body_top": 21,
+"paras": [
+"Herman：你为什么要帮她？",
+"Rachel：她跟我说了那个实验。",
+"Herman：她从来没有危险。",
+"Herman：我很确定。",
+"Rachel：她只是想知道更多。",
+"Herman：她想看我未发表的东西。",
+"Herman：给对家看。",
+"Rachel：你不能怪她。",
+"Rachel：她有权知道。让我看那份报告，我来跟她解释。",
+"Rachel：Herman？",
+"Herman：好吧。THEM54"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog3": {
+"body_top": 21,
+"paras": [
+"Rachel：哎，Andrew 又在跟我念 Star Trek",
+"Herman：他一向如此",
+"Rachel：我不敢相信我居然会说这种话但是",
+"Rachel：真是个书呆子。",
+"Herman：那剧很棒。",
+"Rachel：你看过？",
+"Herman：看过，每一集。"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog4": {
+"body_top": 21,
+"paras": [
+"Andrew：嘿，天才！",
+"Herman：嘿，什么事？",
+"Andrew：Picard 还是 Kirk？",
+"Herman：抱歉，我现在没空聊 Star Trek。",
+"Andrew：来嘛，就回答一下。",
+"Herman：好吧。",
+"Herman：Kirk。",
+"Andrew：想知道你错在哪吗？",
+"Herman：你知道怎么拉黑别人吗？"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog5": {
+"body_top": 21,
+"paras": [
+"Rachel：你看过 Christo 的报告了吗？",
+"Herman：太惊人了！我佩服得五体投地！",
+"Rachel：五体投地？有点夸张了吧？",
+"Herman：我觉得那是天才之作。",
+"Rachel：我觉得你很怪。"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog6": {
+"body_top": 21,
+"paras": [
+"Sean：嘿，刚才那首歌是什么？",
+"Herman：嗨 Sean。你指什么？",
+"Sean：我能听见你在办公室唱歌",
+"Sean：那首歌我从来没听过。是什么？",
+"Herman：不知道，随便一首吧。",
+"Herman：多半是在收音机里听到的。",
+"Sean：我不觉得收音机会放那个",
+"Sean：i like big butts and i cannot lie",
+"Sean：那样的话早就被举报了",
+"Herman：我真不知道说什么。就是收音机里听到的，一直忘不掉。",
+"Sean：ok"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog7": {
+"body_top": 21,
+"paras": [
+"Rachel：天啊。你见过短尾矮袋鼠吗？",
+"Herman：没有。那是什么？",
+"Rachel：我昨晚看了个关于它的自然节目。",
+"Herman：在 Animal Planet 上？",
+"Rachel：那是个节目？",
+"Herman：算了。可爱吗？",
+"Rachel：可爱死了！不过 David 不喜欢。",
+"Herman：David 就是个混蛋。",
+"Rachel：别这么说"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog8": {
+"body_top": 21,
+"paras": [
+"David：Herman。我们得谈谈。",
+"Herman：谈什么？",
+"David：你心里清楚。午饭后到我办公室来。",
+"Herman：不，我不知道。",
+"David：是关于你在办公室里的人际关系。",
+"Herman：我们只是朋友，David。",
+"David：最好是这样。13:00。别迟到。"
+],
+"pitch": 13,
+"px": 12
+},
+"sChatlog9": {
+"body_top": 21,
+"paras": [
+"Taylor：听说你要去见 David",
+"Herman：嗯。",
+"Taylor：他说了什么？跟嫂子有关吧？",
+"Herman：我们只是朋友，你知道的。",
+"Taylor：她知道吗？",
+"Herman：知道。别说了，你又不是高中生。",
+"Taylor：我看见她在翻你的邮件。你把密码给她了？",
+"Herman：什么？"
+],
+"pitch": 13,
+"px": 12
+}
+}

@@ -1,0 +1,233 @@
+Broken Achievements: How to Work Around Them, Why They're Broken, and Which Can't be Worked Around :: 1931: Scheherazade at the Library of Pergamum General Discussions
+Sign in
+Store
+Home
+Discovery Queue
+Wishlist
+Points Shop
+News
+Charts
+Community
+Home
+Discussions
+Workshop
+Market
+Broadcasts
+About
+Support
+Change language
+Get the Steam Mobile App
+View desktop website
+© Valve Corporation. All rights reserved. All trademarks are property of their respective owners in the US and other countries.
+Privacy Policy
+|  Legal
+|  Accessibility
+|  Steam Subscriber Agreement
+|  Refunds
+|  Cookies
+STORE
+Home
+Discovery Queue
+Wishlist
+Points Shop
+News
+Charts
+COMMUNITY
+Home
+Discussions
+Workshop
+Market
+Broadcasts
+About
+SUPPORT
+Install Steam
+sign in
+|
+language
+简体中文 (Simplified Chinese)
+繁體中文 (Traditional Chinese)
+日本語 (Japanese)
+한국어 (Korean)
+ไทย (Thai)
+Bahasa Indonesia (Indonesian)
+Bahasa Melayu (Malay)																							BETA
+Български (Bulgarian)
+Čeština (Czech)
+Dansk (Danish)
+Deutsch (German)
+Español - España (Spanish - Spain)
+Español - Latinoamérica (Spanish - Latin America)
+Ελληνικά (Greek)
+Français (French)
+Italiano (Italian)
+Magyar (Hungarian)
+Nederlands (Dutch)
+Norsk (Norwegian)
+Polski (Polish)
+Português (Portuguese - Portugal)
+Português - Brasil (Portuguese - Brazil)
+Română (Romanian)
+Русский (Russian)
+Suomi (Finnish)
+Svenska (Swedish)
+Türkçe (Turkish)
+Tiếng Việt (Vietnamese)
+Українська (Ukrainian)
+Report a translation problem
+Store Page
+1931: Scheherazade at the Library of Pergamum
+All
+Discussions
+Screenshots
+Artwork
+Broadcasts
+Videos
+News
+Guides
+Reviews
+All
+Discussions
+Screenshots
+Artwork
+Broadcasts
+Videos
+News
+Guides
+Reviews
+1931: Scheherazade at the Library of Pergamum
+Store Page
+View Stats:
+Global Achievements
+1931: Scheherazade at the Library of Pergamum >
+General Discussions >
+Topic Details
+Lilith
+View Profile
+View Posts
+11 Dec, 2017 @ 10:24pm
+Report this post
+Broken Achievements: How to Work Around Them, Why They're Broken, and Which Can't be Worked Around
+A lot of broken achievements have had work-arounds developed for them, and others we at least know why they are broken. I am going to compile a list of all broken/bugged achievements. This will include all known problematic achievements, a work-around if there is one, an explanation of why they are broken if needed, achievements I am almost certain are broken but not 100% sure, and achievements that have been reported as being broken, but I haven't personally tested/found a problem with yet.
+Please note, BCS is aware of all of these issues as I have listed them here: http://academagia.invisionzone.com/topic/3456-list-of-bugs-in-1931/
+Bugged Achievements with In-Game Solutions and How to Get Them
+Bonded with the Bandit
+Sparring Partner
+Strange Circles
+Turkey Expert
+All Adventures!
+For all of the above achievements, one must fail the 5th obstacle in Two Adventures Together to unlock it
+Bugged Achievements without In-Game Solutions
+Bonded with Anna
+Bonded with Evelyn
+Bonded with Sterling
+Bonded with Roland
+Bonded with Felix
+Bonded with Nigel
+Bonded with Ahmose
+For the above achievements, there is a file naming error in the name of the achievement itself in the code.
+As of 7/13/2017, I can only account for 96 obtainable Ahmose relationship points. Unless I'm missing four somewhere, and Ahmose is only in a few capers so it's unlikely, that would make this achievement unattainable.
+Driven
+The Driven achievement cannot be gotten because the game flags it as False on June 24th.
+Achievements With Highly Probable Problems
+Loved by All, Romanced by None
+This achievement requires 100 Dream of Family and 100 Relationship points with all of the guys. You an't get 100 in a Relationship with any guy without hurting Dream of Family progress.You can only do one Christmas and one Easter event per play-through, which is not enough to max out Relationship points for five guys.
+Everybody's Best Friend
+This achievement is most likely not achievable as you can only do one Christmas and Easter event per play, and those events get you a lot of points for each guy.
+Last edited by Lilith;
+1 Aug, 2019 @ 5:34pm
+<
+>
+Showing 1-7 of 7 comments
+Afghanmountaingoat
+View Profile
+View Posts
+11 Dec, 2017 @ 11:17pm
+Report this post
+Thanks for this.
+#1
+NS Plover
+View Profile
+View Posts
+31 Jul, 2019 @ 12:36pm
+Report this post
+The current version on steam has an issue with Bonded with Anna, Evelyn, Ahmose, Felix, Nigel, Roland and Sterling. When it attempts to grant the achievement, it is using a name that is not the same as the name Steam is expecting (missing an ACH_ at the front).
+I emailed the developer and asked if it was OK to provide a guide with a fix and they indicated it was, so I created a guide with a link to the rpyc file that has the achievement names corrected.
+If you have a save game near the end that you think should have gotten the Bonded, it will likely pop with the fix. Looking at the code, Dream of Family should not interfere with these Bonded achievements.
+Edited to say - this fix only fixes a type-o in the names when they are awarding the achievement. It does not fix any issues with not being able to get enough points.
+https://steamcommunity.com/sharedfiles/filedetails/?id=1821034218
+Last edited by NS Plover;
+3 Aug, 2019 @ 4:30pm
+#2
+Lotte
+View Profile
+View Posts
+17 May, 2024 @ 5:33am
+Report this post
+I have been waiting since 2017 for a patch to fix the broken achievements, so I took matters into my own hands and edited my save file for the last four. While editing relationship points I discovered one more coding error. The achievement Everybody's Best Friend is unobtainable even with editing the points, because the code says "statistics.get_stat_value("Relationship with Evelyn")" but I only got the achievement to unlock when I edited the code to "statistics.get_stat_value("Relationship with Aunt Evelyn")".
+If anyone wants to fix this for themselves I used the method in this topic.
+Hope this information helps someone and I hope the patch will still come some day!
+Last edited by Lotte;
+17 May, 2024 @ 5:34am
+#3
+Reedtanguerra
+View Profile
+View Posts
+21 Oct, 2024 @ 7:40pm
+Report this post
+Maybe we can finally get the devs to pay attention now? It seems they finally launched their most recent project last year. Hope is but a tiny sliver at this point, but I know they planned a sequel to this gem once upon a time.
+#4
+Lilith
+View Profile
+View Posts
+23 Nov, 2025 @ 12:52pm
+Report this post
+Originally posted by Lotte:
+I have been waiting since 2017 for a patch to fix the broken achievements, so I took matters into my own hands and edited my save file for the last four. While editing relationship points I discovered one more coding error. The achievement Everybody's Best Friend is unobtainable even with editing the points, because the code says "statistics.get_stat_value("Relationship with Evelyn")" but I only got the achievement to unlock when I edited the code to "statistics.get_stat_value("Relationship with Aunt Evelyn")".
+If anyone wants to fix this for themselves I used the method in this topic.
+Hope this information helps someone and I hope the patch will still come some day!
+Thank you! I didn't dig that deep to notice that since the relationship point part was already an issue XD.
+#5
+Lilith
+View Profile
+View Posts
+23 Nov, 2025 @ 12:53pm
+Report this post
+Originally posted by Reedtanguerra:
+Maybe we can finally get the devs to pay attention now? It seems they finally launched their most recent project last year. Hope is but a tiny sliver at this point, but I know they planned a sequel to this gem once upon a time.
+I haven't played this game in a while given how much of a time investment it is, but I had a dream about it last night that prompted me to check the official forums. Turns out, the official forums are offline now. Waybackmachine has records of some of it, but still. I'm hopeful for a sequel, but the forums going down isn't promising :<
+I hope one day we get a sequel, or at least some sort of closure. It'd be nice to at least get the developer's commentary/notes on how they planned for things to go down in a sequel if nothing else.
+#6
+Donnicton
+View Profile
+View Posts
+12 Dec, 2025 @ 2:56pm
+Report this post
+Originally posted by Lilith:
+Originally posted by Reedtanguerra:
+Maybe we can finally get the devs to pay attention now? It seems they finally launched their most recent project last year. Hope is but a tiny sliver at this point, but I know they planned a sequel to this gem once upon a time.
+I haven't played this game in a while given how much of a time investment it is, but I had a dream about it last night that prompted me to check the official forums. Turns out, the official forums are offline now. Waybackmachine has records of some of it, but still. I'm hopeful for a sequel, but the forums going down isn't promising :<
+I hope one day we get a sequel, or at least some sort of closure. It'd be nice to at least get the developer's commentary/notes on how they planned for things to go down in a sequel if nothing else.
+Wouldn't hold my breath, Academagia was also promised multiple updates after release and got absolutely nothing.
+#7
+<
+>
+Showing 1-7 of 7 comments
+Per page: 1530 50
+1931: Scheherazade at the Library of Pergamum >
+General Discussions >
+Topic Details
+Date Posted: 11 Dec, 2017 @ 10:24pm
+Posts: 7
+Discussions Rules and Guidelines
+More discussions
+0
+Fallen City Survivor - bug?
+0
+Was Delphi Programming part of the early prototypes of this game?
+0
+Important for Devs: Age Rating! [Please Read!]
+1
+Selecting easy mode makes no difference?
+Report this post
+REASON
+Note: This is ONLY to be used to report spam, advertising, and problematic (harassment, fighting, or rude) posts.

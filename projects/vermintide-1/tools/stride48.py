@@ -1,0 +1,25 @@
+import struct, zlib, os, sys
+sys.stdout.reconfigure(encoding='utf-8', errors='replace')
+def unpack(path):
+    d = open(path,'rb').read()
+    magic, total, unk, first = struct.unpack_from('<4I', d, 0)
+    out = bytearray(); pos = 16; size = first
+    while True:
+        if pos + size > len(d): break
+        o = zlib.decompressobj()
+        try: part = o.decompress(d[pos:pos+size]) + o.flush()
+        except Exception: break
+        out += part; pos += size
+        if pos + 4 > len(d): break
+        size = struct.unpack_from('<I', d, pos)[0]; pos += 4
+        if size == 0 or size > len(d): break
+    return bytes(out[:total])
+g = r"__STEAM_LIBRARY__\steamapps\common\Warhammer End Times Vermintide\bundle"
+d = unpack(os.path.join(g, "33c9b8d393acaf70"))
+for start, stride in [(0x424,48),(0x400,48),(0x424,44),(0x400,36)]:
+    print(f"=== start {hex(start)} stride {stride}")
+    for k in range(6):
+        off = start + k*stride
+        cp = struct.unpack_from('<I', d, off)[0]
+        fs = struct.unpack_from('<11f', d, off+4)
+        print(f"  cp={cp:4d} {[round(x,2) for x in fs]}")

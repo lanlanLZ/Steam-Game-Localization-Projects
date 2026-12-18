@@ -1,0 +1,10 @@
+language='chinese'
+language_translates=44898
+strings_count=10359
+u'New Game' -> u'\u5f00\u59cb\u6e38\u620f'
+u'Athletics' -> u'\u8fd0\u52a8'
+u'Tomb' -> u'\u53e4\u5893'
+u'Good morning.' -> u'Good morning.'
+u'Story Egypt: The Royal Family Adventure' -> u'\u6545\u4e8b\xb7\u57c3\u53ca\uff1a\u738b\u5ba4\u5192\u9669'
+font_exists=True
+bold_exists=True
