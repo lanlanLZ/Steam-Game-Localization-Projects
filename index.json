@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "generated_by": "shared/build_index.py",
+  "project_count": 1,
+  "projects": [
+    {
+      "slug": "shellshock-live",
+      "name": "ShellShockLive 简体中文修正 Mod",
+      "name_en": "ShellShock Live",
+      "appid": 326460,
+      "engine": "Unity 2021.3.45f2（IL2CPP）",
+      "method": "BepInEx 6 + XUnity.AutoTranslator 运行时文本替换",
+      "tier": "B",
+      "status": "released",
+      "version": "1.0.3",
+      "release_tag": "shellshock-live-v1.0.3",
+      "updated": "2026-12-19",
+      "summary": "官方中文补全 + 机翻纠正：1,191 条译表，运行时替换并带字体兜底",
+      "path": "projects/shellshock-live"
+    }
+  ]
+}

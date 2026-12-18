@@ -1,0 +1,539 @@
+LEVEL 93
+CONNECTED!
+WE'RE WORKING ON:
+THIS ACCOUNT HAS BEEN FLAGGED AS A POSSIBLE HACK / AIMBOT USER ANY FURTHER VIOLATIONS WILL RESULT IN A
+PERMANENT BAN
+4,08x XP farm
+4.08x | Rebound
+']['/-/xSvei
+daily stuff
+SERVER LIST
+QUICK JOIN
+CREATE GAME
+CREATE TOURNAMENT
+HOTSEAT
+SINGLEPLAYER
+CAMPAIGN
+SKIRMISH
+FIRING RANGE
+LEADERBOARDS
+TOP ELO
+TOP CLANS
+COMMUNITY
+OFFICIAL SITE
+OPTIONS
+TUTORIAL
+Sitting Duck
+Double Duty
+Splitting Hairs
+Target Practice
+Peak Perfection
+They Shoot?
+Double Teamed
+Challenger Approaching
+WAR GAMES
+The Danger Pit
+New Heights
+Roller Derby
+Da Boss
+SHELL OR BE SHELLED
+90 Degrees
+Rainy Day
+Sharp Shooting
+Dingo Ate Your Baby
+Thinking with Portals
+Carnival Toss
+Heavy Hitters
+BATTLE ROYALE
+Helping Hand
+Bingo Bango Bongo
+Hot Hot Hot
+We Have Liftoff
+Davids and Goliath
+Direct Deposit
+Bounce House
+Tear Down This Wall
+The Magician
+ARMORED FURY
+Buried Treasure
+Deja Vu
+Twinkle Twinkle
+Doin' Damage
+Tunnel Madness
+Angle of Incidence
+Assistant Regional Manager
+LONE WOLF
+Get Angry
+Split the Difference
+Mountain Goat
+S Curves
+Two Shot Finch
+Mt. Olympus
+PENULTIMATE
+Finding Curves
+Variety Show
+y = mx + b
+Winter War
+Get Lucky
+Over and Back
+Hover Hour
+Be Accurate
+SHOWDOWN
+Double Rainbow
+Fire vs. Water
+Fiesta Forever
+Day at the Beach
+30 Rocks
+Skill Shots
+Final Boss
+Target Frenzy
+Banana Boat
+Anonymous Autonomy
+Doors to Nowhere
+Forced Sabotage
+Hole Vaulting
+Added new Tank Track 'Dual-Wheeld'
+Added a heap of new Dogtags
+Fixed negative countdown error when starting matches
+Wanderer now works correctly in Rebound and Vortex matches
+Fixed the unusual 'Portal Gun' and bumper interaction
+Fixed Sonar projectile size discrepancy
+Fixed bug where 'Static' weapons hit self in FFA matches
+Healing weapons are no longer assigned in Charge & Points modes
+Increased Deathmatch XP multiplier from 1.3x to 1.5x
+Deal 100 damage in Deathmatch
+Play 1 round of Assassin
+400,558 xp
+342 1v1
+Skyr 500g
+Jugg one wep 2.62xp
+4.08x Lord Ludwig's
+Lord Ludwig
+xp farm all mid
+Stan Laurel
+NO MOVE imp|heal ok
+3v3 or 4v4
+Pigeon JIM
+1v1 anyone
+Deine Mudda
+Tankball 4v4
+Kampfkäse
+Rebound fun
+VORTECHION
+OPEN GAMES
+OPEN TOURNAMENTS
+OTHER GAMES
+OTHER TOURNAMENTS
+schwixxy wixxy
+4,000 xp
+MASSIVE SHOT
+HEAVY SHOT
+BIG SHOT
+885,600 xp required  (485,042 to go)
+789,800 xp required  (389,242 to go)
+701,650 xp required  (301,092 to go)
+621,100 xp required  (220,542 to go)
+Early Bird
+548,200 xp required  (147,642 to go)
+482,900 xp required  (82,342 to go)
+425,250 xp required  (24,692 to go)
+17 / 131 Unlocked
+3 / 18 Unlocked
+Victory Tunes
+81 / 91 Completed
+53 / 66 Completed
+22 / 22 Unlocked
+80 / 82 Unlocked
+15 / 32 Unlocked
+Tank Parts
+92 / 100 Upgrades
+361 / 442 Unlocked
+CHALLENGES
+Cosmetic Points are used to purchase cosmetic items only- never 'Pay-2-Win'.\nThey are completely optional and help support ongoing ShellShock Live development.\nThank you for your support!
+| EARNED & PURCHASED
+EARNED |
+Unlocked by default
+2,838 xp
+DOGTAGS
+PROGRESS
+SETTINGS
+Yes (Medium Strength)
+Auto-Mute Highly Reported Players
+Scene Change Animation
+Screen Rumble Effect
+Game Controller
+Friends Only
+Show Lobby on Steam
+Check for Updates
+Show Past Shot Tracer
+Main Menu Chat
+Profanity Filter
+Victory Tune Volume
+Sound Volume
+Music Volume
+Translate Weapon Names
+LOCKED - ULTRA RARE
+LOCKED - RARE
+LOCKED - UNCOMMON
+Unlocked at Level 5
+Unlocked at Level 15
+LOCKED - COMMON
+Unlocked at Level 25
+Unlocked at Level 35
+Unlocked at Level 45
+Unlocked at Level 55
+Unlocked at Level 65
+Unlocked at Level 75
+Unlocked at Level 85
+Unlocked by completing Mission Set "War Games"
+Unlocked by completing Mission Set "Battle Royale"
+Unlocked by completing Challenge "Weekday Warrior"
+Unlocked by completing Mission Set "Lone Wolf"
+Unlocked by completing Challenge "Beast"
+Unlocked by completing Challenge "King of the Loot"
+Unlocked in the Shop
+Unlocked at Level 95
+Unlocked by completing Challenge "Medic"
+Unlocked by completing Challenge "Time Killer"
+Unlocked by completing Challenge "Doggone-It"
+Unlocked by completing Mission Set "Bonus"
+Unlocked by completing Challenge "Daily Dominator"
+Unlocked by completing Challenge "Bonus: PyroSlam"
+Unlocked by completing Challenge "Bonus: CropDuster Supreme"
+Massive Shot
+Heavy Shot
+Grenade Storm
+Cactus Strike
+Big Bulger
+Area Attack
+Gatling Gun
+Banana Bunch
+Banana Split
+Zipper Quad
+Desert Eagle
+Dead Riser
+Dead Weight
+Static Chain
+Static Link
+Counter 6000
+Counter 5000
+Heavy Hover-Ball
+Olympic Ringer
+Ping Flood
+Groovy Ball
+Yin Yang Yong
+Yin Yang
+Water Fight
+Flaming Arrow
+Sonic Pulse
+Triple Bounder
+Double Bounder
+Sticky Rain
+Mine Layer
+Super Fleet
+Heavy Napalm
+Diamond Blade
+Rip Saw
+Solar Flare
+Magic Shower
+O Attack
+X Attack
+Incendiary Bombs
+Mama Seagull
+Penetrator v2
+Super Ball
+Bouncy Ball
+Double Ram-Squad
+Asteroid Storm
+Black Widow
+Daddy Longlegs
+Four Leaf Clover
+Spotter XXL
+Heavy Jet
+Fighter Jet
+Shooting Star
+Killer Bees
+BFG-9000
+BFG-1000
+Suicide Bomber
+Cosmic Rift
+Bumper Assault
+Bumper Array
+Homing Rockets
+Homing Missile
+Rocket Cluster
+Master Beam
+Acid Hail
+Acid Rain
+Heavy Taser
+Early Worm
+Displacement Bomb
+Ultimate Imploder
+Cats and Dogs
+Crazy Cluster
+Kooky Cluster
+Triple Palm
+ShockShell Trio
+Livid Birds
+Furious Birds
+Dual Needler
+Burnt Popcorn
+Pins and Needles
+God Rays
+Concealed Blade
+Secret Blade
+Heavy Drone
+Olympic Skeet
+Tangent Assault
+Witches Broom
+Heavy Permaroller
+Huge Potion
+Large Potion
+Health Aura++
+Triple Wanderer
+Double Wanderer
+French Kiss
+Health Aura+
+Health Aura
+Medium Potion
+Small Potion
+Wicked Witch
+Tangent Attack
+Tangent Fire
+Throwing Star
+Portal Gun
+Hidden Blade
+Dolla Bills
+Fat Stacks
+Salt and Pepper
+Mad Birds
+Double Palm
+Wacky Cluster
+Ghost Bomb
+Ultra Beam
+Great Beam
+Laser Beam
+Rocket Fire
+Bumper Bombs
+Black Hole
+Bee Hive
+Spotter XL
+Double Ram
+Battering Ram
+Baby Seagull
+Carpet Fire
+Carpet Bomb
+Saw Blade
+Heavy Fleet
+Sticky Trio
+Sticky Bomb
+Bow & Arrow
+Water Trio
+Water Balloon
+Grand Finale
+Disco Ball
+HEADLIGHTS
+Get Points
+Daily Dogtag
+Plant a smooch on your opponents to steal HP
+ULTRAVIOLET
+FOG LIGHTS
+HIGH BEAMS
+INFRARED
+NIGHT VISION
+COOL BLUE
+Super Spiker
+Heavy Ringer
+Counter 4000
+Counter 3000
+Double Zipper
+Helicopter Strike
+Air Strike
+Tunnel Strike
+Area Strike
+Heavy Back-Roller
+Heavy Roller
+Big Shot
+SAWED-OFF
+SHIELDED
+Epic Victory
+Hot Stuff
+Get Jiggy
+Supply Drop
+Jet Pack
+EMP Blast
+Summons a spewing volcano
+Launches throwing stars both directions on impact
+MAP: SIEGE
+Shoot those clay pigeons!  Pull!
+Time to get geometric!
+MAP: CAPPED
+MAP: WAVY
+Cast dangerous spells
+Where they'll stop, nobody knows
+MAP: MOUNTAIN GOATS
+MAP: CHISELED
+MAP: ATLANTIS
+The spookiest of all weapons...  mind the warts!
+Carve up your enemies
+MAP: PRIDE ROCK
+A strange skull with some tricks up his sleeve
+It's just plain annoying
+Packs a powerful punch after a set distance
+A tribute to our game 'PyroSlam' on Steam
+A tribute to our game 'CropDuster Supreme' on Steam
+Who knows what's going on under that black bar?
+0/5 Uses
+41/50 Uses
+10/50 Uses
+31/50 Uses
+15/50 Uses
+28/50 Uses
+Weapon: Double Bounsplode
+Play 20 rounds
+Play 100 rounds
+Play 500 rounds
+Ultimate Player
+Win 5 rounds
+Win 20 rounds
+Great Success
+Win 100 rounds
+Win 500 rounds
+Win 2,000 rounds
+Ultimate Champion
+Attempt missions 100 times
+Complete 15 missions
+Following Orders
+Complete 45 missions
+Call the Shots
+Complete 75 missions
+Earn 1,000 XP
+XP Grabber
+Earn 10,000 XP
+XP Accumulator
+Earn 100,000 XP
+Weapon: Chopper + 1,000 xp
+Earn 1,000,000 XP
+Hit two enemies in one shot
+Two Birds
+Hit two enemies in one shot 10 times
+Hit two enemies in one shot 100 times
+Two Hundred Birds
+Hit three enemies in one shot
+Triple Threat
+Hit three enemies in one shot 10 times
+Destroy 50 enemy tanks
+Serial Killer
+Destroy 200 enemy tanks
+Destroy 1,000 enemy tanks
+Tank Genocide
+Deal 200+ damage in one shot
+Ouch!
+Deal 300+ damage in one shot
+Yowzers!
+Pick up 50 crates
+Pick up 250 crates
+King of the Loot
+Save up 250 Gears
+Save up 1,000 Gears
+Rolling In It
+Save up 2,500 Gears
+Scrooge McTank
+Beat the dev (kChamp) OR beat a lv.100 who has the achievement
+Win 25 Deathmatch rounds
+Deathmatch Veteran
+Win 25 Points rounds
+Win 25 Assassin rounds
+Win 25 Juggernaut rounds
+Juggernaut Veteran
+Win 25 Rebound rounds
+Win 25 Marksman rounds
+Marksman Veteran
+Win 25 Charge rounds
+Charge Veteran
+Win 25 Shoccer rounds
+Assassinate 50 enemy tanks
+Hit Man
+Assassinate 250 enemy tanks
+Follow the Creed
+Win an 8 player round as the Juggernaut
+Land 5 Portal Skill Shots
+Land 25 Portal Skill Shots
+The Cake is a Lie
+Land 100 Portal Skill Shots
+Space-Time God
+Land 5 Buff Skill Shots
+Land 25 Buff Skill Shots
+Land 100 Buff Skill Shots
+Land 5 Bumper Skill Shots
+Land 25 Bumper Skill Shots
+Land 100 Bumper Skill Shots
+Map: Narrow Peak + 100 xp
+Land a shot that hits both side bumpers
+Land a shot that hits a bumper, a portal, and an X2
+Triple Play
+Survive 25 shots in Marksman
+Weapon: Drone + 500 xp
+Weapon: Small Potion + 250 xp
+Heal allies 25 times
+Complete and claim 5 daily challenges
+Weekday Warrior
+Weapon: Wanderer + 500 xp
+Unlock 5 Daily Dogtags
+Win a 16 player tournament
+Own 'PyroSlam: VR Table Tennis' on Steam
+Bonus: PyroSlam
+Own 'CropDuster Supreme' on Steam
+Bonus: CropDuster Supreme
+Complete and claim 50 daily challenges
+Daily Dominator
+Beat the 'PongShock' minigame on Hard
+Time Killer
+Destroy 5 tanks with an attack drone
+Autonomous Combat
+Around the World
+Master of Geometry
+Double Damage
+Shoccer Veteran
+Rebound Veteran
+Assassin Veteran
+Points Veteran
+Dev Destroyer
+Filthy Rich
+Mass Murderer
+Max Efficiency
+Twenty Birds
+XP Hoarder
+XP Collector
+Duty Calls
+Play 5 rounds
+YOUR TUNE WILL BE PLAYED FOR ALL PLAYERS EVERY TIME YOU WIN A ROUND
+CHOOSE A VICTORY TUNE
+Pump It Up
+Entering Firing Range...
+MOVE TANK
+Use the A and D keys to Move
+TO: ALL
+LOCKED IN
+PRESS ENTER TO CHAT
+The tooltip goes here blah blahkjsh dvhbsdf vsd fhvh dfvl akjhfl asd fvaj hkbfvlk jafjkb v dflk vadlskf l akdsfvkl f
+Items can be used on your turn before shooting.\nUse a Jetpack to launch yourself up the ledge.
+ADD OBSTACLE
+NICE SHOT!
+MINI-GAMES
+WIND:NONE
+ENEMIES
++0 XP
+SHOTS LEFT
+100/100 HP
+EDIT MODE
+50 Armor
++0 xp
+GO WILD!
+0 damage
+Press Enter to Close Chat
+152 WEAPONS
+Leave Match?
+Leaving Game...
+19 ACTIVE GAMES
+18 ACTIVE GAMES

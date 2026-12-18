@@ -1,0 +1,90 @@
+Anonymous Autonomy
+Doors to Nowhere
+Forced Sabotage
+Hole Vaulting
+Added new Tank Track 'Dual-Wheeld'
+Added a heap of new Dogtags
+Fixed negative countdown error when starting matches
+Wanderer now works correctly in Rebound and Vortex matches
+Fixed the unusual 'Portal Gun' and bumper interaction
+Fixed Sonar projectile size discrepancy
+Fixed bug where 'Static' weapons hit self in FFA matches
+Healing weapons are no longer assigned in Charge & Points modes
+Increased Deathmatch XP multiplier from 1.3x to 1.5x
+Deal 100 damage in Deathmatch
+Play 1 round of Assassin
+400,558 xp
+342 1v1
+Skyr 500g
+Jugg one wep 2.62xp
+4.08x Lord Ludwig's
+Lord Ludwig
+xp farm all mid
+Stan Laurel
+NO MOVE imp|heal ok
+3v3 or 4v4
+Pigeon JIM
+1v1 anyone
+Deine Mudda
+Tankball 4v4
+Kampfkäse
+Rebound fun
+VORTECHION
+OPEN GAMES
+OPEN TOURNAMENTS
+OTHER GAMES
+OTHER TOURNAMENTS
+schwixxy wixxy
+4,000 xp
+MASSIVE SHOT
+HEAVY SHOT
+BIG SHOT
+885,600 xp required  (485,042 to go)
+789,800 xp required  (389,242 to go)
+701,650 xp required  (301,092 to go)
+621,100 xp required  (220,542 to go)
+Early Bird
+548,200 xp required  (147,642 to go)
+482,900 xp required  (82,342 to go)
+425,250 xp required  (24,692 to go)
+17 / 131 Unlocked
+3 / 18 Unlocked
+Victory Tunes
+81 / 91 Completed
+53 / 66 Completed
+22 / 22 Unlocked
+80 / 82 Unlocked
+15 / 32 Unlocked
+Tank Parts
+92 / 100 Upgrades
+361 / 442 Unlocked
+CHALLENGES
+Cosmetic Points are used to purchase cosmetic items only- never 'Pay-2-Win'.\nThey are completely optional and help support ongoing ShellShock Live development.\nThank you for your support!
+| EARNED & PURCHASED
+EARNED |
+Unlocked by default
+2,838 xp
+DOGTAGS
+PROGRESS
+SETTINGS
+Yes (Medium Strength)
+Auto-Mute Highly Reported Players
+Scene Change Animation
+Screen Rumble Effect
+Game Controller
+Friends Only
+Show Lobby on Steam
+Check for Updates
+Show Past Shot Tracer
+Main Menu Chat
+Profanity Filter
+Victory Tune Volume
+Sound Volume
+Music Volume
+Translate Weapon Names
+LOCKED - ULTRA RARE
+LOCKED - RARE
+LOCKED - UNCOMMON
+Unlocked at Level 5
+Unlocked at Level 15
+LOCKED - COMMON

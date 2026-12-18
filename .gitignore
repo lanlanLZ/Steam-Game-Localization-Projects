@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / 编辑器
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# 本机路径配置：不进仓库
+local_paths.json
+
+# 本地生成物（成品 zip 请走 GitHub Releases，原始备份/中间产物不进 git）
+dist/
+work/
+build/
+tmp/
+projects/*/dist/
+projects/*/work/
+projects/*/build/
+projects/*/tmp/
+*.log
+*.bak
+*.tmp
+
+# 二进制 / 压缩包 / 游戏资源（防止误提交）
+*.exe
+*.dll
+*.sys
+*.pdb
+*.so
+*.dylib
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.pak
+*.bundle
+*.assets
+*.resS
+*.unity3d
+*.psarc
+*.vpk
+*.bin
+*.dat
+
+# 常见游戏原始数据与备份目录
+original-backup*/
+original_backup*/
+00_勘察/
+01_发布包/
+构建中间/
+vendor/
