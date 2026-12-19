@@ -1,6 +1,6 @@
 # Tales of Maana: Lucy 简体中文文本修复补丁
 
-Ren'Py 8.3.7 视觉小说《Tales of Maana: Lucy》（Steam AppID 2461990，Steam 0.7-beta 2025-06-21 构建）的简体中文文本修复补丁 v1.2。按法语原文全量重译了 2,105 条正文和 410 条界面，合计约 4.2 万个汉字，顺手换掉了缺 820 个字的原版日文字体。原工程里还记着 canonical 模板 2,826 条、字号、标点和专名暖金标记这些细节，见原 README。
+Ren'Py 8.3.7 视觉小说《Tales of Maana: Lucy》（Steam AppID 2461990，Steam 0.7-beta 2025-06-21 构建）的简体中文文本修复补丁 v1.2。按法语原文全量重译了 2,105 条正文和 410 条界面，合计约 4.2 万个汉字，同时更换了缺少 820 个字的原版日文字体。原工程里还记录了 canonical 模板 2,826 条、字号、标点和专名暖金标记等细节，见原 README。
 
 | 项 | 内容 |
 |---|---|
@@ -16,11 +16,11 @@ Ren'Py 8.3.7 视觉小说《Tales of Maana: Lucy》（Steam AppID 2461990，Stea
 - `tools/`：20 个 Python 脚本，包括 `extract_tl.py`、`make_batches.py`、`merge_translations.py`、`build_zh.py`、`verify_patch.py`、`make_font.py`、`package_dist.py` 等。
 - `docs/原始工程说明.md`。
 
-没有收：`patch/game/tl/zh/` 下 57 个生成后的 `.rpy`、`patch/game/fonts/` 的 Noto Sans SC 字体、`patch/` 里的安装/卸载脚本和说明、`data/` 里的 `zz_template.json`、`zz_template`、`en_blocks.json`、`zh_blocks.json`、批处理/QA 中间件和所有 `.rpyc`、`qa_scratch/`、成品 zip。
+未收录：`patch/game/tl/zh/` 下 57 个生成后的 `.rpy`、`patch/game/fonts/` 的 Noto Sans SC 字体、`patch/` 里的安装/卸载脚本和说明、`data/` 里的 `zz_template.json`、`zz_template`、`en_blocks.json`、`zh_blocks.json`、批处理/QA 中间件和所有 `.rpyc`、`qa_scratch/`、成品 zip。
 
 ## 重建线索
 
-原 README 写的是四步，路径要按自己的环境改。有些脚本仍留着旧路径常量，已经脱敏成占位符：
+原 README 记录的是四步，路径需按自己的环境修改。有些脚本仍保留旧路径常量，已经脱敏为占位符：
 
 ```text
 python tools/build_zh.py           # canonical 模板 + final_*.json -> patch/game/tl/zh/*.rpy
@@ -29,7 +29,7 @@ python tools/verify_patch.py       # 条数/标签/插值/格式符/字体 cmap 
 python tools/package_dist.py v1.2  # -> dist/…zip + SHA256SUMS.txt
 ```
 
-- 仓库里没有 `zz_template.json`（canonical 2,826 条）、Noto 字体、`make_font.py` 用到的跨项目字体和 `pylib`，也没有原游戏脚本和补丁树。原 README 写明 `package_dist.py`、`apply_qa_fixes.py`、`punct_final.py` 的 `BASE` 还写死着旧本机路径（已脱敏），那个目录早就不在了。所以只能算 B 档：译文全，校验和生成脚本也全，但重建要补模板、字体和路径。
+- 仓库里没有 `zz_template.json`（canonical 2,826 条）、Noto 字体、`make_font.py` 用到的跨项目字体和 `pylib`，也没有原游戏脚本和补丁树。原 README 写明 `package_dist.py`、`apply_qa_fixes.py`、`punct_final.py` 的 `BASE` 还写死着旧本机路径（已脱敏），那个目录早已不存在。所以只能算 B 档：译文完整，校验和生成脚本也完整，但重建需要补充模板、字体和路径。
 - `make_font.py` 原来依赖旧版工作区里 Scheherazade 的字体和 `tools/pylib`（原 README 提到它们后来分别在 `03_项目/Scheherazade/data/fonts/` 和 `03_项目/Scheherazade/tools/pylib/`），这些在公开仓库里没有提供。
 
 ## 验证与边界
@@ -40,4 +40,4 @@ python tools/package_dist.py v1.2  # -> dist/…zip + SHA256SUMS.txt
 
 ## 目录与许可
 
-`project.json` 是元数据，`translations/` 是自译 JSON 和术语表，`tools/` 是脚本，`docs/` 是原始工程说明。脚本用 [MIT](../../LICENSE)，自有译文用 [CC BY-NC-SA 4.0](../../LICENSE-Translations.md)；原游戏脚本、Noto 字体和第三方内容不在本仓库授权范围内，见 [NOTICE.md](NOTICE.md)。
+`project.json` 是元数据，`translations/` 是自译 JSON 和术语表，`tools/` 是脚本，`docs/` 是原始工程说明。脚本用 [MIT](../../LICENSE)，自有译文用 [CC BY-NC-SA 4.0](../../LICENSE-Translations.md)；原游戏脚本、Noto 字体和第三方内容不包含在本仓库授权范围内，见 [NOTICE.md](NOTICE.md)。

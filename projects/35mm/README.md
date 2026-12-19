@@ -17,12 +17,12 @@
 - `translations/README.md`：说明译文散落在哪些脚本里，以及官方繁中文本为什么不单独分发。
 - `docs/原始工程说明.md`：原工程的 README，里面有五条结论和 v1.1 / v1.2 的修改记录。
 
-没有收：`01_原版备份/`（678 MB）、`02_构建产物/`（汉化后的 10 个游戏文件）、`03_素材与数据/`（NS 文本、字体、贴图素材）、原版字体和任何游戏二进制、成品 zip。
+未收录：`01_原版备份/`（678 MB）、`02_构建产物/`（汉化后的 10 个游戏文件）、`03_素材与数据/`（NS 文本、字体、贴图素材）、原版字体和任何游戏二进制、成品 zip。
 
 ## 重建线索
 
 - 脚本里原有的本机路径已经脱敏成占位符。发布打包看 `tools/build_release.py`，中间步骤可以按 `patch_assets.py`、`patch_dll.py`、`menu_atlas_cn2.py`、`patch_sa1_font.py`、`patch_sa1_news.py`、`verify_patch.py` 的顺序找。
-- 想完整重建，得自己准备正版 Steam 版的 `35MM_Data/` 原文件（尤其是 `sharedassets1.assets`、`sharedassets1.assets.resS`、`resources.assets`、`Assembly-UnityScript.dll` 等），还有从 NS 版提取的素材、字体和本地 `03_素材与数据/`。这些都没随仓库提供，所以这里只适合参考流程，没法只靠仓库生成补丁。
+- 如需完整重建，需要自行准备正版 Steam 版的 `35MM_Data/` 原文件（尤其是 `sharedassets1.assets`、`sharedassets1.assets.resS`、`resources.assets`、`Assembly-UnityScript.dll` 等），还有从 NS 版提取的素材、字体和本地 `03_素材与数据/`。这些均未随仓库提供，所以这里只适合参考流程，无法只靠仓库生成补丁。
 
 ## 验证与边界
 
@@ -33,4 +33,4 @@
 
 ## 目录与许可
 
-`project.json` 是元数据，`translations/` 里是可公开的译文说明，`tools/` 是自写脚本，`docs/` 是工程说明。脚本用 [MIT](../../LICENSE)，自有译文用 [CC BY-NC-SA 4.0](../../LICENSE-Translations.md)。NS 官方繁中、游戏素材和第三方内容不在本仓库的授权范围内，具体见 [NOTICE.md](NOTICE.md)。
+`project.json` 是元数据，`translations/` 里是可公开的译文说明，`tools/` 是自写脚本，`docs/` 是工程说明。脚本用 [MIT](../../LICENSE)，自有译文用 [CC BY-NC-SA 4.0](../../LICENSE-Translations.md)。NS 官方繁中、游戏素材和第三方内容不包含在本仓库的授权范围内，具体见 [NOTICE.md](NOTICE.md)。

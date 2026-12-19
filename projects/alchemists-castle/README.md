@@ -1,6 +1,6 @@
 # Alchemist's Castle 简体中文汉化
 
-《Alchemist's Castle》（Steam AppID 726340）的从零汉化。游戏是 Unity 2017.4.40f1（Mono x64）加 TextMeshPro 1.0.55，一共汉化 111 条、27,545 个英文字符：68 条界面与剧情，43 条日志。自己做了 952 个字形、3 页 1024×1024 的 Alpha8 位图字体，最终只替换 `AC_Data/Managed/` 下两个 DLL，资产文件一个没动。
+《Alchemist's Castle》（Steam AppID 726340）的从零汉化。游戏是 Unity 2017.4.40f1（Mono x64）加 TextMeshPro 1.0.55，一共汉化 111 条、27,545 个英文字符：68 条界面与剧情，43 条日志。自行制作了 952 个字形、3 页 1024×1024 的 Alpha8 位图字体，最终只替换 `AC_Data/Managed/` 下两个 DLL，资产文件均未改动。
 
 | 项 | 内容 |
 |---|---|
@@ -16,11 +16,11 @@
 - `tools/`：C# 源码 `src/ACChinese.cs`（运行时）、`src/AcTool.cs`（Cecil 注入）、`src/Deploy.cs`、`src/IlDump.cs`、`probe/ProbeACChinese.cs`，还有 Python 脚本 `gen_strings.py`、`build_atlas.py`。
 - `docs/原始工程说明.md` 和 `docs/字体分析报告.txt`（原 `00_分析/font_report.txt`）。
 
-没有收：`01_原版备份/`（原 DLL、`Localization.xml`、TMP DLL）、`00_分析/` 里的原文 `en_source.json` / `journal_en.txt`、`02_构建/work/` 里的编译产物和 `res/cjk.bin`、`04_探针包/` 与 `05_测试包v4/` 的二进制、成品 `ACChinese.dll`，以及任何游戏资源。
+未收录：`01_原版备份/`（原 DLL、`Localization.xml`、TMP DLL）、`00_分析/` 里的原文 `en_source.json` / `journal_en.txt`、`02_构建/work/` 里的编译产物和 `res/cjk.bin`、`04_探针包/` 与 `05_测试包v4/` 的二进制、成品 `ACChinese.dll`，以及任何游戏资源。
 
 ## 重建线索
 
-原 README 的流程是这样（脚本已脱敏，得自己还原路径）：
+原 README 记录的流程如下（脚本已脱敏，需自行还原路径）：
 
 ```text
 python tools/gen_strings.py      # cn_*.json -> 02_构建/res/cn.txt（校验富文本和 printf 占位符）
@@ -35,9 +35,9 @@ AcTool.exe patch-start / patch-lang / patch-dialog / verify ...  # 三步注入�
 ## 验证与边界
 
 - 已交付 v1.0。原玩家包 `AlchemistsCastle_CN_v1.0.zip` 为 1,628,317 字节；发布包只替换 `ACChinese.dll`（3,211,776 字节，SHA-256 `417bfb48…43e23b6`）和 `Assembly-CSharp.dll`（438,272 字节，SHA-256 `13878ace…21293d`），包内附了原版哈希清单、安装/卸载脚本和预览截图。
-- 原 README 记了不少实现上的细节和坑：位图字形的 `glyph.y` 是从图集顶端往下量的；TMP 里 `em == PointSize`；`Ascender` 要不小于 0.88 em，否则首行会被裁；相邻字形 `PAD=3`；没有空格的中文要按几何预算分页；日志前缀必须是半角 `[日志 #N]`。其它细节见原 README。
+- 原 README 记录了不少实现细节和注意事项：位图字形的 `glyph.y` 是从图集顶端往下量的；TMP 里 `em == PointSize`；`Ascender` 要不小于 0.88 em，否则首行会被裁；相邻字形 `PAD=3`；没有空格的中文要按几何预算分页；日志前缀必须是半角 `[日志 #N]`。其它细节见原 README。
 - 语言档位硬编码在 0/1/2，靠 IL 注入和运行时给 `Dropdown` 补选项。`PlayerPrefs "Language"` 是恢复语言的入口，卸载时会清掉相关的注册表值。
 
 ## 目录与许可
 
-`project.json` 是元数据，`translations/` 是自译 JSON，`tools/` 是 C# 和 Python 源码，`docs/` 是说明和字体报告。脚本用 [MIT](../../LICENSE)，自有译文用 [CC BY-NC-SA 4.0](../../LICENSE-Translations.md)；游戏原文、素材和第三方内容不在本仓库授权范围内，见 [NOTICE.md](NOTICE.md)。
+`project.json` 是元数据，`translations/` 是自译 JSON，`tools/` 是 C# 和 Python 源码，`docs/` 是说明和字体报告。脚本用 [MIT](../../LICENSE)，自有译文用 [CC BY-NC-SA 4.0](../../LICENSE-Translations.md)；游戏原文、素材和第三方内容不包含在本仓库授权范围内，见 [NOTICE.md](NOTICE.md)。
