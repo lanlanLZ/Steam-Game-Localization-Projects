@@ -127,3 +127,5 @@ python shared/new_project.py my-game --name "某游戏 简中汉化"
 - 官方中文、第三方旧译、游戏原文、名称、商标和素材不在这两个许可里。每个项目实际包含什么、排除了什么，见它的 `NOTICE.md`；总说明在 [NOTICE.md](NOTICE.md)。
 
 为游戏客户端打本地补丁存在风险，可能涉及反作弊或联网条款。每个项目的 README 都写明了当时的测试情况和已知问题，是否安装以及如何安装，请自行判断。
+
+[![](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
