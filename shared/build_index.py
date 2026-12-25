@@ -36,6 +36,40 @@ REQUIRED_FIELDS = (
 )
 
 
+def load_project(pj: Path, seen: set[str]) -> dict:
+    """读取并校验单个 project.json；通过后登记 slug 并返回元数据。"""
+    data = json.loads(pj.read_text(encoding="utf-8"))
+    missing = [k for k in REQUIRED_FIELDS if k not in data]
+    if missing:
+        raise ValueError(f"{pj.relative_to(ROOT)} 缺少字段: {', '.join(missing)}")
+    slug = data["slug"]
+    if not isinstance(slug, str) or not SLUG_RE.match(slug):
+        raise ValueError(f"{pj.relative_to(ROOT)} slug 不合法: {slug!r}（只允许小写字母、数字、连字符）")
+    if slug != pj.parent.name:
+        raise ValueError(f"{pj.relative_to(ROOT)} 的 slug={slug!r} 与目录名 {pj.parent.name!r} 不一致")
+    if slug in seen:
+        raise ValueError(f"slug 重复: {slug}")
+    if data["tier"] not in TIER_LABEL:
+        raise ValueError(f"{slug}: tier 只能是 A/B/C，当前 {data['tier']!r}")
+    if data["status"] not in STATUS_LABEL:
+        raise ValueError(f"{slug}: status 只能是 {'/'.join(STATUS_LABEL)}")
+    if not isinstance(data["schema_version"], int) or data["schema_version"] != 1:
+        raise ValueError(f"{slug}: schema_version 必须为 1")
+    if data["appid"] is not None and not isinstance(data["appid"], int):
+        raise ValueError(f"{slug}: appid 必须是整数或 null")
+    if not re.match(r"^\d{4}-\d{2}-\d{2}$", str(data["updated"])):
+        raise ValueError(f"{slug}: updated 必须是 YYYY-MM-DD")
+    tag = data["release_tag"]
+    if tag is not None and not (isinstance(tag, str) and tag.startswith(slug + "-v")):
+        raise ValueError(f"{slug}: release_tag 必须以 {slug}-v 开头，或为 null")
+    if not (pj.parent / "README.md").is_file():
+        raise ValueError(f"{slug}: 缺少 README.md")
+    if not (pj.parent / "NOTICE.md").is_file():
+        raise ValueError(f"{slug}: 缺少 NOTICE.md")
+    seen.add(slug)
+    return data
+
+
 def load_projects() -> list[dict]:
     """读取并做基础校验；返回按 slug 排序的项目元数据列表。"""
     projects: list[dict] = []
@@ -43,36 +77,7 @@ def load_projects() -> list[dict]:
     if not PROJECTS_DIR.is_dir():
         return projects
     for pj in sorted(PROJECTS_DIR.glob("*/project.json")):
-        data = json.loads(pj.read_text(encoding="utf-8"))
-        missing = [k for k in REQUIRED_FIELDS if k not in data]
-        if missing:
-            raise ValueError(f"{pj.relative_to(ROOT)} 缺少字段: {', '.join(missing)}")
-        slug = data["slug"]
-        if not isinstance(slug, str) or not SLUG_RE.match(slug):
-            raise ValueError(f"{pj.relative_to(ROOT)} slug 不合法: {slug!r}（只允许小写字母、数字、连字符）")
-        if slug != pj.parent.name:
-            raise ValueError(f"{pj.relative_to(ROOT)} 的 slug={slug!r} 与目录名 {pj.parent.name!r} 不一致")
-        if slug in seen:
-            raise ValueError(f"slug 重复: {slug}")
-        if data["tier"] not in TIER_LABEL:
-            raise ValueError(f"{slug}: tier 只能是 A/B/C，当前 {data['tier']!r}")
-        if data["status"] not in STATUS_LABEL:
-            raise ValueError(f"{slug}: status 只能是 {'/'.join(STATUS_LABEL)}")
-        if not isinstance(data["schema_version"], int) or data["schema_version"] != 1:
-            raise ValueError(f"{slug}: schema_version 必须为 1")
-        if data["appid"] is not None and not isinstance(data["appid"], int):
-            raise ValueError(f"{slug}: appid 必须是整数或 null")
-        if not re.match(r"^\d{4}-\d{2}-\d{2}$", str(data["updated"])):
-            raise ValueError(f"{slug}: updated 必须是 YYYY-MM-DD")
-        tag = data["release_tag"]
-        if tag is not None and not (isinstance(tag, str) and tag.startswith(slug + "-v")):
-            raise ValueError(f"{slug}: release_tag 必须以 {slug}-v 开头，或为 null")
-        if not (pj.parent / "README.md").is_file():
-            raise ValueError(f"{slug}: 缺少 README.md")
-        if not (pj.parent / "NOTICE.md").is_file():
-            raise ValueError(f"{slug}: 缺少 NOTICE.md")
-        seen.add(slug)
-        projects.append(data)
+        projects.append(load_project(pj, seen))
     projects.sort(key=lambda d: d["slug"])
     return projects
 

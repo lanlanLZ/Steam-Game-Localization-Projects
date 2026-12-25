@@ -19,7 +19,7 @@
    - **BepInEx**：LGPL-2.1；
    - **XUnity.AutoTranslator**：MIT；
    - **JSGME**（JoneSoft Generic Mod Enabler）：免费软件，Copyright JoneSoft；
-   - **TMP 字体资产**（如 `arialuni_sdf_u2019`）：来自 Unity / TextMesh Pro 官方字体资产包，按原条款使用。
+   - **TMP 字体资产**（如 `arialuni_sdf_u2019`）：通常随 XUnity.AutoTranslator 的 `TMP_Font_AssetBundles` 发行包获取；其来源与再分发条款以原发行包说明为准（是否源自 Arial Unicode MS 尚待独立核实）。
 
    这些组件只是让补丁能跑起来，本仓库的许可不覆盖它们，也不会改变它们自己的许可。
 5. 项目 README 里写的反作弊、联机风险，只是当时测试过程的记录，不是保证。用补丁可能产生的后果由使用者自己承担。

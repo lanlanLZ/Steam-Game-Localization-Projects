@@ -20,7 +20,7 @@ PROJECTS_DIR = ROOT / "projects"
 sys.dont_write_bytecode = True  # 避免体检脚本自己生成 __pycache__ 干扰检查
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_index import (  # noqa: E402
-    BEGIN, END, INDEX, README, load_projects, index_payload, render_markdown,
+    BEGIN, END, INDEX, README, load_project, index_payload, render_markdown,
     replace_readme_section,
 )
 from build_site import render as render_site_outputs  # noqa: E402
@@ -44,7 +44,12 @@ TEXT_SUFFIXES = {
     ".gitignore", ".gitattributes", ".lua", ".rpy", ".xml", ".cs", ".c", ".h", ".ps1", ".mod", ".package", ".example",
     ".html", ".css", ".js", ".svg",
 }
-LOCAL_PATH_RE = re.compile(r"(?<![A-Za-z0-9_])(?!X:[\\/])[A-Za-z]:[\\/][A-Za-z0-9_.\u4e00-\u9fff -]", re.IGNORECASE)
+LOCAL_PATH_RE = re.compile(
+    r"(?<![A-Za-z0-9_])(?!X:[\\/])[A-Za-z]:[\\/][A-Za-z0-9_.\u4e00-\u9fff -]"
+    r"|(?<![A-Za-z0-9_.:/\-])/(?:Users|home)/[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)*"
+    r"|(?<![A-Za-z0-9_])\\\\[A-Za-z0-9_.-]+\\[A-Za-z0-9_.$\-]+",
+    re.IGNORECASE,
+)
 SECRET_RE = re.compile(
     r"ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|sk-[A-Za-z0-9]{20,}|"
     r"-----BEGIN [A-Z ]*PRIVATE KEY-----"
@@ -77,6 +82,19 @@ def iter_repo_files():
         yield p, rel
 
 
+def split_translation_line(line: str) -> tuple[str, str] | None:
+    """按第一个未转义的 '=' 拆成 key/value；key 里的 \\= 视为普通字符。"""
+    slashes = 0
+    for i, ch in enumerate(line):
+        if ch == "\\":
+            slashes += 1
+            continue
+        if ch == "=" and slashes % 2 == 0:
+            return line[:i], line[i + 1:]
+        slashes = 0
+    return None
+
+
 def check_translation_file(path: Path) -> tuple[int, list[str]]:
     errs: list[str] = []
     raw = path.read_bytes()
@@ -90,10 +108,11 @@ def check_translation_file(path: Path) -> tuple[int, list[str]]:
     for i, line in enumerate(text.splitlines(), 1):
         if not line.strip():
             continue
-        if "=" not in line:
-            errs.append(f"第 {i} 行缺少 '='：{line[:40]!r}")
+        pair = split_translation_line(line)
+        if pair is None:
+            errs.append(f"第 {i} 行缺少未转义的 '='：{line[:40]!r}")
             continue
-        k, v = line.split("=", 1)
+        k, v = pair
         if not k.strip():
             errs.append(f"第 {i} 行 key 为空")
         if not v.strip():
@@ -143,12 +162,23 @@ def main() -> int:
             for m in SECRET_RE.finditer(text):
                 errors.append(f"疑似密钥特征: {rel}: {m.group(0)[:12]}...")
 
-    # 项目级检查
-    try:
-        projects = load_projects()
-    except (ValueError, json.JSONDecodeError) as e:
-        errors.append(f"project.json 校验失败: {e}")
-        projects = []
+    # 项目级检查：逐个收集错误，某个项目元数据坏掉不阻断其他项目
+    projects = []
+    project_meta_ok = True
+    project_files = sorted(PROJECTS_DIR.glob("*/project.json")) if PROJECTS_DIR.is_dir() else []
+    with_meta = {pj.parent.name for pj in project_files}
+    if PROJECTS_DIR.is_dir():
+        for child in sorted(PROJECTS_DIR.iterdir()):
+            if child.is_dir() and child.name not in with_meta:
+                errors.append(f"{child.relative_to(ROOT)}: 缺少 project.json")
+    seen_slugs: set[str] = set()
+    for pj in project_files:
+        try:
+            projects.append(load_project(pj, seen_slugs))
+        except (ValueError, json.JSONDecodeError, OSError) as e:
+            errors.append(f"project.json 校验失败: {e}")
+            project_meta_ok = False
+    projects.sort(key=lambda d: d["slug"])
 
     for proj in projects:
         slug = proj["slug"]
@@ -179,8 +209,10 @@ def main() -> int:
         if proj["tier"] == "A":
             warnings.append(f"{slug}: 档位 A 请确认已按文档从零验证构建流程")
 
-    # 索引/README 是否最新
-    if projects and INDEX.is_file() and README.is_file():
+    # 索引/README 是否最新（只有元数据全部可读时才做全量一致性比较）
+    if not project_meta_ok:
+        warnings.append("存在无法读取的 project.json，已跳过索引/README/展示页一致性检查")
+    if project_meta_ok and projects and INDEX.is_file() and README.is_file():
         index_text = json.dumps(index_payload(projects), ensure_ascii=False, indent=2) + "\n"
         if INDEX.read_text(encoding="utf-8") != index_text:
             errors.append("index.json 不是最新，请运行 python shared/build_index.py")

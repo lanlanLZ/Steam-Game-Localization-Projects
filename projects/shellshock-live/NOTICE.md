@@ -18,7 +18,7 @@
 | BepInEx（IL2CPP 构建） | 6.0.0-be.793 | 运行时插件加载器 | LGPL-2.1（含第三方依赖，见其发行包内声明） |
 | XUnity.AutoTranslator（BepInEx-IL2CPP 包） | 5.6.3.1 | 运行时文本替换 | MIT（见其发行包内 LICENSE） |
 | .NET Runtime（随 BepInEx IL2CPP 发行包携带的自包含 CoreCLR） | 随 BepInEx 包 | 运行插件 | MIT（Microsoft / .NET Foundation） |
-| TMP Font Asset `arialuni_sdf_u2019` | 来自 XUnity 官方 `TMP_Font_AssetBundles.zip` | 缺字兜底字体 | 归原权利人所有，按原发行包许可使用；字体资产本体不放入本仓库 |
+| TMP Font Asset `arialuni_sdf_u2019` | 来自 XUnity.AutoTranslator 的 `TMP_Font_AssetBundles` 发行包 | 缺字兜底字体 | 归原权利人所有；底稿来源与再分发条款以原发行包为准（是否源自 Arial Unicode MS 尚待独立核实）；字体资产本体不放入本仓库 |
 | JSGME（Jonesoft Generic Mod Enabler） | 2.6.0.157 | 玩家侧可选安装器 | 免费软件，Copyright 2003–2010 JoneSoft；仅成品包内置，不放入本仓库 |
 
 > 成品包只做本地显示文本的运行时替换，不修改游戏 exe、原始资源或存档；是否使用请自行评估联机合规与账号风险。上述第三方组件的许可以其各自发行包内原文为准。

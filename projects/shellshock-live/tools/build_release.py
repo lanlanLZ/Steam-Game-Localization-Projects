@@ -63,13 +63,16 @@ def sanitize_auto_translator(path: Path) -> None:
     for line in lines:
         stripped = line.strip()
         if "=" in line and stripped and not stripped.startswith((";", "#", "[")):
-            key = line.split("=", 1)[0].strip()
+            raw_key = line.split("=", 1)[0].strip()
+            # 一些旧版/编辑器生成的配置会写成 Section.Key，同样按末段键名清洗
+            key = raw_key.rsplit(".", 1)[-1].strip()
+            prefix = raw_key[:-len(key)] if key != raw_key else ""
             if key.lower() in blank_keys:
-                out.append(blank_keys[key.lower()] + "=")
+                out.append(prefix + blank_keys[key.lower()] + "=")
                 continue
             override = overrides.get(key.lower())
             if override:
-                out.append(f"{override[0]}={override[1]}")
+                out.append(f"{prefix}{override[0]}={override[1]}")
                 continue
         out.append(line)
     path.write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")

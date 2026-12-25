@@ -67,7 +67,7 @@ BepInEx\\ 下现场生成 interop\\（几十 MB 的 dll）、config\\、日志�
   [ACTk] Injection Detector: is not supported on current platform!
 （ACTk 的注入检测组件在 IL2CPP 平台下不可用）。但毕竟是在线游戏，风险自负，介意勿用。
 杀软可能误报 winhttp.dll（通用注入器载体），组件均为开源：BepInEx 6（LGPL-2.1）、
-XUnity.AutoTranslator 5.6.3.1（MIT）、字体资产来自 XUnity 官方 TMP_Font_AssetBundles。
+XUnity.AutoTranslator 5.6.3.1（MIT）、字体资产来自 XUnity.AutoTranslator 的 TMP_Font_AssetBundles 发行包。
 
 【版本】
 Mod v@@VER@@ ｜ 适配游戏 build 20701992（Unity 2021.3.45f2 + IL2CPP）
