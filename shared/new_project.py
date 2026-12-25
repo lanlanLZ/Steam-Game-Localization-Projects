@@ -54,6 +54,10 @@ def main() -> int:
     if not TEMPLATES.is_dir():
         print(f"[x] 模板目录不存在: {TEMPLATES}")
         return 1
+    for name in ("README.md", "NOTICE.md"):
+        if not (TEMPLATES / name).is_file():
+            print(f"[x] 缺少模板文件: {TEMPLATES / name}")
+            return 1
 
     today = dt.date.today().isoformat()
     display_name = args.name.strip()
@@ -82,7 +86,7 @@ def main() -> int:
         "slug": slug,
         "name": display_name,
         "name_en": args.name_en.strip() or display_name,
-        "appid": f"AppID {args.appid}" if args.appid is not None else "AppID 待填写",
+        "appid": str(args.appid) if args.appid is not None else "待填写",
         "engine": args.engine,
         "method": args.method,
         "tier": args.tier,
@@ -91,6 +95,25 @@ def main() -> int:
         "updated": today,
         "summary": args.summary,
     }
+
+    if args.appid is not None:
+        for other in sorted(PROJECTS.glob("*/project.json")):
+            try:
+                other_data = json.loads(other.read_text(encoding="utf-8"))
+            except (OSError, ValueError):
+                continue
+            if other_data.get("appid") == args.appid:
+                print(f"[x] AppID {args.appid} 已被 {other.parent.name} 使用，拒绝重复")
+                return 1
+
+    rendered_templates = {}
+    for name in ("README.md", "NOTICE.md"):
+        text = replace_placeholders((TEMPLATES / name).read_text(encoding="utf-8"), values)
+        leftovers = sorted(set(re.findall(r"\{\{[^{}]+\}\}", text)))
+        if leftovers:
+            print(f"[x] 模板 {name} 仍有未替换占位符: {', '.join(leftovers)}")
+            return 1
+        rendered_templates[name] = text
 
     (target / "docs").mkdir(parents=True)
     (target / "lang").mkdir()
@@ -102,12 +125,7 @@ def main() -> int:
         json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n"
     )
     for name in ("README.md", "NOTICE.md"):
-        src = TEMPLATES / name
-        if not src.is_file():
-            print(f"[x] 缺少模板文件: {src}")
-            return 1
-        text = replace_placeholders(src.read_text(encoding="utf-8"), values)
-        (target / name).write_text(text, encoding="utf-8", newline="\n")
+        (target / name).write_text(rendered_templates[name], encoding="utf-8", newline="\n")
 
     (target / "tools" / "README.md").write_text(
         f"# {display_name} · 工具说明\n\n（待补充：每个脚本的用途、依赖与运行示例。编写时请用相对路径与命令行参数，不要写死本机路径。）\n",

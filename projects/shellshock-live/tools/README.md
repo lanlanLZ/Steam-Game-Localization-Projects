@@ -30,10 +30,10 @@ python projects/shellshock-live/tools/uninstall_mod.py "X:/path/to/ShellShockLiv
 ### build_release.py 的主要操作
 
 1. 从 `--source` 复制根目录文件：`winhttp.dll`、`doorstop_config.ini`、`.doorstop_version`、`changelog.txt`、`arialuni_sdf_u2019`（存在时才复制；`steam_appid.txt` 不复制）。
-2. 复制 `dotnet/`（自包含 CoreCLR，必需）与 `BepInEx/` 下的 `core/`、`plugins/`、`patchers/`；跳过 `interop/`、`cache/`、`LogOutput.log` 等运行期现场生成物。
+2. 复制 `dotnet/`（自包含 CoreCLR，必需）与 `BepInEx/` 下的 `core/`、`plugins/`；跳过 `patchers/`、`interop/`、`cache/`、`LogOutput.log` 等不需要或运行期现场生成物。
 3. 复制 `BepInEx/config/BepInEx.cfg` 与 `AutoTranslatorConfig.ini` 并**清洗**：`LogLevels` 改为 `Info`；清空所有翻译端点、本地 URL 与 API 凭据；关闭在线机翻（`Endpoint=` 留空）；固定 `EnableSilentMode=True`、`ReloadTranslationsOnFileChange=True`、`MaxCharactersPerTranslation=2000` 等发布设置。
 4. 译表**只从仓库 `lang/`** 复制 5 张正式表（`zh_ui.txt`、`zh_gap.txt`、`zh_fix.txt`、`zh_names.txt`、`zh_alias.txt`），保证发布包与 git 版本一致。
-5. 删除非必需件（ResourceRedirector 目录、XUnity 的 README、`patchers/`）；生成 GBK + CRLF 的 `卸载.bat`；可选复制 `--readme` 为 `使用说明.txt`。
+5. 删除非必需件（ResourceRedirector 目录、XUnity 的 README）；生成 GBK + CRLF 的 `卸载.bat`（不自动删除 `steam_appid.txt`，多 Mod 共存时请先备份 `BepInEx/` 和 `dotnet/`）；`--readme` 指定文件不存在会直接报错，存在时复制为 `使用说明.txt`。
 6. 压缩为 zip（顶层目录 `ShellShockLive_zhCN_Mod_v<版本>/`），打印大小与 SHA-256，默认清理 staging。
 
 ### build_jsgme.py 的主要操作

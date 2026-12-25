@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -34,6 +35,7 @@ FORBIDDEN_EXTS = {
     ".exe", ".dll", ".sys", ".pdb", ".so", ".dylib", ".zip", ".7z", ".rar", ".tar", ".gz",
     ".pak", ".bundle", ".assets", ".resS", ".unity3d", ".psarc", ".vpk", ".bin", ".dat",
     ".pyc", ".pyo", ".pyd", ".rpyc", ".ttf", ".otf", ".woff", ".woff2",
+    ".rpa", ".upk", ".uasset", ".umap", ".locres", ".win",
 }
 FORBIDDEN_DIR_NAMES = {"00_勘察", "01_发布包", "构建中间", "vendor", "原版备份", "原始备份"}
 MAX_BYTES = 5 * 1024 * 1024
@@ -51,11 +53,26 @@ LANG_FILE_RE = re.compile(r"^[a-z0-9][a-z0-9_\-]*\.txt$")
 
 
 def iter_repo_files():
+    """只检查会进 git 的文件：已跟踪 + 未跟踪但未被 .gitignore 忽略的。"""
+    try:
+        completed = subprocess.run(
+            ["git", "-C", str(ROOT), "ls-files", "-z", "--cached", "--others", "--exclude-standard"],
+            check=True, capture_output=True,
+        )
+        rels = sorted({Path(raw.decode("utf-8", "surrogateescape")) for raw in completed.stdout.split(b"\0") if raw})
+        for rel in rels:
+            p = ROOT / rel
+            if p.is_file():
+                yield p, rel
+        return
+    except (OSError, subprocess.SubprocessError):
+        pass
+    skip_dirs = {".git", "__pycache__", ".venv", "venv"}
     for p in sorted(ROOT.rglob("*")):
         if not p.is_file():
             continue
         rel = p.relative_to(ROOT)
-        if any(part == ".git" for part in rel.parts):
+        if any(part in skip_dirs for part in rel.parts) or p.suffix.lower() in {".pyc", ".pyo"}:
             continue
         yield p, rel
 
@@ -118,12 +135,13 @@ def main() -> int:
             try:
                 text = p.read_text(encoding="utf-8")
             except UnicodeDecodeError:
-                continue
+                warnings.append(f"文本文件不是合法 UTF-8，已按替换字符扫描: {rel}")
+                text = p.read_bytes().decode("utf-8", errors="replace")
             for m in LOCAL_PATH_RE.finditer(text):
                 line_no = text.count("\n", 0, m.start()) + 1
                 errors.append(f"疑似本机绝对路径: {rel}:{line_no}: {m.group(0)[:40]!r}")
             for m in SECRET_RE.finditer(text):
-                warnings.append(f"疑似密钥特征: {rel}: {m.group(0)[:12]}...")
+                errors.append(f"疑似密钥特征: {rel}: {m.group(0)[:12]}...")
 
     # 项目级检查
     try:
@@ -168,8 +186,9 @@ def main() -> int:
             errors.append("index.json 不是最新，请运行 python shared/build_index.py")
         try:
             readme_text = README.read_text(encoding="utf-8")
-            if replace_readme_section(readme_text, render_markdown(projects)) != readme_text:
-                errors.append("README.md 项目一览不是最新，请运行 python shared/build_index.py")
+            from build_index import apply_readme_updates
+            if apply_readme_updates(readme_text, projects) != readme_text:
+                errors.append("README.md 顶部徽章或项目一览不是最新，请运行 python shared/build_index.py")
         except ValueError as e:
             errors.append(str(e))
         try:

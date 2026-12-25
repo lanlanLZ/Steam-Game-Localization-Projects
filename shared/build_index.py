@@ -15,6 +15,7 @@ import re
 import sys
 from pathlib import Path
 
+sys.dont_write_bytecode = True
 from build_site import build as build_site_outputs
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -23,6 +24,8 @@ README = ROOT / "README.md"
 INDEX = ROOT / "index.json"
 BEGIN = "<!-- BEGIN:PROJECTS -->"
 END = "<!-- END:PROJECTS -->"
+BADGES_BEGIN = "<!-- BEGIN:BADGES -->"
+BADGES_END = "<!-- END:BADGES -->"
 
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 TIER_LABEL = {"A": "A · 完整可复现", "B": "B · 部分可复现", "C": "C · 仅存档"}
@@ -113,7 +116,7 @@ def render_markdown(projects: list[dict]) -> str:
         link = f"projects/{p['slug']}/README.md"
         version = f"v{p['version']}" if p.get("version") else "—"
         tier = TIER_LABEL[p["tier"]]
-        status = STATUS_LABEL[p["status"]]
+        status = "无成品包" if p["status"] == "released" and not p.get("release_tag") else STATUS_LABEL[p["status"]]
         lines.append(f"| [{name}]({link}) | {summary} | {tier} | {version} | {status} |")
     lines.append("")
     lines.append("> 每个项目的安装方法、更新日志与已知问题见其 README；成品补丁请到 Releases 下载。")
@@ -128,12 +131,43 @@ def replace_readme_section(text: str, block: str) -> str:
     return text[: start + len(BEGIN)] + "\n" + block + text[end:]
 
 
+def render_readme_badges(projects: list[dict]) -> str:
+    counts = {tier: sum(1 for p in projects if p.get("tier") == tier) for tier in ("A", "B", "C")}
+    releases = sum(1 for p in projects if p.get("release_tag"))
+    common = "style=for-the-badge&labelColor=26221C"
+    def badge(alt: str, text: str, color: str) -> str:
+        return f'  <img alt="{alt}" src="https://img.shields.io/badge/{text}-{color}?{common}">'
+    lines = [
+        '<p align="center">',
+        '  <a href="https://lanlanlz.github.io/Steam-Game-Localization-Projects/"><img alt="在线展示页" src="https://img.shields.io/badge/展示页-在线浏览-2E7FB0?style=for-the-badge&labelColor=26221C"></a>',
+        badge(f"{len(projects)} 个工程", f"工程-{len(projects)}_个", "6B6457"),
+        badge(f"A 档 {counts['A']} 个", f"A_档-{counts['A']}_个", "3F8F5E"),
+        badge(f"B 档 {counts['B']} 个", f"B_档-{counts['B']}_个", "2E7FB0"),
+        badge(f"C 档 {counts['C']} 个", f"C_档-{counts['C']}_个", "A9761C"),
+        badge(f"{releases} 个成品包", f"成品包-{releases}_个", "3F8F5E"),
+        '</p>',
+    ]
+    return "\n".join(lines) + "\n"
+
+
+def replace_readme_badges(text: str, projects: list[dict]) -> str:
+    start = text.find(BADGES_BEGIN)
+    end = text.find(BADGES_END)
+    if start == -1 or end == -1 or end < start:
+        raise ValueError("README.md 缺少顶部徽章标记 <!-- BEGIN:BADGES --> / <!-- END:BADGES -->")
+    return text[: start + len(BADGES_BEGIN)] + "\n" + render_readme_badges(projects) + text[end:]
+
+
+def apply_readme_updates(text: str, projects: list[dict]) -> str:
+    return replace_readme_badges(replace_readme_section(text, render_markdown(projects)), projects)
+
+
 def build_index(check_only: bool = False) -> int:
     projects = load_projects()
     payload = index_payload(projects)
     index_text = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
     readme_text = README.read_text(encoding="utf-8")
-    new_readme = replace_readme_section(readme_text, render_markdown(projects))
+    new_readme = apply_readme_updates(readme_text, projects)
 
     stale: list[str] = []
     current_index = INDEX.read_text(encoding="utf-8") if INDEX.is_file() else None
@@ -152,7 +186,7 @@ def build_index(check_only: bool = False) -> int:
         if stale:
             print("[x] 以下文件不是最新，请运行 python shared/build_index.py：" + ", ".join(stale))
             return 1
-        print(f"[ok] index.json、README 项目一览、index.html 与统计横幅均为最新（{len(projects)} 个项目）")
+        print(f"[ok] index.json、README 徽章与项目一览、index.html 与统计横幅均为最新（{len(projects)} 个项目）")
         return 0
     if stale:
         print(f"[ok] 已更新 {', '.join(stale)}（{len(projects)} 个项目）")

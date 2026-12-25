@@ -8,13 +8,16 @@
   能公开的译表、脚本、问题记录和验证过程，都收在这里。
 </p>
 
+<!-- BEGIN:BADGES -->
 <p align="center">
   <a href="https://lanlanlz.github.io/Steam-Game-Localization-Projects/"><img alt="在线展示页" src="https://img.shields.io/badge/展示页-在线浏览-2E7FB0?style=for-the-badge&labelColor=26221C"></a>
   <img alt="12 个工程" src="https://img.shields.io/badge/工程-12_个-6B6457?style=for-the-badge&labelColor=26221C">
+  <img alt="A 档 0 个" src="https://img.shields.io/badge/A_档-0_个-3F8F5E?style=for-the-badge&labelColor=26221C">
   <img alt="B 档 9 个" src="https://img.shields.io/badge/B_档-9_个-2E7FB0?style=for-the-badge&labelColor=26221C">
   <img alt="C 档 3 个" src="https://img.shields.io/badge/C_档-3_个-A9761C?style=for-the-badge&labelColor=26221C">
   <img alt="10 个成品包" src="https://img.shields.io/badge/成品包-10_个-3F8F5E?style=for-the-badge&labelColor=26221C">
 </p>
+<!-- END:BADGES -->
 
 <p align="center">
   <a href="https://lanlanlz.github.io/Steam-Game-Localization-Projects/"><img src="docs/assets/overview.svg" alt="工程库数据概览：12 个工程、9 个 B 档、3 个 C 档、10 个 Release 成品包" width="100%"></a>
@@ -38,12 +41,12 @@
 | [After Hours 简体中文汉化](projects/after-hours/README.md) | GameMaker 贴图重绘 + 中文字体注入的从零汉化 | B · 部分可复现 | v1.0 | 已发布 |
 | [Alchemist's Castle 简体中文汉化](projects/alchemists-castle/README.md) | Unity TMP/UGUI 运行时注入：111 条界面与日志汉化 | B · 部分可复现 | v1.0 | 已发布 |
 | [Beat The Game 简体中文汉化](projects/beat-the-game/README.md) | UGUI 静态文本 + 运行时钩子；TMP 11 条保留英文 | B · 部分可复现 | v1.0 | 已发布 |
-| [Knights of Pen and Paper +1 简体中文补丁工程（KOPP1）](projects/knights-of-pen-and-paper/README.md) | Steam 正版资源移植旧译 + DLC 补译（工具与自有部分存档） | C · 仅存档 | v2.0 | 已发布 |
+| [Knights of Pen and Paper +1 简体中文补丁工程（KOPP1）](projects/knights-of-pen-and-paper/README.md) | Steam 正版资源移植旧译 + DLC 补译（工具与自有部分存档） | C · 仅存档 | v2.0 | 无成品包 |
 | [1931: Scheherazade 简体中文汉化](projects/scheherazade/README.md) | Ren'Py 全量汉化 44,898 段剧情 + 10,359 条界面字符串 | B · 部分可复现 | v1.0 | 已发布 |
 | [ShellShockLive 简体中文修正 Mod](projects/shellshock-live/README.md) | 官方中文补全 + 机翻纠正：1,191 条译表，运行时替换并带字体兜底 | B · 部分可复现 | v1.0.3 | 已发布 |
 | [SnowBot 简体中文汉化](projects/snowbot/README.md) | UE5 界面 117 条唯一文本 + 字体，单 pak 补丁（构建链部分缺失） | C · 仅存档 | v1.0 | 已发布 |
 | [Tales of Maana: Lucy 简体中文文本修复补丁](projects/tales-of-maana/README.md) | Ren'Py 全量重译 2,105 条正文 + 410 条界面并替换缺字字体 | B · 部分可复现 | v1.2 | 已发布 |
-| [Warhammer: End Times – Vermintide 1 简体中文汉化工程（VCNText）](projects/vermintide-1/README.md) | Stingray 文本 mod + D3D11 字体图集：仅代码/流程源码存档 | C · 仅存档 | v1.1.0 | 已发布 |
+| [Warhammer: End Times – Vermintide 1 简体中文汉化工程（VCNText）](projects/vermintide-1/README.md) | Stingray 文本 mod + D3D11 字体图集：仅代码/流程源码存档 | C · 仅存档 | v1.1.0 | 无成品包 |
 | [Warhammer: Vermintide 2 官方中文文本修正（VCNFix）](projects/vermintide-2/README.md) | 官方简中修正 mod：166 条整串替换 + 13 条术语统一 | B · 部分可复现 | v1.0 | 已发布 |
 
 > 每个项目的安装方法、更新日志与已知问题见其 README；成品补丁请到 Releases 下载。

@@ -16,11 +16,13 @@ import argparse
 import html
 import math
 import random
+import re
 import sys
 from pathlib import Path
 from urllib.parse import quote
 from xml.sax.saxutils import escape as xml_escape
 
+sys.dont_write_bytecode = True
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE = ROOT / "templates" / "site" / "index.html"
 SITE = ROOT / "index.html"
@@ -60,6 +62,7 @@ def num(x: float) -> str:
 
 def rough_rect(x: float, y: float, w: float, h: float, r: float = 10, amp: float = 1.2, seed: int = 1) -> str:
     """带确定性抖动的圆角矩形路径，模仿手绘墨线。"""
+    r = max(0.0, min(float(r), w / 2.0, h / 2.0))
     rnd = random.Random(seed)
     pts: list[tuple[float, float]] = []
 
@@ -284,6 +287,7 @@ def render_overview_svg(payload: dict) -> str:
 def render_index_html(payload: dict) -> str:
     stats = _stats(payload)
     template = TEMPLATE.read_text(encoding="utf-8")
+    a_empty = stats["A"] == 0
     replacements = {
         "{{TOTAL}}": str(stats["total"]),
         "{{TIER_A}}": str(stats["A"]),
@@ -291,13 +295,22 @@ def render_index_html(payload: dict) -> str:
         "{{TIER_C}}": str(stats["C"]),
         "{{RELEASES}}": str(stats["releases"]),
         "{{UPDATED}}": html.escape(stats["updated"]),
+        "{{TIER_A_STATUS}}": (
+            "这一档还空着。等哪天真跑通了再放进来，不提前占位。"
+            if a_empty else f"目前已有 {stats['A']} 个工程走到这一档，详情见上方项目卡片。"
+        ),
+        "{{TIER_ABOUT_TEXT}}": (
+            f"旧工程缺的中间文件没有重做，找不到授权的旧译也没有硬放。所以当前 A 档 {stats['A']} 个、"
+            f"B 档 {stats['B']} 个、C 档 {stats['C']} 个。以后把缺的补回来、重新跑通了，再往上调。"
+        ),
         "{{PROJECT_CARDS}}": render_cards(payload),
     }
+    missing = sorted(set(re.findall(r"\{\{[A-Z0-9_]+\}\}", template)) - set(replacements))
+    if missing:
+        raise ValueError("templates/site/index.html 中还有未提供的占位符: " + ", ".join(missing))
     output = template
     for key, value in replacements.items():
         output = output.replace(key, value)
-    if "{{" in output or "}}" in output:
-        raise ValueError("templates/site/index.html 中还有未替换的占位符")
     return output
 
 

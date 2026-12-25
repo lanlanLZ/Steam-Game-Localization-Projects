@@ -51,30 +51,33 @@ def copytree(src: Path, dst: Path) -> None:
 def sanitize_auto_translator(path: Path) -> None:
     lines = path.read_text(encoding="utf-8-sig").splitlines()
     out: list[str] = []
+    blank_keys = {key.lower(): key for key in BLANK_KEYS}
+    overrides = {
+        "enablesilentmode": ("EnableSilentMode", "True"),
+        "enablesemsilent": ("EnableSilentMode", "True"),  # 旧版 XUnity 的兼容键
+        "reloadtranslationsonfilechange": ("ReloadTranslationsOnFileChange", "True"),
+        "outputuntranslatabletext": ("OutputUntranslatableText", "False"),
+        "enabletextpathlogging": ("EnableTextPathLogging", "False"),
+        "maxcharacterspertranslation": ("MaxCharactersPerTranslation", "2000"),
+    }
     for line in lines:
-        if "=" in line and not line.lstrip().startswith((";", "#", "[")):
+        stripped = line.strip()
+        if "=" in line and stripped and not stripped.startswith((";", "#", "[")):
             key = line.split("=", 1)[0].strip()
-            if key in BLANK_KEYS:
-                out.append(key + "=")
+            if key.lower() in blank_keys:
+                out.append(blank_keys[key.lower()] + "=")
                 continue
-        if line.startswith("EnableSemSilent") or line.startswith("EnableSilentMode="):
-            out.append("EnableSilentMode=True")
-        elif line.startswith("ReloadTranslationsOnFileChange="):
-            out.append("ReloadTranslationsOnFileChange=True")
-        elif line.startswith("OutputUntranslatableText="):
-            out.append("OutputUntranslatableText=False")
-        elif line.startswith("EnableTextPathLogging="):
-            out.append("EnableTextPathLogging=False")
-        elif line.startswith("MaxCharactersPerTranslation="):
-            out.append("MaxCharactersPerTranslation=2000")
-        else:
-            out.append(line)
+            override = overrides.get(key.lower())
+            if override:
+                out.append(f"{override[0]}={override[1]}")
+                continue
+        out.append(line)
     path.write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")
 
 
 def sanitize_bepinex(path: Path) -> None:
     text = path.read_text(encoding="utf-8-sig")
-    text = text.replace("LogLevels = All", "LogLevels = Info")
+    text = re.sub(r"(?mi)^([ \t]*LogLevels[ \t]*=[ \t]*)All[ \t]*(?=\r?$)", r"\1Info", text)
     path.write_text(text, encoding="utf-8", newline="\n")
 
 
@@ -85,18 +88,18 @@ def build_uninstall_bat() -> bytes:
         "echo ============================================",
         "echo   ShellShock Live 简中精修 Mod - 卸载",
         "echo ============================================",
-        "echo 只删除 Mod 新增的文件，不会动游戏原始文件。",
+        "echo 只删除本 Mod 部署时通常新增的文件；如还装过其他 BepInEx/XUnity Mod，请先备份。",
         "echo.",
         'choice /c YN /m "确认卸载"',
         "if errorlevel 2 goto END",
-        "for %%F in (winhttp.dll doorstop_config.ini .doorstop_version changelog.txt arialuni_sdf_u2019 steam_appid.txt) do (",
+        "for %%F in (winhttp.dll doorstop_config.ini .doorstop_version changelog.txt arialuni_sdf_u2019) do (",
         '  if exist "%%F" del /f /q "%%F"',
         ")",
         'if exist "BepInEx" rd /s /q "BepInEx"',
         'if exist "dotnet" rd /s /q "dotnet"',
         'if exist "使用说明.txt" del /f /q "使用说明.txt"',
         "echo.",
-        "echo 卸载完成，游戏已恢复原样。",
+        "echo 卸载完成；steam_appid.txt 与其他 Mod 文件未自动删除，请按需手动处理。",
         "echo 本脚本可手动删除。",
         ":END",
         "pause",
@@ -146,6 +149,10 @@ def main() -> int:
     if not (source / "BepInEx" / "plugins").is_dir():
         print("[x] 缺少 BepInEx/plugins/（XUnity 插件应装在这里）")
         return 1
+    readme_path = Path(args.readme).expanduser().resolve() if args.readme else None
+    if readme_path is not None and not readme_path.is_file():
+        print(f"[x] --readme 指定的说明文件不存在: {readme_path}")
+        return 1
 
     stage_name = f"ShellShockLive_zhCN_Mod_v{version}"
     stage = out_dir / stage_name
@@ -166,9 +173,9 @@ def main() -> int:
     # 2) 自包含 .NET 运行时
     copytree(dotnet, stage / "dotnet")
 
-    # 3) BepInEx：只带 core / plugins / patchers 与配置；跳过 interop、cache、日志等运行时现场生成物
+    # 3) BepInEx：只带 core / plugins 与配置；跳过 patchers、interop、cache、日志等
     be = source / "BepInEx"
-    for sub in ("core", "plugins", "patchers"):
+    for sub in ("core", "plugins"):
         if (be / sub).is_dir():
             copytree(be / sub, stage / "BepInEx" / sub)
     (stage / "BepInEx" / "config").mkdir(parents=True, exist_ok=True)
@@ -191,7 +198,7 @@ def main() -> int:
     sanitize_bepinex(stage / "BepInEx" / "config" / "BepInEx.cfg")
 
     # 6) 精简非必需件
-    for rel in ("BepInEx/plugins/XUnity.ResourceRedirector", "BepInEx/plugins/README (AutoTranslator).md", "BepInEx/patchers"):
+    for rel in ("BepInEx/plugins/XUnity.ResourceRedirector", "BepInEx/plugins/README (AutoTranslator).md"):
         q = stage / rel
         if q.is_dir():
             shutil.rmtree(q)
@@ -202,8 +209,8 @@ def main() -> int:
     (stage / "卸载.bat").write_bytes(build_uninstall_bat())
 
     # 8) 可选说明文件
-    if args.readme and Path(args.readme).is_file():
-        shutil.copy2(Path(args.readme), stage / "使用说明.txt")
+    if readme_path is not None:
+        shutil.copy2(readme_path, stage / "使用说明.txt")
 
     total = sum(p.stat().st_size for p in stage.rglob("*") if p.is_file())
     print(f"staging 完成: {stage}  ({total / 1048576.0:.1f} MB)")
@@ -216,7 +223,7 @@ def main() -> int:
         for p in files:
             arc = (Path(stage_name) / p.relative_to(stage)).as_posix()
             z.write(p, arc)
-    print(f"zip 完成: {zip_path}  ({zip_path.stat().st_size / 1048576.0:.1f} MB, {len(files) + 1} 条目, 顶层 {stage_name})")
+    print(f"zip 完成: {zip_path}  ({zip_path.stat().st_size / 1048576.0:.1f} MB, {len(files)} 条目, 顶层 {stage_name})")
     print(f"SHA-256: {sha256_file(zip_path)}")
 
     # 10) 默认清理 staging，只留 zip

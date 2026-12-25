@@ -4,7 +4,7 @@
 
 | 项 | 内容 |
 |---|---|
-| 游戏 | {{name_en}}（Steam {{appid}}） |
+| 游戏 | {{name_en}}（Steam AppID {{appid}}） |
 | 引擎 / 形态 | {{engine}} · {{method}} |
 | 版本 | v{{version}}（{{updated}}） |
 | 可复现档位 | {{tier}}（[分级标准](../../docs/可复现分级标准.md)） |
